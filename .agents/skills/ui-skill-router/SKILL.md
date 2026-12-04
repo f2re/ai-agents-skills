@@ -1,11 +1,11 @@
 ---
 name: ui-skill-router
-description: Canonical focused-UI router for audits, interaction recomposition, document workstations, offline web, Qt, meteorology, motion, gesture, workflow and anti-slop concept tasks; selects the smallest useful local skill set.
+description: Canonical focused-UI router for audits, interaction recomposition, document workstations, document workspaces, offline web, Qt, meteorology, motion, gesture, workflow and anti-slop concept tasks; selects the smallest useful local skill set.
 ---
 
 # UI Skill Router
 
-This is the canonical router for **focused UI work**. Do not load every UI skill. Classify the user goal, primary work object, target stack and scale of redesign first.
+This is the canonical router for **focused UI work**. Do not load every UI skill. Classify the user goal, primary work object, surface, target stack, domain and scale of redesign first.
 
 `skill-agent-orchestrator` handles multi-area delegation and synthesis; it should defer focused UI skill selection here instead of duplicating this routing table.
 
@@ -46,7 +46,31 @@ Add:
 - `states-errors-and-recovery` if control changes load or validate data asynchronously;
 - a domain skill when domain semantics constrain merging.
 
-Run `ui-audit-and-acceptance` after implementation.
+For Kafedra/document work add `kafedra-action-recomposition` rather than applying generic control reduction without domain completion/source semantics.
+
+Run `ui-audit-and-acceptance` or the domain-specific acceptance skill after implementation.
+
+### Kafedra Planner / document workspace
+
+For document-centric Kafedra work, select only the affected skills:
+
+- `kafedra-document-workspace` — list/master-detail/attention organization;
+- `kafedra-document-intake` — upload/import/materialization;
+- `kafedra-provenance-and-inspector` — source/evidence/history/detail;
+- `kafedra-action-recomposition` — control cluster/domain-action simplification;
+- `kafedra-review-by-exception` — unresolved ambiguity queues;
+- `kafedra-search-and-navigation` — search/facets/linked navigation;
+- `kafedra-responsive-inspector` — desktop/mobile mapping;
+- `kafedra-motion-continuity` — document/list/inspector motion decision;
+- `kafedra-states-and-recovery` — async/partial/offline/retry;
+- `kafedra-adaptive-controls` — stable learned/default behavior;
+- `kafedra-plan-calendar-continuity` — plan/source/task/calendar/plan-fact relationships;
+- `kafedra-template-and-structured-document-flow` — versioned template/mapping/generation flow;
+- `kafedra-ux-acceptance` — implemented-result audit.
+
+For a multi-surface Kafedra task, route through `kafedra-workspace-orchestrator`. Inside the actual `kafedra-planner` repository, local project rules/skills remain authoritative over this reusable profile.
+
+Do not load meteorological skills for document work.
 
 ## Document automation / Docomator routes
 
@@ -140,7 +164,8 @@ Use:
 - `gesture-and-direct-manipulation` when direct manipulation exists
 - `interaction-contracts-and-flow`
 
-For document workstations, add the relevant document skill so motion cannot redefine binding, generation or import semantics.
+For Docomator/document workstations, add the relevant document skill so motion cannot redefine binding, generation or import semantics.
+For Kafedra/document surfaces add `kafedra-motion-continuity` so motion preserves document/list/inspector semantics and reduced-motion behavior.
 
 ### Complex import/setup wizard
 
@@ -148,6 +173,8 @@ Use:
 - `workflow-and-progressive-disclosure`
 - `states-errors-and-recovery`
 - `interaction-contracts-and-flow`
+
+For Kafedra document intake, first test whether the wizard is unnecessary: `kafedra-document-intake` defaults to safe automatic materialization plus review by exception. Use a staged wizard only when the user must make genuinely independent decisions that cannot be safely derived.
 
 Do not use the workflow skill just to hide ordinary secondary controls in a popover/inspector; hierarchy/recomposition owns that case.
 
@@ -166,7 +193,8 @@ For document extraction/import prefer the more specific `document-extraction-and
 9. In document automation, visual browser representation never silently becomes Office/storage truth.
 10. A preflight/preview result is invalid when the inputs it was computed from have changed.
 11. Preserve user-entered corrections and prepared release context after recoverable errors.
-12. Finish material implementation work with `ui-audit-and-acceptance`.
+12. A domain profile cannot bypass project-local authority in an established repository.
+13. Finish material implementation work with `ui-audit-and-acceptance` or the domain-specific acceptance skill.
 
 ## Routing output
 
@@ -175,6 +203,7 @@ Before material UI work, state internally:
 - primary work object;
 - affected surface;
 - target stack;
+- domain profile if any;
 - scale: local control cluster vs primary-surface concept;
 - whether Interaction Recomposition or anti-slop concept gate is required;
 - selected skills;
@@ -195,6 +224,7 @@ Before material UI work, state internally:
 - fixing multiple dropdowns independently without examining the cluster;
 - treating Apple-like as styling rather than semantic simplification;
 - routing Docomator directly to Qt widgets because the library contains Qt skills;
-- carrying meteorological time/map metaphors into document UI when the document route is the real organizing model;
+- loading meteorological domain skills for a document workspace or carrying meteorological time/map metaphors into document UI when the document route is the real organizing model;
 - treating a browser preview as an editable Office document model;
-- using a generic wizard when document-specific generation or extraction contracts already exist.
+- using a generic wizard when document-specific generation or extraction contracts already exist;
+- routing directly to widget implementation when the interaction decomposition itself is the problem.
