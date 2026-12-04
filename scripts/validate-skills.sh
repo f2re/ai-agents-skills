@@ -36,8 +36,18 @@ for file in "$SKILLS_DIR"/*/SKILL.md; do
     echo "ERROR $file: missing description" >&2
     fail=1
   fi
-  if ! grep -Eq 'Anti-pattern|Антипаттерн|Anti-patterns' "$file"; then
-    echo "WARN  $file: no explicit anti-pattern section" >&2
+  if ! grep -Eq '^## (Patterns|Паттерны)$' "$file"; then
+    echo "ERROR $file: missing explicit '## Patterns' section" >&2
+    fail=1
+  fi
+  if ! grep -Eq '^## (Anti-patterns|Антипаттерны)$' "$file"; then
+    echo "ERROR $file: missing explicit '## Anti-patterns' section" >&2
+    fail=1
+  fi
+  bytes="$(wc -c < "$file" | tr -d '[:space:]')"
+  if [[ "$bytes" -gt 20000 ]]; then
+    echo "ERROR $file: size ${bytes}B exceeds 20000B limit (move large tables to references/)" >&2
+    fail=1
   fi
 done
 

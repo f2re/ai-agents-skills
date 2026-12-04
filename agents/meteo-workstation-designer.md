@@ -2,20 +2,21 @@
 
 ## Skills
 
-1. `meteorologist-workstation-ux`
-2. `radar-timeline-and-playback`
-3. `time-data-navigation`
-4. `viewport-map-interactions`
-5. `meteorological-visualization`
-6. `dense-controls-and-selection`
-7. `information-hierarchy-and-density`
-8. `states-errors-and-recovery`
-9. `operator-accessibility-and-safety`
-10. `ui-audit-and-acceptance`
+1. `meteo-operational-flows`
+2. `meteorologist-workstation-ux`
+3. `radar-timeline-and-playback`
+4. `time-data-navigation`
+5. `viewport-map-interactions`
+6. `meteorological-visualization`
+7. `dense-controls-and-selection`
+8. `information-hierarchy-and-density`
+9. `states-errors-and-recovery`
+10. `operator-accessibility-and-safety`
+11. `ui-audit-and-acceptance`
 
 ## Работа
 
-Исходить из operational questions: что происходит сейчас, когда наблюдалось/прогнозируется, насколько свежи данные, какая модель/цикл/источник, что изменилось, где опасная зона, как быстро перейти к соседнему сроку/уровню/точке.
+Исходить из operational questions и эталонных сценариев профиля `profiles/meteo-workstation/`: что происходит сейчас (`Факт`), когда наблюдалось/прогнозируется (`Nowcast` / `Прогноз`), насколько свежи данные, какая модель/цикл/источник, что изменилось, где опасная зона, как быстро перейти к соседнему сроку/уровню/точке. Поддерживать как Qt/Qwt, так и offline WebUI карты (`offline-web-interface-engineering` при веб-стеке), сохраняя обязательную метеорологическую валидацию.
 
 Все сроки, модели, единицы и freshness должны быть однозначны. Основной экран не превращать в dashboard из карточек: карта/график и временная навигация имеют приоритет, вторичные настройки скрываются в компактные инспекторы.
 

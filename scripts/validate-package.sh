@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 fail(){ echo "ERROR: $*" >&2; exit 1; }
 
-bash -n "$ROOT/install.sh" "$ROOT/bin/ai-skills" "$ROOT/scripts/install-ui-skills.sh"
+bash -n "$ROOT/install.sh" "$ROOT/bin/ai-skills" "$ROOT/scripts/install-ui-skills.sh" "$ROOT/scripts/validate-skills.sh" "$ROOT/scripts/validate-docomator-profile.sh" "$ROOT/scripts/validate-qt-meteo-profiles.sh"
 "$ROOT/scripts/validate-skills.sh"
 
 # Canonical agent set: compare names, not a magic numeric count.
@@ -134,10 +134,15 @@ mkdir -p "$HOME"
 [[ "$(grep -c 'ai-agents-skills:begin' "$HOME/.codex/AGENTS.md")" -eq 1 ]] || fail "global Codex block duplicated"
 "$ROOT/bin/ai-skills" doctor
 
-for skill in skill-agent-orchestrator anti-slop-ui-direction dense-controls-and-selection existing-project-integration kafedra-workspace-orchestrator kafedra-document-intake kafedra-ux-acceptance; do
+for skill in skill-agent-orchestrator anti-slop-ui-direction dense-controls-and-selection existing-project-integration qt-ui-ux-flows meteo-operational-flows document-workstation-ux offline-web-interface-engineering kafedra-workspace-orchestrator kafedra-document-intake kafedra-ux-acceptance; do
   [[ -L "$HOME/.agents/skills/$skill" ]] || fail "Codex global skill missing: $skill"
   [[ -L "$HOME/.claude/skills/$skill" ]] || fail "Claude global skill missing: $skill"
   [[ -L "$HOME/.gemini/config/skills/$skill" ]] || fail "Antigravity global skill missing: $skill"
+done
+
+"$ROOT/bin/ai-skills" list profiles > "$sandbox/profiles.txt"
+for prof in qt-desktop-ui meteo-workstation docomator kafedra-planner; do
+  grep -q "$prof" "$sandbox/profiles.txt" || fail "list profiles missing $prof"
 done
 for agent in ai-skills-orchestrator document-workspace-designer kafedra-workspace-orchestrator ui-methodology-director ui-ux-auditor project-integration-architect; do
   [[ -L "$HOME/.codex/agents/$agent.toml" ]] || fail "Codex global agent missing: $agent"
@@ -219,6 +224,8 @@ grep -q 'Existing Project Integration Prompt' "$sandbox/prompt.txt" || fail "pro
 grep -q 'Existing instruction/design files' "$sandbox/prompt.txt" || fail "prompt command missing live inventory"
 grep -q 'Project Integration Architect' "$sandbox/prompt.txt" || fail "prompt missing semantic role"
 grep -q 'kafedra-document-intake' "$sandbox/prompt.txt" || fail "prompt lacks Kafedra document skill metadata"
+grep -q 'qt-ui-ux-flows' "$sandbox/prompt.txt" || fail "prompt lacks Qt flow skill metadata"
+grep -q 'meteo-operational-flows' "$sandbox/prompt.txt" || fail "prompt lacks Meteo flow skill metadata"
 
 # Repeated integration remains non-destructive and idempotent.
 "$ROOT/bin/ai-skills" integrate "$project" --vendor
@@ -227,4 +234,4 @@ cmp "$sandbox/DESIGN.before" "$project/DESIGN.md" || fail "repeat integrate chan
 cmp "$sandbox/local-skill.before" "$project/.agents/skills/existing-project-integration/SKILL.md" || fail "repeat integrate overwrote local skill"
 cmp "$sandbox/local-agent.before" "$project/.codex/agents/project-integration-architect.toml" || fail "repeat integrate overwrote local agent"
 
-echo "Validated canonical agent parity, Interaction Recomposition, Kafedra document profile, project-first integration and platform registrations"
+echo "Validated canonical agent parity, Interaction Recomposition, Qt/Meteo/Docomator/Kafedra profiles, project-first integration and platform registrations"

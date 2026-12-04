@@ -33,13 +33,14 @@ The gate returns a Design Direction Contract. Downstream work preserves its defi
 
 Do not invoke the methodology director for a local cluttered control cluster when the main product concept is already valid. Route that focused problem through `ui-skill-router` → Interaction Recomposition.
 
-## Domain profile — Kafedra / document workspace
+## Domain profiles (`profiles/README.md`)
 
-When the task is explicitly about Kafedra Planner or a document-centric department workspace with plans, assignments, calendar projections, provenance/evidence and review-by-exception, route multi-surface work through `kafedra-workspace-orchestrator`.
+Detect the target stack and operational domain early rather than blending incompatible primitives:
 
-Inside an existing Kafedra Planner repository, project-local `kafedra-*` roles and governance remain authoritative. The library profile supplies reusable interaction patterns; it must not replace local workflow/design/motion/audit roles.
-
-Do not load meteorological skills merely because they exist in the same library.
+- **Qt Desktop UI (`profiles/qt-desktop-ui/`):** use `qt-ui-ux-flows` + `qt-cpp-design-system` with `qt-interface-designer` when the target is Qt Widgets/QML/C++.
+- **Meteorological Workstation (`profiles/meteo-workstation/`):** use `meteo-operational-flows` + affected weather skills with `meteo-workstation-designer` (paired with `qt-ui-ux-flows` for Qt/Qwt or `offline-web-interface-engineering` for offline WebUI maps).
+- **Docomator (`docs/docomator-ui-profile.md`):** use the `document-*` skills and `offline-web-interface-engineering`; never route to Qt.
+- **Kafedra / document workspace (`profiles/kafedra-planner/`):** when the task is explicitly about Kafedra Planner or a document-centric department workspace with plans, assignments, calendar projections, provenance/evidence and review-by-exception, route multi-surface work through `kafedra-workspace-orchestrator`. Inside an existing Kafedra Planner repository, project-local `kafedra-*` roles and governance remain authoritative. Do not load meteorological skills merely because they exist in the same library.
 
 ## Focused UI route
 

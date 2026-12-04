@@ -72,6 +72,13 @@ Probe popup/inspector should not cover the exact feature being inspected if it c
 
 Layer control is compact. Frequent 2–4 base modes can be segmented/toggles; larger overlay lists go to popover/inspector with search/grouping where needed. Do not permanently show every layer option.
 
+## Patterns
+
+- Pointer-anchored map zoom with normalized `angleDelta`/`pixelDelta` handling and orthogonal gesture axes.
+- Semantic LOD transitions protected by hysteresis bands, short level preview and obsolete-request cancellation.
+- Bounded fast wheel burst advancing at most one semantic data level near LOD boundaries.
+- Compact active-layer summary + contextual popover with non-blocking pan/zoom during loads (see `meteo-operational-flows` Flows 3 & 4).
+
 ## Anti-patterns
 
 - Zoom around viewport center while pointer targets a local cell.

@@ -55,6 +55,13 @@ For drag/scrub over large archives:
 - debounce expensive fetch;
 - commit/high-resolution request on release/idle.
 
+## Patterns
+
+- Valid time (`T`) as primary navigable spine, model/run as context and `+lead` as derived read-only metadata.
+- Adaptive stepping ladder (`1 h → 3 h → 6 h → 12 h`) with transient effective-step label and quick decay.
+- Drag/scrub previews immediately while coalescing expensive fetches and discarding stale revisions.
+- Inline disclosure of archive calendars only in `Архив` mode (see `meteo-operational-flows` Flows 1 & 7).
+
 ## Anti-patterns
 
 - Label `Time` without distinguishing run vs valid time.

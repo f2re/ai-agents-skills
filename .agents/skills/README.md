@@ -25,6 +25,7 @@ For current Docomator work, these skills adapt the generic interaction principle
 ## Base interface engineering
 
 - [`qt-cpp-design-system`](qt-cpp-design-system/SKILL.md) — native Qt/C++ design-system rules when the actual target is Qt.
+- [`qt-ui-ux-flows`](qt-ui-ux-flows/SKILL.md) — end-to-end Qt Widgets/QML/C++ UI/UX flows (off-thread async, revision tokens, Model/View, recomposition, popovers, wheel, HiDPI).
 - [`information-hierarchy-and-density`](information-hierarchy-and-density/SKILL.md) — hierarchy, grouping, spacing and professional density.
 - [`dense-controls-and-selection`](dense-controls-and-selection/SKILL.md) — Interaction Recomposition plus tabs/segmented/search/popover/slider/scrubber/toolbars and selection patterns.
 - [`interaction-contracts-and-flow`](interaction-contracts-and-flow/SKILL.md) — `intent → trigger → feedback → pending → result → recovery`.
@@ -52,6 +53,7 @@ Profile docs: [`profiles/kafedra-planner/README.md`](../../profiles/kafedra-plan
 
 ## Meteorology
 
+- [`meteo-operational-flows`](meteo-operational-flows/SKILL.md) — end-to-end operational weather flows across Qt/Qwt and offline WebUI (valid-time spine, radar gaps, map LOD/probe, partial-layer recovery, linked plots, model comparison, hazards).
 - [`meteorologist-workstation-ux`](meteorologist-workstation-ux/SKILL.md) — professional workstation structure.
 - [`radar-timeline-and-playback`](radar-timeline-and-playback/SKILL.md) — radar/satellite/nowcast timeline semantics.
 - [`time-data-navigation`](time-data-navigation/SKILL.md) — valid time, forecast cycles and adaptive time stepping.
@@ -71,10 +73,15 @@ Profile docs: [`profiles/kafedra-planner/README.md`](../../profiles/kafedra-plan
 - focused UI task → `ui-skill-router`;
 - substantial primary-surface/IA concept change → `anti-slop-ui-direction` before implementation;
 - Docomator document workbench → `document-workstation-ux` + only the specific template/generation/extraction/offline-web skill needed;
+- Qt desktop flows → `qt-ui-ux-flows` + `qt-cpp-design-system` (profile `profiles/qt-desktop-ui/`);
+- meteorological workstation flows → `meteo-operational-flows` + affected weather domain skills (profile `profiles/meteo-workstation/`);
 - multiple controls/click tax/Apple-like simplification with valid macro concept → `dense-controls-and-selection` Interaction Recomposition, usually with UI audit (plus `kafedra-action-recomposition` for Kafedra domain work);
 - local fix with settled interaction concept → skip unnecessary orchestration.
 
-## Docomator profile references
+## Profiles
 
-- [`docs/docomator-ui-profile.md`](../../docs/docomator-ui-profile.md) — mapping from the original Qt/meteo interaction patterns to document automation.
-- [`docs/docomator-ui-review-checklist.md`](../../docs/docomator-ui-review-checklist.md) — acceptance checklist for document creation, template binding, extraction/import, reflow, offline and motion.
+- [`profiles/README.md`](../../profiles/README.md) — index and cross-stack/domain isolation rules across all four profiles.
+- [`profiles/qt-desktop-ui/README.md`](../../profiles/qt-desktop-ui/README.md) — native Qt/C++ UI/UX reference flows and anti-pattern gate.
+- [`profiles/meteo-workstation/README.md`](../../profiles/meteo-workstation/README.md) — meteorological workstation operational flows and truth gates.
+- [`docs/docomator-ui-profile.md`](../../docs/docomator-ui-profile.md) and [`docs/docomator-ui-review-checklist.md`](../../docs/docomator-ui-review-checklist.md) — Docomator document-automation profile and checklist.
+- [`profiles/kafedra-planner/README.md`](../../profiles/kafedra-planner/README.md) — Kafedra Planner document-workspace profile.

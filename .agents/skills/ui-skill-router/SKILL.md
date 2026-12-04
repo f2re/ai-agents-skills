@@ -137,6 +137,7 @@ Do **not** route Docomator to `qt-cpp-design-system` merely because the source s
 ### New or redesigned Qt/C++ interface with settled concept
 
 Use:
+- `qt-ui-ux-flows` (end-to-end Qt async, Model/View, popovers, wheel, HiDPI flows; see `profiles/qt-desktop-ui/`)
 - `qt-cpp-design-system`
 - `information-hierarchy-and-density`
 - `dense-controls-and-selection`
@@ -147,13 +148,17 @@ Add workflow/motion/gesture/domain skills as needed. Preserve any accepted Desig
 
 ### Meteorological workstation
 
-Select only the affected domain skills:
+Start with `meteo-operational-flows` (see `profiles/meteo-workstation/`) and select only the affected domain skills:
 - `meteorologist-workstation-ux` for workstation semantics;
 - `radar-timeline-and-playback` for radar/satellite/nowcast time browsing;
 - `time-data-navigation` for forecast cycles/leads/history;
 - `viewport-map-interactions` for maps;
 - `meteorological-visualization` for plots;
 - `operator-accessibility-and-safety` for operator-critical surfaces.
+
+Target stack pairing:
+- **Qt/Qwt workstation:** add `qt-ui-ux-flows` and `qt-cpp-design-system` when implementing widgets, models or Qwt views.
+- **Offline web meteorological map:** add `offline-web-interface-engineering` for local browser bundles, CSP, reflow and zero-CDN assets.
 
 For a new/majorly redesigned primary surface, run anti-slop first. For a cluttered existing meteo toolbar/control panel, prefer the lighter Interaction Recomposition route plus only the affected domain skill.
 
@@ -214,7 +219,8 @@ Before material UI work, state internally:
 - Docomator template editor → document canvas/binding + offline web, not Qt.
 - Docomator generation flow → generation + workflow + state/recovery, with preflight revision truth.
 - Docomator extraction → automatic-first extraction/import review + structured repair.
-- Qt meteorology → Qt/domain routes only when the actual target is Qt/meteorological.
+- Qt desktop flows → `qt-ui-ux-flows` + `qt-cpp-design-system` (`profiles/qt-desktop-ui/`), only when the target stack is Qt.
+- Meteorological workstation → `meteo-operational-flows` + affected domain skills (`profiles/meteo-workstation/`), paired with Qt or `offline-web-interface-engineering` by stack.
 - Local control cleanup → Interaction Recomposition without invoking a macro concept ceremony.
 
 ## Anti-patterns

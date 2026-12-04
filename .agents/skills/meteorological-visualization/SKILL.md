@@ -66,6 +66,13 @@ Qwt/custom QPainter/OpenGL choices depend on existing project constraints; do no
 
 Keep legends compact, preferably inline/top/overlay when they do not hide data. Secondary statistics can appear in hover/selection inspector.
 
+## Patterns
+
+- Synchronized UTC crosshair snapped to discrete forecast steps, separating hover readout from commit.
+- Extrema-preserving display LOD/decimation without mutating source measurements or clipping peaks with `FilterPoints`.
+- Explicit ensemble spread/percentile semantics and human-readable model names with units on axes/headers.
+- Lightweight transient overlays separated from heavy cached base scenes (see `meteo-operational-flows` Flow 5).
+
 ## Anti-patterns
 
 - `Model identity` and technical center codes consuming more space than parameter values.

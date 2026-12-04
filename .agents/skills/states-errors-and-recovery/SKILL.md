@@ -69,6 +69,12 @@ Each needs a different next action.
 
 Tag requests by selection/revision. Ignore/cancel outdated completions. Rapid timeline scrubbing or map zoom must not queue dozens of expensive renders.
 
+## Patterns
+
+- Local pending cues paired with previous valid content retention across navigation and partial layer loads.
+- Monotonic revision tokens discarding obsolete async responses so stale replies never overwrite newer intent.
+- Actionable inline error recovery (`what failed + impact + usable remainder + [Retry]`) retaining user selection and inputs.
+
 ## Anti-patterns
 
 - Fullscreen spinner for one layer.

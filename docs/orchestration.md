@@ -18,8 +18,8 @@ The parent agent classifies the request along these axes:
 - task class: normal development vs existing-repository onboarding/integration;
 - user intent: audit, design, implementation, repair, review;
 - concept status: settled local behavior vs substantial new/redesigned work surface;
-- stack: Qt/C++, web, generic desktop;
-- domain: general UI, meteorology, radar/satellite, scientific visualization;
+- stack: Qt/C++, local offline web, generic desktop;
+- domain profile (`profiles/README.md`): general UI, `qt-desktop-ui`, `meteo-workstation`, `docomator`, `kafedra-planner`;
 - interaction: selection, navigation, time, map, loading, gesture, motion;
 - complexity: small sequential edit vs independent workstreams.
 
@@ -63,9 +63,10 @@ The gate returns a **Design Direction Contract**: primary job/work object, three
 | Rename a label | main agent; no specialist |
 | Fix one overloaded combo box | `dense-controls-and-selection` |
 | Audit an existing screen | `design-evidence-and-intent` + `interaction-contracts-and-flow` + `ui-audit-and-acceptance`; optionally UI/UX Auditor |
-| New main Qt operator screen | `ui-methodology-director` → Design Direction Contract → Qt Interface Designer + only relevant support skills |
+| New main Qt operator screen | `ui-methodology-director` → Design Direction Contract → Qt Interface Designer + `qt-ui-ux-flows` (`profiles/qt-desktop-ui/`) |
 | Redesign described as generic/AI/dashboard-like | `anti-slop-ui-direction` first; do not start with palette/cards/spacing |
-| Radar timeline behavior with established concept | Meteo Workstation Designer + radar timeline/time/states; map skill only if map requests change |
+| Radar timeline behavior with established concept | Meteo Workstation Designer + `meteo-operational-flows` (`profiles/meteo-workstation/`) + radar timeline/time/states |
+| Offline web meteorological map | `meteo-operational-flows` + `offline-web-interface-engineering` + affected viewport/time skills |
 | New radar workstation concept | UI Methodology Director → Meteo Workstation Designer → Qt Interface Designer as needed |
 | Gesture/animation review | Motion Interaction Reviewer + motion/gesture skills |
 | Large UI redesign spanning several independent concerns | AI Skills Orchestrator; settle concept sequentially, then 2–4 independent specialists where useful |

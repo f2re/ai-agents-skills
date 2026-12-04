@@ -1,6 +1,6 @@
 # Qt meteorological UI review checklist
 
-Короткий проход перед завершением UI-задачи. Детали находятся в соответствующих skills.
+Короткий проход перед завершением Qt/метео UI-задачи. Сквозные сценарии и fail-fast гейты описаны в [`profiles/qt-desktop-ui/`](../profiles/qt-desktop-ui/README.md) (`qt-ui-ux-flows`) и [`profiles/meteo-workstation/`](../profiles/meteo-workstation/README.md) (`meteo-operational-flows`).
 
 ## Пользовательский flow
 
@@ -8,7 +8,9 @@
 - [ ] Частые действия выполняются напрямую, без лишних dropdown/modal переходов.
 - [ ] После каждого действия есть immediate feedback.
 - [ ] Async операция имеет локальный pending state.
-- [ ] Старый запрос не может перезаписать новый выбор.
+- [ ] Старый запрос не может перезаписать новый выбор (`requestRevision_` / revision token).
+- [ ] Тяжёлые I/O, БД, декодирование и рендеринг не блокируют GUI-поток (нет вложенного `QEventLoop::exec()`).
+- [ ] Большие списки и таблицы построены через `QAbstractItemModel` + делегаты, а не сотни `QWidget`-карточек.
 - [ ] Back/Cancel/Retry сохраняют рабочий контекст.
 
 ## Иерархия и плотность
@@ -55,8 +57,9 @@
 - [ ] Model/source понятны человеку.
 - [ ] Units видны и последовательны.
 - [ ] Fresh/stale/partial/missing states различимы.
-- [ ] Observed и forecast не смешаны визуально.
+- [ ] Observed (`Факт`), `Nowcast` и `Прогноз` не смешаны визуально (разделитель, стиль, подпись — не только цвет).
 - [ ] Uncertainty имеет конкретное статистическое значение.
+- [ ] LOD/децимация на Qwt-графиках сохраняет физические экстремумы (без `FilterPoints` поверх кастомного LOD), а сравнение моделей учитывает совместимость сеток.
 
 ## Motion
 

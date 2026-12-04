@@ -45,6 +45,12 @@ For mode/tool changes, active mode must remain visually obvious until exited.
 
 Keep reasonable hit targets even in dense desktop UI. Visual control may be compact while clickable area remains larger. Avoid placing destructive actions immediately beside frequent navigation without separation.
 
+## Patterns
+
+- Keyboard-first traversal (`Tab`, `Arrow`, `Home`, `Esc`, `Space`) with zero animation tax and visible focus rings.
+- Redundant non-color encoding (label, shape, divider, pattern) for status, hazards and `Факт | Прогноз`.
+- Safe focus restoration from popovers/dialogs and physical separation of destructive actions from high-frequency navigation.
+
 ## Anti-patterns
 
 - Red/green as only state distinction.

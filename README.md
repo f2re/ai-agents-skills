@@ -152,6 +152,15 @@ Do not translate “Apple-like” into glass, pills, huge whitespace or decorati
 
 Worked cases: [`dense-controls-and-selection/references/control-recomposition.md`](.agents/skills/dense-controls-and-selection/references/control-recomposition.md).
 
+## Domain profiles ([`profiles/README.md`](profiles/README.md))
+
+| Profile | Target | Entry skills |
+|---|---|---|
+| [`profiles/qt-desktop-ui/`](profiles/qt-desktop-ui/README.md) | Native Qt Widgets / QML / C++ desktop interfaces | `qt-ui-ux-flows`, `qt-cpp-design-system` |
+| [`profiles/meteo-workstation/`](profiles/meteo-workstation/README.md) | Operational weather maps, radar/forecast timelines, Qwt plots & offline WebUI | `meteo-operational-flows`, `meteorologist-workstation-ux` |
+| [`docs/docomator-ui-profile.md`](docs/docomator-ui-profile.md) | Document-automation workbench on offline HTML/CSS/JS | `document-workstation-ux`, `offline-web-interface-engineering` |
+| [`profiles/kafedra-planner/`](profiles/kafedra-planner/README.md) | Department document, plan, assignment and calendar workspace | `kafedra-workspace-orchestrator` |
+
 ## Docomator / document-workstation profile
 
 The Docomator profile reinterprets the reusable patterns around document work rather than renaming meteorological controls.
@@ -205,9 +214,12 @@ See:
 | Controls | [`dense-controls-and-selection`](.agents/skills/dense-controls-and-selection/SKILL.md) | Interaction Recomposition + tabs/segments/combo/popover/slider/scrubber |
 | Hierarchy | [`information-hierarchy-and-density`](.agents/skills/information-hierarchy-and-density/SKILL.md) | Density, grouping, persistent vs contextual UI |
 | Qt | [`qt-cpp-design-system`](.agents/skills/qt-cpp-design-system/SKILL.md) | Native Qt design system and implementation |
+| Qt Flows | [`qt-ui-ux-flows`](.agents/skills/qt-ui-ux-flows/SKILL.md) | Off-thread async, revision tokens, Model/View, recomposition, popovers, wheel, HiDPI |
 | Workflow | [`workflow-and-progressive-disclosure`](.agents/skills/workflow-and-progressive-disclosure/SKILL.md) | Staged wizard/import/review flows |
 | States | [`states-errors-and-recovery`](.agents/skills/states-errors-and-recovery/SKILL.md) | Loading/stale/partial/error/retry/cancel |
 | Safety | [`operator-accessibility-and-safety`](.agents/skills/operator-accessibility-and-safety/SKILL.md) | Keyboard/focus/non-color/operator safety |
+| Kafedra | [`kafedra-workspace-orchestrator`](.agents/skills/kafedra-workspace-orchestrator/SKILL.md) + 13 `kafedra-*` skills | Document-centric plan, intake, provenance, review-by-exception and calendar workspace ([profile](profiles/kafedra-planner/README.md)) |
+| Meteo Flows | [`meteo-operational-flows`](.agents/skills/meteo-operational-flows/SKILL.md) | End-to-end radar/forecast/map/Qwt/model-comparison/hazard flows |
 | Meteorology | [`meteorologist-workstation-ux`](.agents/skills/meteorologist-workstation-ux/SKILL.md) | Workstation semantics |
 | Radar | [`radar-timeline-and-playback`](.agents/skills/radar-timeline-and-playback/SKILL.md) | Exact radar/nowcast timeline semantics |
 | Time | [`time-data-navigation`](.agents/skills/time-data-navigation/SKILL.md) | Valid time / run / lead navigation |
@@ -225,6 +237,8 @@ See:
 | [`project-integration-architect`](agents/project-integration-architect.md) | Existing-repository onboarding only |
 | [`ui-methodology-director`](agents/ui-methodology-director.md) | Macro primary-surface concept direction only |
 | [`ui-ux-auditor`](agents/ui-ux-auditor.md) | Existing UI evidence, flow, control fragmentation/recomposition, acceptance |
+| [`kafedra-workspace-orchestrator`](agents/kafedra-workspace-orchestrator.md) | Kafedra/document-workspace multi-surface routing and synthesis |
+| [`document-workspace-designer`](agents/document-workspace-designer.md) | Kafedra-style document/intake/inspector/search/review design |
 | [`qt-interface-designer`](agents/qt-interface-designer.md) | Native Qt/C++ implementation |
 | [`meteo-workstation-designer`](agents/meteo-workstation-designer.md) | Meteorological operational UX, including time/model control recomposition |
 | [`motion-interaction-reviewer`](agents/motion-interaction-reviewer.md) | Gestures, scrub/drag, motion and feedback |
@@ -250,7 +264,7 @@ Project integration uses a non-destructive authority-map model rather than rewri
 | `ai-skills integrate [path]` | Stage safe integration adapter + architect |
 | `ai-skills integrate [path] --vendor` | Also vendor non-conflicting skills |
 | `ai-skills prompt [path]` | Print repository-aware integration prompt |
-| `ai-skills list skills` / `list agents` | Metadata-only catalog |
+| `ai-skills list skills` / `agents` / `profiles` | Metadata-only catalog and domain profiles |
 | `ai-skills doctor` | Validate corpus and registrations |
 | `ai-skills update` | Refresh installation |
 | `ai-skills uninstall` | Remove package-managed global registrations |
@@ -280,13 +294,14 @@ See [`docs/patterns-and-antipatterns.md`](docs/patterns-and-antipatterns.md).
 
 ## Validation
 
-GitHub Actions checks skill structure, the Docomator document-workstation profile, canonical agent-name parity across Codex/Claude/Antigravity, required recomposition registrations, non-destructive project integration, vendor collision handling and the real bootstrap path.
+GitHub Actions checks skill structure (including explicit `Patterns`/`Anti-patterns` and size limits), the Docomator profile, Qt desktop & meteorological profiles, canonical 9-agent parity across Codex/Claude/Antigravity, required recomposition registrations, non-destructive project integration, vendor collision handling and the real bootstrap path.
 
 Run locally:
 
 ```bash
 bash scripts/validate-skills.sh
 bash scripts/validate-docomator-profile.sh
+bash scripts/validate-qt-meteo-profiles.sh
 bash scripts/validate-package.sh
 ```
 

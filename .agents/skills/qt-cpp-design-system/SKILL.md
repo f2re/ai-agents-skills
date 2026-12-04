@@ -70,6 +70,13 @@ Use typography, spacing, alignment and contrast before elevation. Shadows commun
 
 Use one coherent icon family per surface. Icon meaning is functional: play, pause, layers, refresh, archive. Do not make critical actions icon-only unless the icon is universally understood and has tooltip/accessibility text.
 
+## Patterns
+
+- Semantic `QPalette` / style-token layer + `QProxyStyle` metrics instead of sprawling QSS `#objectName` overrides.
+- `QAbstractItemModel` + `QSortFilterProxyModel` + `QStyledItemDelegate` for dense scalable lists and tables.
+- Shared `QAction` / `QActionGroup` as single owner for menus, toolbars and shortcuts.
+- Off-thread async execution with monotonic revision tokens (see `qt-ui-ux-flows` and `profiles/qt-desktop-ui/`).
+
 ## Anti-patterns
 
 - Hardcoded colors and margins scattered across widgets.

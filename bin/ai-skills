@@ -23,7 +23,7 @@ Commands:
   prompt [PATH]                  Print a repository-aware semantic integration prompt.
   project [PATH] [--vendor]      Compatibility alias for `integrate`.
   update                         Refresh from main and re-register.
-  list [skills|agents]           Show catalog metadata without loading skill bodies.
+  list [skills|agents|profiles] Show catalog metadata without loading skill bodies.
   status                         Show source and registration locations.
   doctor                         Validate source plus global registrations.
   uninstall                      Remove managed global registrations/blocks only.
@@ -437,7 +437,13 @@ cmd_list(){
         printf '%-38s %s\n' "$name" "$desc"
       done
       ;;
-    *) die "list expects 'skills' or 'agents'" ;;
+    profiles)
+      printf '%-24s %-38s %s\n' "qt-desktop-ui" "profiles/qt-desktop-ui/" "Native Qt Widgets/QML/C++ UI/UX flows, off-thread async, Model/View, HiDPI"
+      printf '%-24s %-38s %s\n' "meteo-workstation" "profiles/meteo-workstation/" "Operational weather maps, radar/forecast timelines, Qwt plots and offline WebUI"
+      printf '%-24s %-38s %s\n' "docomator" "docs/docomator-ui-profile.md" "Document-automation workbench on offline HTML/CSS/JavaScript"
+      printf '%-24s %-38s %s\n' "kafedra-planner" "profiles/kafedra-planner/" "Department document, plan, assignment, calendar and provenance workspace"
+      ;;
+    *) die "list expects 'skills', 'agents' or 'profiles'" ;;
   esac
 }
 
@@ -454,28 +460,41 @@ cmd_status(){
 cmd_doctor(){
   "$ROOT/scripts/validate-skills.sh"
   bash -n "$ROOT/install.sh" "$ROOT/bin/ai-skills"
-  local failed=0 path
-  for path in \
-    "$HOME/.agents/skills/skill-agent-orchestrator" \
-    "$HOME/.agents/skills/anti-slop-ui-direction" \
-    "$HOME/.agents/skills/existing-project-integration" \
-    "$HOME/.claude/skills/skill-agent-orchestrator" \
-    "$HOME/.claude/skills/anti-slop-ui-direction" \
-    "$HOME/.claude/skills/existing-project-integration" \
-    "$HOME/.gemini/config/skills/skill-agent-orchestrator" \
-    "$HOME/.gemini/config/skills/anti-slop-ui-direction" \
-    "$HOME/.gemini/config/skills/existing-project-integration" \
-    "$HOME/.codex/agents/ai-skills-orchestrator.toml" \
-    "$HOME/.codex/agents/ui-methodology-director.toml" \
-    "$HOME/.codex/agents/project-integration-architect.toml" \
-    "$HOME/.claude/agents/ai-skills-orchestrator.md" \
-    "$HOME/.claude/agents/ui-methodology-director.md" \
-    "$HOME/.claude/agents/project-integration-architect.md" \
-    "$HOME/.gemini/config/agents/ai-skills-orchestrator/agent.md" \
-    "$HOME/.gemini/config/agents/ui-methodology-director/agent.md" \
-    "$HOME/.gemini/config/agents/project-integration-architect/agent.md"
+  local failed=0 skill agent path
+  for skill in \
+    skill-agent-orchestrator \
+    anti-slop-ui-direction \
+    existing-project-integration \
+    qt-ui-ux-flows \
+    meteo-operational-flows \
+    document-workstation-ux \
+    offline-web-interface-engineering \
+    kafedra-workspace-orchestrator
   do
-    if [[ ! -e "$path" ]]; then warn "missing registration: $path"; failed=1; fi
+    for path in \
+      "$HOME/.agents/skills/$skill" \
+      "$HOME/.claude/skills/$skill" \
+      "$HOME/.gemini/config/skills/$skill"
+    do
+      if [[ ! -e "$path" ]]; then warn "missing registration: $path"; failed=1; fi
+    done
+  done
+  for agent in \
+    ai-skills-orchestrator \
+    ui-methodology-director \
+    project-integration-architect \
+    qt-interface-designer \
+    meteo-workstation-designer \
+    document-workspace-designer \
+    kafedra-workspace-orchestrator
+  do
+    for path in \
+      "$HOME/.codex/agents/$agent.toml" \
+      "$HOME/.claude/agents/$agent.md" \
+      "$HOME/.gemini/config/agents/$agent/agent.md"
+    do
+      if [[ ! -e "$path" ]]; then warn "missing registration: $path"; failed=1; fi
+    done
   done
   [[ $failed -eq 0 ]] || return 1
   ok "Doctor passed"

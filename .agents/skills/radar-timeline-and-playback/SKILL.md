@@ -153,6 +153,13 @@ Priority labels:
 
 When the user zooms/expands timeline, reveal more direct labels. When compact, every hidden label remains available on hover/focus.
 
+## Patterns
+
+- Compact 44–64 px bottom-edge timeline rail with exact selected valid time and accessible slot timestamps.
+- Missing slots remain on their true temporal positions as explicit gaps (`нет файла`, `источник задержан`).
+- Non-color `Факт | Прогноз/Nowcast` divider, per-slot local pending and ±1..2 neighbor prefetch.
+- Strict separation of meteorological data interval from playback FPS (see `meteo-operational-flows` Flow 2).
+
 ## Anti-patterns
 
 - Timeline height 150–300 px for a simple frame sequence.

@@ -57,6 +57,12 @@ Desktop swipe/reveal is secondary enhancement, not primary action. Always expose
 
 Mobile haptic cues translate on desktop primarily into immediate visual state, press/focus/selection change and clear snap behavior. Do not add sounds or decorative vibration analogues unless product specifically requires them.
 
+## Patterns
+
+- Preserve grab offset after `startDragDistance` threshold; snap to valid discrete domain points on release.
+- Normalize `angleDelta` and `pixelDelta` separately and coalesce expensive backend work while keeping preview 1:1 (see `qt-ui-ux-flows` Flow 5).
+- Always provide an accessible keyboard/button alternative for every drag, scrub or wheel action.
+
 ## Anti-patterns
 
 - Object jumps because drag ignores initial grab offset.

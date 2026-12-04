@@ -65,6 +65,13 @@ Frequent changes such as `Факт/Прогноз`, product mode or archive/curr
 
 Hazard colors belong to meteorological meaning. Avoid using the same red/yellow palette for routine UI decoration. A warning must identify phenomenon, area/time and data basis; not just show a generic red banner.
 
+## Patterns
+
+- Map/plot/product canvas dominates the viewport; controls stay compact and contextual.
+- Human-readable model, cycle, valid time, derived `+lead`, unit and freshness age visible within 5 s.
+- Non-color `Факт | Nowcast | Прогноз` boundary + dedicated hazard palette with text/shape cues.
+- Retain previous valid map/plot during local pending updates (see `meteo-operational-flows` and `profiles/meteo-workstation/`).
+
 ## Anti-patterns
 
 - Huge permanent model metadata panel.

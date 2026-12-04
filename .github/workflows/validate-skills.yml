@@ -14,6 +14,8 @@ jobs:
         run: bash scripts/validate-skills.sh
       - name: Validate Docomator document-workstation profile
         run: bash scripts/validate-docomator-profile.sh
+      - name: Validate Qt desktop and meteorological profiles
+        run: bash scripts/validate-qt-meteo-profiles.sh
       - name: Validate installer and platform registrations
         run: bash scripts/validate-package.sh
       - name: Smoke-test installed launcher and bootstrap path
@@ -28,4 +30,5 @@ jobs:
           test ! -L "$HOME/.local/bin/ai-skills"
           grep -q '^# AI Agents Skills managed launcher$' "$HOME/.local/bin/ai-skills"
           "$HOME/.local/bin/ai-skills" doctor
+          "$HOME/.local/bin/ai-skills" list profiles | grep -q 'qt-desktop-ui'
           "$HOME/.local/bin/ai-skills" status | grep -F "Source: $HOME/.local/share/ai-agents-skills"

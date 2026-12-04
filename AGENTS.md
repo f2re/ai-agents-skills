@@ -7,7 +7,7 @@
 1. Не превращай субъективное впечатление в правило. Отделяй универсальный принцип, продуктовый контракт и локальное предпочтение.
 2. Любое правило должно быть сформулировано как действие агента и, где возможно, иметь проверяемый критерий.
 3. Для UI обязательно описывай пользовательский intent, trigger, immediate feedback, pending, success, partial/error, cancellation/recovery и keyboard path.
-4. В каждом skill должны быть явные `Patterns` и `Anti-patterns` или эквивалентные разделы.
+4. В каждом skill должны быть явные `## Patterns` и `## Anti-patterns` (или русские эквиваленты), а размер `SKILL.md` не должен превышать `20 000` байт (детальные таблицы и примеры выносить в `references/` или `profiles/`).
 5. Не переносить web/mobile/Qt-компоненты буквально между стеками. Переносить interaction principle и затем отображать его на фактические primitives проекта.
 6. Не добавлять декоративную анимацию без purpose/frequency анализа. Частые и keyboard-driven действия должны быть мгновенными или почти мгновенными.
 7. Для профессионального интерфейса сначала оптимизировать понимание, плотность и скорость работы, потом декоративность.
@@ -28,3 +28,9 @@
 При работе с Docomator-подобным продуктом сначала проверить фактический проект. Для текущего Docomator canonical interaction spine — `Данные → Шаблон → Выпуск → Результат`; пространство — persistent context, а не дополнительный wizard step. Визуальный template editor организуется вокруг document canvas + contextual inspector; generation — вокруг exact composition/preflight/result; extraction — automatic-first с focused correction.
 
 Конкретная реализация Docomator — local offline web UI. Использовать `offline-web-interface-engineering`, а не `qt-cpp-design-system`, если проект сам не изменил stack. Проверять 320/768/1440, 200% text zoom, keyboard/focus, light/dark, reduced motion, отсутствие page-level horizontal overflow и внешних runtime assets.
+
+## Qt, Meteorological и Kafedra profiles (`profiles/`)
+
+- `profiles/qt-desktop-ui/` + `qt-ui-ux-flows`: сквозные Qt Widgets/QML/C++ флоу (неблокирующий GUI-поток, revision tokens, `QAbstractItemModel`, рекомпозиция панелей, `Qt::Popup`/`QDockWidget`, нормализация `QWheelEvent`, HiDPI 100–200% и keyboard completeness).
+- `profiles/meteo-workstation/` + `meteo-operational-flows`: оперативные метеорологические флоу для Qt/Qwt и offline WebUI карт (valid-time spine + derived `lead`, честные пропуски радара, граница `Факт | Nowcast | Прогноз`, zoom/LOD с гистерезисом, локальный per-layer retry, Qwt LOD с сохранением экстремумов, сравнение моделей/сеток и опасные явления).
+- `profiles/kafedra-planner/`: документно-плановый workspace кафедры без переноса метео-семантик; внутри `kafedra-planner` локальные правила и GRACE имеют приоритет.

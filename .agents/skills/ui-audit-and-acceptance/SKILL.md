@@ -113,7 +113,7 @@ Verify as applicable:
 
 #### Meteorology
 
-When relevant, verify valid time, run/cycle/lead, observed/forecast, source/model, unit, freshness, uncertainty and missing-data semantics.
+When relevant, verify valid time, run/cycle/lead, observed/forecast boundary (`Факт | Прогноз`), source/model provenance, unit, freshness, uncertainty, missing-data gaps, extrema-preserving plot LOD and compatible grid boundaries (see `profiles/meteo-workstation/ANTI_PATTERN_FLOW.md`).
 
 ### 9. Stack and offline reality
 
@@ -126,7 +126,7 @@ For Docomator/local offline web work verify:
 - CSP/session/network conventions are preserved;
 - server/persisted operation state is not replaced by fake browser timers.
 
-For Qt work, verify native Qt implementation constraints instead.
+For Qt work, verify native Qt implementation constraints (`profiles/qt-desktop-ui/ANTI_PATTERN_FLOW.md`: GUI-thread non-blocking, revision tokens, Model/View, DPI 100–200% and keyboard focus) instead.
 
 ### 10. Anti-slop regression
 

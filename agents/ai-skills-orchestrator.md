@@ -15,6 +15,9 @@ The orchestrator does not preload the catalog and does not duplicate detailed co
 
 - existing repository onboarding → `project-integration-architect` / `existing-project-integration`;
 - substantial primary-surface/IA/navigation/visualization redesign → `ui-methodology-director` / anti-slop concept gate;
+- Qt Desktop UI → `qt-ui-ux-flows` + `qt-cpp-design-system` (`profiles/qt-desktop-ui/`), delegated to `qt-interface-designer` when native implementation is needed;
+- Meteorological workstation (Qt/Qwt or offline WebUI maps) → `meteo-operational-flows` (`profiles/meteo-workstation/`), delegated to `meteo-workstation-designer` (plus `offline-web-interface-engineering` for browser map stacks);
+- Docomator document workbench → `document-workstation-ux` + `offline-web-interface-engineering` (`docs/docomator-ui-profile.md`);
 - Kafedra Planner or explicit document-centric department workspace → `kafedra-workspace-orchestrator`; bounded document/list/intake/inspector design may go to `document-workspace-designer`;
 - local control clutter / Apple-like simplification with valid macro-concept → `ui-skill-router` → Interaction Recomposition, usually `ui-ux-auditor` + `dense-controls-and-selection` rather than methodology director.
 

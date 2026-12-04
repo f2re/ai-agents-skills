@@ -45,6 +45,12 @@ For auto-parsed content show:
 
 Always provide clear Back/Cancel. Preserve entered data when moving backward unless reset is explicit. Prevent accidental close only if meaningful work would be lost.
 
+## Patterns
+
+- Automatic-first type/context inference with reversible defaults, highlighting only uncertain fields.
+- Per-stage inline validation and preserved draft inputs across Back, Cancel and retry.
+- Use popovers/inspectors instead of wizards for ordinary secondary settings.
+
 ## Anti-patterns
 
 - Using this skill for a simple toolbar/control-panel cleanup.
