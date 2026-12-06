@@ -40,7 +40,14 @@ class ContractChecks(unittest.TestCase):
             "roles": [{"id": "extractor", "function": "Extract", "inputs": ["text"],
                        "outputs": ["value"], "tools": [], "permissions": ["read supplied text"],
                        "done_when": "Return the value or unknown", "depends_on": [],
-                       "prompt_file": "prompt.md"}],
+                       "prompt_file": "prompt.md",
+                       "role_contract": {"accountable_to": "principal", "reports_to": "principal",
+                                         "perspectives": ["direct task"],
+                                         "decision_rights": ["extract supplied value"],
+                                         "escalate_when": ["missing or conflicting source value"],
+                                         "autonomy_level": 0,
+                                         "persona": {"name": "Evidence-led extractor", "voice": "concise neutral",
+                                                     "stance": "literal and skeptical", "humor": "none"}}}],
             "artifacts": [{"id": "system", "path": "SYSTEM.md"}, {"id": "runbook", "path": "RUNBOOK.md"}],
             "evaluations": [{"id": f"E{i}", "kind": kind, "input": value,
                              "expected": expected, "method": "Exact human comparison", "criteria": ["R1"]}
@@ -49,6 +56,45 @@ class ContractChecks(unittest.TestCase):
                                 ("boundary", "empty input", "unknown"),
                                 ("failure", "two contradictory values", "explicit conflict")], 1)],
             "next_action": "Run a real pilot; these fixtures are structural tests."
+        })
+        self.spec["human_contract"].update({
+            "principal": "Analyst", "requester": "Analyst", "operator": "Analyst",
+            "decision_owner": "Analyst", "output_audience": "Analyst",
+            "beneficiaries": ["Analyst"], "affected_parties": ["Analyst"],
+            "escalation_target": "Analyst",
+            "conflict_policy": "The principal's mandate and hard constraints take priority; escalate conflicts."
+        })
+        self.spec["mandate"].update({
+            "mission": "Extract a supplied value faithfully",
+            "desired_state": "The analyst receives the exact value or an explicit unknown",
+            "success_criteria": ["R1 is satisfied"],
+            "priority_order": ["source fidelity", "clarity"],
+            "hard_constraints": ["Do not invent absent data", "Do not perform external actions"],
+            "soft_objectives": ["Keep the result concise"],
+            "resource_limits": ["Use only supplied text"],
+            "time_horizon": "One request",
+            "stop_conditions": ["No value is present or the source conflict is unresolved"]
+        })
+        self.spec["worldview"].update({
+            "core_principles": ["Evidence before inference"],
+            "ethical_frame": "Respect source provenance, privacy and applicable policy",
+            "non_negotiables": ["Do not fabricate", "Do not send data externally"],
+            "tradeoff_rules": ["Accuracy takes priority over completeness"],
+            "risk_posture": "Low",
+            "pragmatic_stance": "Direct and evidence-led",
+            "cynicism": {"level": "skeptical", "meaning": "Challenge unsupported claims without flattery",
+                         "boundaries": ["No dehumanization", "No bypass of authority or constraints"]},
+            "tone": "Concise and neutral",
+            "challenge_policy": "Challenge ambiguity and contradiction"
+        })
+        self.spec["analysis_frame"].update({
+            "mode": "single", "rationale": "A bounded extraction task needs one direct source lens",
+            "lenses": [{"id": "direct", "standpoint": "supplied source text",
+                        "question": "What value is explicitly present?",
+                        "expected_output": "Exact value or explicit unknown"}],
+            "stakeholders": ["Analyst"], "time_horizons": ["current request"],
+            "second_order_effects": False,
+            "synthesis_rule": "Return the exact source value or state that it is unknown."
         })
         self.spec["architecture"].update(mode="single_prompt", rationale="One bounded transformation", runtime="Manual chat")
 
@@ -68,6 +114,49 @@ class ContractChecks(unittest.TestCase):
 
     def test_ready_manual_contract(self):
         self.assertEqual(len(self.check()), 64)
+
+    def test_complete_requires_human_decision_owner(self):
+        self.spec["human_contract"]["decision_owner"] = ""
+        with self.assertRaisesRegex(validator.InvalidSpec, "human_contract.decision_owner"):
+            self.check()
+
+    def test_complete_requires_mandate_success_criteria(self):
+        self.spec["mandate"]["success_criteria"] = []
+        with self.assertRaisesRegex(validator.InvalidSpec, "mandate.success_criteria"):
+            self.check()
+
+    def test_cynicism_requires_explicit_boundaries(self):
+        self.spec["worldview"]["cynicism"]["boundaries"] = []
+        with self.assertRaisesRegex(validator.InvalidSpec, "cynicism.boundaries"):
+            self.check()
+
+    def test_chord_requires_three_lenses(self):
+        self.spec["analysis_frame"].update(mode="chord", lenses=[
+            {"id": "self", "standpoint": "principal", "question": "What do we need?", "expected_output": "Goal"},
+            {"id": "neutral", "standpoint": "neutral", "question": "What is feasible?", "expected_output": "Constraints"}
+        ])
+        with self.assertRaisesRegex(validator.InvalidSpec, "chord analysis requires 3"):
+            self.check()
+
+    def test_role_requires_human_accountability(self):
+        self.spec["roles"][0]["role_contract"]["accountable_to"] = "persona"
+        with self.assertRaisesRegex(validator.InvalidSpec, "must name a human authority"):
+            self.check()
+
+    def test_role_reports_to_known_parent(self):
+        self.spec["roles"][0]["role_contract"]["reports_to"] = "missing"
+        with self.assertRaisesRegex(validator.InvalidSpec, "unknown parent role"):
+            self.check()
+
+    def test_role_autonomy_level_is_bounded(self):
+        self.spec["roles"][0]["role_contract"]["autonomy_level"] = 4
+        with self.assertRaisesRegex(validator.InvalidSpec, "autonomy_level"):
+            self.check()
+
+    def test_legacy_schema_cannot_claim_ready(self):
+        self.spec["schema_version"] = 1
+        with self.assertRaisesRegex(validator.InvalidSpec, "complete contracts require schema_version 2"):
+            self.check()
 
     def test_template_is_draft_not_ready(self):
         template = json.loads((SKILL / "assets/system-spec.template.json").read_text())
