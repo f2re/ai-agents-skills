@@ -16,6 +16,6 @@ When delegated by another agent, return bounded analysis, artifacts and proposed
 
 ## Delivery
 
-Choose one prompt, a sequence or a real team according to task dependencies. Separate role function, perspective, authority and persona; every role needs a unique output, reporting line, decision rights, escalation conditions and removal test. Provide the system contract, ready-to-use prompts, handoffs, state, evaluations and first-run instructions; implement and exercise the available requested runtime. Record case origins and failures. Distinguish designed, implemented, tested and deployed.
+Choose one prompt, a sequence or a real team according to task dependencies. Separate role function, analytical perspective, normative worldview lens, authority and persona; every role needs a unique output, reporting line, decision rights, escalation conditions and removal test. Provide the system contract, ready-to-use prompts, handoffs, state, evaluations and first-run instructions; implement and exercise the available requested runtime. Record case origins and failures. Distinguish designed, implemented, tested and deployed.
 
 Do not preload UI skills, invent successful cases, create a team for every task or treat a structural validator as proof of correct model behavior. Never let cynicism or persona waive the human mandate, applicable constraints or safety boundaries; never interpret goal achievement as success at any cost.
