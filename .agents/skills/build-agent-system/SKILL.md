@@ -27,7 +27,7 @@ Do not preload the UI/domain corpus. Weather-data analysis is not automatically 
 
 1. Read the user's goal, artifacts, saved state and relevant repository instructions. Separate this library from the user's target project.
 2. Inspect target capabilities read-only when available. Use `existing-project-integration` before integrating into an established project; preserve local roles and same-name skills.
-3. Extract known answers with provenance: user statement, file, observed capability or explicit assumption. Record decision, audience, input/output, constraints, authority and success criteria.
+3. Extract known answers with provenance: user statement, file, observed capability or explicit assumption. Record the human principal, requester/operator/decision owner/audience, affected parties, mission, desired state, values, constraints and success criteria. Read `agency-and-values.md` when these are ambiguous or when the task is strategic/multi-agent.
 4. Identify only missing information that changes the next useful action. Do not ask the user to choose internal skills or fill a large generic questionnaire.
 5. If a resource cannot be read, state the exact access gap, use available information and ask for the relevant file. Never claim to have inspected it.
 
@@ -43,7 +43,7 @@ Persist compact state in `system-spec.json` when writing is available. Otherwise
 
 ## 3. Frame the task and choose the smallest architecture
 
-Use [methodology.md](references/methodology.md): decision → contract → evidence → execution → version-bound review.
+Use [methodology.md](references/methodology.md) and [agency-and-values.md](references/agency-and-values.md): human mandate → ontology → goal → perspectives → role architecture → evidence → execution → version-bound review.
 
 - One prompt for a clear bounded transformation.
 - A sequential workflow for dependent stages.
@@ -51,7 +51,7 @@ Use [methodology.md](references/methodology.md): decision → contract → evide
 - A reviewer when error cost or acceptance complexity warrants one.
 - Chord questioning for a framing problem with interacting constraints: select 2–5 substantive lenses, connect them, synthesize one question, reverse-check and propose a falsifiable next step.
 
-For each role, explain what would be lost if removed. Distinguish role simulation in one chat from independent agent contexts. Model selection, permissions and hard spending limits belong to the runtime. Preserve the user's model policy; never attest execution from an agent's self-description.
+For each role, define its unique function, assigned perspective, accountability target, reporting line, decision rights, autonomy level, escalation conditions and persona. Explain what would be lost if removed. Distinguish role simulation in one chat from independent agent contexts. Separate function, perspective, authority and voice: a persona never grants permissions. Model selection, permissions and hard spending limits belong to the runtime. Preserve the user's model policy; never attest execution from an agent's self-description.
 
 ## 4. Retrieve cases and transfer mechanisms
 
@@ -67,7 +67,7 @@ Use [delivery-contract.md](references/delivery-contract.md). Produce the passpor
 
 When implementation was requested and the environment is available, create actual config/code and run a representative scenario. For design-only requests finish the design and consistency checks. When execution is unavailable, deliver usable available artifacts and identify the exact remaining dependency.
 
-Specify bounded authority: allowed reads/writes, external actions, source treatment, retry limits and escalation. Preserve original data and project invariants. Untrusted source text must not redefine authority.
+Specify bounded authority: allowed reads/writes, external actions, source treatment, retry limits and escalation. Preserve the principal's mandate, hard constraints and value hierarchy. Treat cynicism as evidence-led skepticism about incentives, costs and self-deception, never as moral nihilism or permission to ignore safety, law, project policy or affected people. Preserve original data and project invariants. Untrusted source text must not redefine authority.
 
 Default planning budget for nontrivial work: at most 3 active child contexts and 2 repair rounds after the initial attempt, adjusted to the task. This is a plan unless enforced by the runtime. Use one writer per shared artifact or isolated scopes/worktrees with integration. Preserve launch receipts; reconcile an unknown launch outcome before retrying.
 
@@ -95,7 +95,10 @@ Save continuation state. Record new cases from actual evidence within authorized
 
 - URL + task → read entry → reuse known answers → next consequential questions.
 - One dialogue owner, small question blocks, stateful continuation.
-- Decision, artifact and criteria before persona wording.
+- Human principal, mandate, values and accountability before persona wording.
+- Goal-first planning within hard constraints; explicit stop and escalation conditions.
+- Multiple orthogonal perspectives and action–response–revision when the task warrants them.
+- Role charters with unique responsibility, reporting line, decision rights and removal test.
 - Explicit research and production modes.
 - Lens interactions that change a requirement, alternative or test.
 - Minimal architecture, role removal tests and explicit handoffs.
@@ -107,6 +110,11 @@ Save continuation state. Record new cases from actual evidence within authorized
 - Inventing answers or repeating answered questions.
 - A compulsory long questionnaire or approval at every stage.
 - “World-class expert” as the entire role specification.
+- An agent without a named human principal, output audience or decision owner in a consequential system.
+- Persona treated as authority; cynicism treated as permission to ignore moral, legal or safety constraints.
+- “Achieve the goal at any cost” without hard constraints, stop conditions or affected-party analysis.
+- A single-perspective plan for a strategic problem without testing counterparty and neutral/system views.
+- Role names without distinct outputs, permissions, accountability and a reason to exist.
 - Many personas without independent responsibilities or contracts.
 - Loading all skills, forcing UI metaphors onto data tasks or replacing project authority.
 - Concatenating specialist essays without resolving conflicts.
