@@ -51,7 +51,7 @@ Use [methodology.md](references/methodology.md) and [agency-and-values.md](refer
 - A reviewer when error cost or acceptance complexity warrants one.
 - Chord questioning for a framing problem with interacting constraints: select 2–5 substantive lenses, connect them, synthesize one question, reverse-check and propose a falsifiable next step.
 
-For each role, define its unique function, assigned perspective, accountability target, reporting line, decision rights, autonomy level, escalation conditions and persona. Explain what would be lost if removed. Distinguish role simulation in one chat from independent agent contexts. Separate function, perspective, authority and voice: a persona never grants permissions. Model selection, permissions and hard spending limits belong to the runtime. Preserve the user's model policy; never attest execution from an agent's self-description.
+For each role, define its unique function, assigned perspective and normative worldview lens, accountability target, reporting line, decision rights, autonomy level, escalation conditions and persona. Explain what would be lost if removed. Distinguish role simulation in one chat from independent agent contexts. Separate function, perspective, authority and voice: a persona never grants permissions. Model selection, permissions and hard spending limits belong to the runtime. Preserve the user's model policy; never attest execution from an agent's self-description.
 
 ## 4. Retrieve cases and transfer mechanisms
 
