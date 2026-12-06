@@ -229,6 +229,10 @@ def validate(spec, root, ready=False, spec_path=None):
                 text(reports_to, "role.role_contract.reports_to")
             require(type(charter.get("autonomy_level")) is int and 0 <= charter["autonomy_level"] <= 3,
                     "role.role_contract.autonomy_level: expected integer 0–3")
+            require(isinstance(charter.get("worldview_lens"), str),
+                    "role.role_contract.worldview_lens: expected a string")
+            if complete:
+                text(charter["worldview_lens"], "role.role_contract.worldview_lens")
             for key in ("perspectives", "decision_rights", "escalate_when"):
                 strings(charter.get(key), f"role.role_contract.{key}",
                         nonempty=complete)
