@@ -218,9 +218,15 @@ def validate(spec, root, ready=False, spec_path=None):
             charter = role.get("role_contract")
             require(isinstance(charter, dict), "role.role_contract: expected an object")
             human_targets = ("principal", "decision_owner", "operator", "requester")
-            require(charter.get("accountable_to") in human_targets,
-                    "role.role_contract.accountable_to: must name a human authority")
-            reports_to = text(charter.get("reports_to"), "role.role_contract.reports_to")
+            require(isinstance(charter.get("accountable_to"), str),
+                    "role.role_contract.accountable_to: expected a string")
+            if complete:
+                require(charter["accountable_to"] in human_targets,
+                        "role.role_contract.accountable_to: must name a human authority")
+            reports_to = charter.get("reports_to")
+            require(isinstance(reports_to, str), "role.role_contract.reports_to: expected a string")
+            if complete:
+                text(reports_to, "role.role_contract.reports_to")
             require(type(charter.get("autonomy_level")) is int and 0 <= charter["autonomy_level"] <= 3,
                     "role.role_contract.autonomy_level: expected integer 0–3")
             for key in ("perspectives", "decision_rights", "escalate_when"):
@@ -244,7 +250,7 @@ def validate(spec, root, ready=False, spec_path=None):
         for role in roles:
             require(role["role_contract"]["reports_to"] in role_ids or role["role_contract"]["reports_to"] in human_targets,
                     "role.role_contract.reports_to: unknown parent role or human authority")
-        remaining = set(role_ids)
+    remaining = set(role_ids)
     while remaining:
         available = {key for key in remaining if not (set(dependencies[key]) & remaining)}
         require(bool(available), "role dependencies contain a cycle")
