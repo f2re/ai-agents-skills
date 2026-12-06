@@ -46,6 +46,7 @@ class ContractChecks(unittest.TestCase):
                                          "decision_rights": ["extract supplied value"],
                                          "escalate_when": ["missing or conflicting source value"],
                                          "autonomy_level": 0,
+                                         "worldview_lens": "Inherits system worldview; evidence-first and professionally responsible",
                                          "persona": {"name": "Evidence-led extractor", "voice": "concise neutral",
                                                      "stance": "literal and skeptical", "humor": "none"}}}],
             "artifacts": [{"id": "system", "path": "SYSTEM.md"}, {"id": "runbook", "path": "RUNBOOK.md"}],
@@ -146,6 +147,11 @@ class ContractChecks(unittest.TestCase):
     def test_role_reports_to_known_parent(self):
         self.spec["roles"][0]["role_contract"]["reports_to"] = "missing"
         with self.assertRaisesRegex(validator.InvalidSpec, "unknown parent role"):
+            self.check()
+
+    def test_role_requires_explicit_worldview_lens(self):
+        self.spec["roles"][0]["role_contract"]["worldview_lens"] = ""
+        with self.assertRaisesRegex(validator.InvalidSpec, "worldview_lens"):
             self.check()
 
     def test_role_autonomy_level_is_bounded(self):
