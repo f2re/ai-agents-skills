@@ -4,6 +4,7 @@ Platform-neutral role descriptions. Native definitions live under `integrations/
 
 | Agent | Purpose |
 |---|---|
+| [`agent-system-architect`](agent-system-architect.md) | Adaptive interview, task-specific agents/prompts, evidence-qualified cases, implementation and evaluation. |
 | [`ai-skills-orchestrator`](ai-skills-orchestrator.md) | Multi-area routing, delegation and synthesis; focused UI details are delegated to `ui-skill-router`. |
 | [`project-integration-architect`](project-integration-architect.md) | Safe onboarding into an established repository while preserving local authority. |
 | [`ui-methodology-director`](ui-methodology-director.md) | Macro concept gate for substantial primary-surface/IA redesigns. |

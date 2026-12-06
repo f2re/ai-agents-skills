@@ -6,9 +6,11 @@ fail(){ echo "ERROR: $*" >&2; exit 1; }
 
 bash -n "$ROOT/install.sh" "$ROOT/bin/ai-skills" "$ROOT/scripts/install-ui-skills.sh" "$ROOT/scripts/validate-skills.sh" "$ROOT/scripts/validate-docomator-profile.sh" "$ROOT/scripts/validate-qt-meteo-profiles.sh"
 "$ROOT/scripts/validate-skills.sh"
+python3 "$ROOT/scripts/validate-agent-system-builder.py"
 
 # Canonical agent set: compare names, not a magic numeric count.
 EXPECTED_AGENTS="$(cat <<'EOF'
+agent-system-architect
 ai-skills-orchestrator
 document-workspace-designer
 kafedra-workspace-orchestrator
@@ -134,7 +136,7 @@ mkdir -p "$HOME"
 [[ "$(grep -c 'ai-agents-skills:begin' "$HOME/.codex/AGENTS.md")" -eq 1 ]] || fail "global Codex block duplicated"
 "$ROOT/bin/ai-skills" doctor
 
-for skill in skill-agent-orchestrator anti-slop-ui-direction dense-controls-and-selection existing-project-integration qt-ui-ux-flows meteo-operational-flows document-workstation-ux offline-web-interface-engineering kafedra-workspace-orchestrator kafedra-document-intake kafedra-ux-acceptance; do
+for skill in build-agent-system skill-agent-orchestrator anti-slop-ui-direction dense-controls-and-selection existing-project-integration qt-ui-ux-flows meteo-operational-flows document-workstation-ux offline-web-interface-engineering kafedra-workspace-orchestrator kafedra-document-intake kafedra-ux-acceptance; do
   [[ -L "$HOME/.agents/skills/$skill" ]] || fail "Codex global skill missing: $skill"
   [[ -L "$HOME/.claude/skills/$skill" ]] || fail "Claude global skill missing: $skill"
   [[ -L "$HOME/.gemini/config/skills/$skill" ]] || fail "Antigravity global skill missing: $skill"
@@ -144,7 +146,7 @@ done
 for prof in qt-desktop-ui meteo-workstation docomator kafedra-planner; do
   grep -q "$prof" "$sandbox/profiles.txt" || fail "list profiles missing $prof"
 done
-for agent in ai-skills-orchestrator document-workspace-designer kafedra-workspace-orchestrator ui-methodology-director ui-ux-auditor project-integration-architect; do
+for agent in agent-system-architect ai-skills-orchestrator document-workspace-designer kafedra-workspace-orchestrator ui-methodology-director ui-ux-auditor project-integration-architect; do
   [[ -L "$HOME/.codex/agents/$agent.toml" ]] || fail "Codex global agent missing: $agent"
   [[ -L "$HOME/.claude/agents/$agent.md" ]] || fail "Claude global agent missing: $agent"
   [[ -f "$HOME/.gemini/config/agents/$agent/agent.md" ]] || fail "Antigravity global agent missing: $agent"
@@ -206,6 +208,7 @@ grep -q 'kafedra-workspace-orchestrator' "$project/.ai-agents-skills/INTEGRATION
 [[ -f "$project/.claude/agents/project-integration-architect.md" ]] || fail "Claude integration architect missing"
 [[ -f "$project/.agents/agents/project-integration-architect/agent.md" ]] || fail "Antigravity integration architect missing"
 [[ ! -e "$project/.codex/agents/ui-methodology-director.toml" ]] || fail "integrate staged unrelated library agents before role analysis"
+[[ ! -e "$project/.codex/agents/agent-system-architect.toml" ]] || fail "integrate staged system architect before role analysis"
 [[ ! -e "$project/.claude/agents/ui-ux-auditor.md" ]] || fail "integrate staged unrelated library agents before role analysis"
 [[ ! -e "$project/.codex/agents/kafedra-workspace-orchestrator.toml" ]] || fail "integrate staged Kafedra agent before role analysis"
 [[ ! -e "$project/.claude/agents/document-workspace-designer.md" ]] || fail "integrate staged document agent before role analysis"

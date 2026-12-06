@@ -2,13 +2,34 @@
 
 # AI Agents Skills
 
-**Project-first integration, Anti-Slop macro direction and interaction recomposition for Codex, Claude Code and Google Antigravity**
+**Agent-system design, project-first integration and interface engineering for Codex, Claude Code and Google Antigravity**
 
 [![Validate skills](https://github.com/f2re/ai-agents-skills/actions/workflows/validate-skills.yml/badge.svg)](https://github.com/f2re/ai-agents-skills/actions/workflows/validate-skills.yml)
 
 A reusable engineering layer for coding agents: safe repository integration, UI/UX decision systems, document-automation workstations, offline web UI, native Qt/C++, meteorological workstations, Qwt/scientific visualization, motion/direct manipulation and evidence-based acceptance.
 
 </div>
+
+## Start here: build an agent system from a task
+
+Дайте помощнику эту ссылку и задачу:
+
+```text
+https://github.com/f2re/ai-agents-skills
+Помоги сделать систему агентов для [моя задача].
+```
+
+**For an assistant following this URL to create agents, prompts or an agent system:** read [`build-agent-system/SKILL.md`](.agents/skills/build-agent-system/SKILL.md) first. Reuse known answers, ask 1–3 consequential questions per turn and wait for actual replies. Then build the smallest useful system with ready prompts, contracts, case-based failure tests and first-run instructions. Implement and test what the authorized environment supports. Keep designed, implemented, tested and deployed readiness distinct.
+
+The main conversation owns the interview. Cases carry evidence levels; illustrative examples are not claimed production successes. This route does not preload UI skills or force every task into a multi-agent team.
+
+- [Workflow and deliverables / Как это работает](docs/agent-system-design.md)
+- [Explicit starter prompt](templates/BUILD_AGENT_SYSTEM_PROMPT.md)
+- [Case library and anti-patterns](.agents/skills/build-agent-system/references/cases-and-antipatterns.md)
+- [Agent System Architect](agents/agent-system-architect.md)
+- [Validation scope and observed trials](docs/agent-system-builder-evaluation.md)
+
+A URL is an entry point for an assistant that can read the repository; it does not itself install a skill, provide tools or deploy a service.
 
 ## Why this exists
 
@@ -201,6 +222,7 @@ See:
 | Area | Skill | Purpose |
 |---|---|---|
 | Integration | [`existing-project-integration`](.agents/skills/existing-project-integration/SKILL.md) | Existing-project inventory, authority and collision-safe merge |
+| Agent Systems | [`build-agent-system`](.agents/skills/build-agent-system/SKILL.md) | Adaptive interview, prompts/contracts, case transfer and evaluation |
 | Routing | [`skill-agent-orchestrator`](.agents/skills/skill-agent-orchestrator/SKILL.md) | Multi-area delegation/synthesis |
 | Routing | [`ui-skill-router`](.agents/skills/ui-skill-router/SKILL.md) | Canonical focused UI routing |
 | Concept | [`anti-slop-ui-direction`](.agents/skills/anti-slop-ui-direction/SKILL.md) | Macro concept gate and Design Direction Contract |
@@ -234,6 +256,7 @@ See:
 | Agent | Use for |
 |---|---|
 | [`ai-skills-orchestrator`](agents/ai-skills-orchestrator.md) | Complex multi-area routing and synthesis |
+| [`agent-system-architect`](agents/agent-system-architect.md) | Task-specific agents and prompts through focused questions and evidence-based evaluation |
 | [`project-integration-architect`](agents/project-integration-architect.md) | Existing-repository onboarding only |
 | [`ui-methodology-director`](agents/ui-methodology-director.md) | Macro primary-surface concept direction only |
 | [`ui-ux-auditor`](agents/ui-ux-auditor.md) | Existing UI evidence, flow, control fragmentation/recomposition, acceptance |
@@ -294,12 +317,13 @@ See [`docs/patterns-and-antipatterns.md`](docs/patterns-and-antipatterns.md).
 
 ## Validation
 
-GitHub Actions checks skill structure (including explicit `Patterns`/`Anti-patterns` and size limits), the Docomator profile, Qt desktop & meteorological profiles, canonical 9-agent parity across Codex/Claude/Antigravity, required recomposition registrations, non-destructive project integration, vendor collision handling and the real bootstrap path.
+GitHub Actions checks skill structure (including explicit `Patterns`/`Anti-patterns` and size limits), agent-system contract validation, the Docomator profile, Qt desktop & meteorological profiles, canonical agent parity across Codex/Claude/Antigravity, required registrations, non-destructive project integration, vendor collision handling and the real bootstrap path. Model behavior is assessed separately in the [builder evaluation report](docs/agent-system-builder-evaluation.md).
 
 Run locally:
 
 ```bash
 bash scripts/validate-skills.sh
+python3 scripts/validate-agent-system-builder.py
 bash scripts/validate-docomator-profile.sh
 bash scripts/validate-qt-meteo-profiles.sh
 bash scripts/validate-package.sh

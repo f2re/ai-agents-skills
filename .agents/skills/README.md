@@ -4,6 +4,7 @@ Focused skills are discovered progressively instead of loading one monolithic de
 
 ## Orchestration, integration and concept direction
 
+- [`build-agent-system`](build-agent-system/SKILL.md) — adaptive task interview, minimal agent/prompt architecture, evidence-qualified cases, concrete deliverables and version-bound evaluation.
 - [`skill-agent-orchestrator`](skill-agent-orchestrator/SKILL.md) — multi-area routing/delegation/synthesis; delegates focused UI routing to `ui-skill-router`.
 - [`existing-project-integration`](existing-project-integration/SKILL.md) — project-first onboarding, authority mapping and collision-safe integration.
 - [`ui-skill-router`](ui-skill-router/SKILL.md) — canonical detailed router for focused UI work, including document automation.
@@ -67,6 +68,7 @@ Profile docs: [`profiles/kafedra-planner/README.md`](../../profiles/kafedra-plan
 
 ## Routing rule
 
+- create/improve agents, an agent system or prompts from a task → `build-agent-system` / Agent System Architect; the parent owns the interview;
 - established-repository onboarding → `existing-project-integration` / Project Integration Architect;
 - complex multi-area task → `skill-agent-orchestrator`;
 - Kafedra/document-workspace multi-surface task → `kafedra-workspace-orchestrator` after project-authority inventory;

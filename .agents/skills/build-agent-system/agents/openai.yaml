@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent System Builder"
+  short_description: "Build agent systems through focused questions"
+  default_prompt: "Use $build-agent-system to turn my task into a tested agent workflow through focused questions."

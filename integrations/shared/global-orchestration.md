@@ -3,6 +3,7 @@
 A shared skill/agent catalog is installed on this machine. Use it by progressive disclosure, not by loading every skill body.
 
 - Start from task intent and available skill descriptions. Activate the smallest useful set of skills.
+- To create or improve an agent system, individual agents or prompts, use `build-agent-system` / `agent-system-architect`. Keep the interview in the parent, reuse answers, ask 1–3 consequential questions at a time and deliver concrete prompts/contracts/evaluations. Distinguish design, implementation, testing and deployment.
 - When integrating/reconciling this catalog with an **existing repository**, route first to `existing-project-integration` / `project-integration-architect`. Inventory current project instructions, roles, skills, rules and design memory before adding anything; project-local artifacts are authoritative.
 - For multi-area UI/UX work, use `skill-agent-orchestrator`; for a single UI area, route directly to the matching skill.
 - For Kafedra Planner or an explicitly document-centric department workspace, route multi-surface work through `kafedra-workspace-orchestrator` and bounded document/list/intake/inspector work through `document-workspace-designer`. Inside an established Kafedra repository, local project roles and governance remain authoritative; do not load meteorological skills for document work.

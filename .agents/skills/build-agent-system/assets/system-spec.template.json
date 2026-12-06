@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "system_id": "",
+  "spec_version": "0.1",
+  "readiness": "draft",
+  "objective": "",
+  "audience": "",
+  "inputs": [],
+  "outputs": [],
+  "invariants": [],
+  "known_answers": [],
+  "assumptions": [],
+  "open_questions": [],
+  "decisions": [],
+  "architecture": {
+    "mode": "undecided",
+    "rationale": "",
+    "runtime": "",
+    "model_verification": "unverified"
+  },
+  "budget": {
+    "max_active_agents": 3,
+    "max_repair_rounds": 2,
+    "enforcement": "planning_only"
+  },
+  "requirements": [],
+  "roles": [],
+  "artifacts": [],
+  "implementation_files": [],
+  "selected_cases": [],
+  "evaluations": [],
+  "results": [],
+  "deployment_evidence": "",
+  "next_action": "Fill the task contract from real user answers and available artifacts."
+}
