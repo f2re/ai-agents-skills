@@ -42,7 +42,7 @@ class ContractChecks(unittest.TestCase):
                        "done_when": "Return the value or unknown", "depends_on": [],
                        "prompt_file": "prompt.md",
                        "role_contract": {"accountable_to": "principal", "reports_to": "principal",
-                                         "perspectives": ["direct task"],
+                                         "perspectives": ["direct"],
                                          "decision_rights": ["extract supplied value"],
                                          "escalate_when": ["missing or conflicting source value"],
                                          "autonomy_level": 0,
@@ -152,6 +152,11 @@ class ContractChecks(unittest.TestCase):
     def test_role_requires_explicit_worldview_lens(self):
         self.spec["roles"][0]["role_contract"]["worldview_lens"] = ""
         with self.assertRaisesRegex(validator.InvalidSpec, "worldview_lens"):
+            self.check()
+
+    def test_role_reporting_cycle(self):
+        self.spec["roles"][0]["role_contract"]["reports_to"] = "extractor"
+        with self.assertRaisesRegex(validator.InvalidSpec, "reporting lines contain a cycle"):
             self.check()
 
     def test_role_autonomy_level_is_bounded(self):
