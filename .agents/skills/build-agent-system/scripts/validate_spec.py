@@ -207,6 +207,8 @@ def validate(spec, root, ready=False, spec_path=None):
         require(type(requirement.get("required")) is bool, "requirements.required: expected boolean")
     roles = records(spec, "roles")
     role_ids = identifiers(roles, "roles")
+    analysis_lens_ids = ({lens["id"] for lens in spec["analysis_frame"]["lenses"]}
+                         if spec["schema_version"] == 2 else set())
     dependencies = {}
     checked_paths = set()
     for role in roles:
@@ -233,9 +235,14 @@ def validate(spec, root, ready=False, spec_path=None):
                     "role.role_contract.worldview_lens: expected a string")
             if complete:
                 text(charter["worldview_lens"], "role.role_contract.worldview_lens")
-            for key in ("perspectives", "decision_rights", "escalate_when"):
+            perspectives = strings(charter.get("perspectives"), "role.role_contract.perspectives",
+                                     nonempty=complete)
+            for key in ("decision_rights", "escalate_when"):
                 strings(charter.get(key), f"role.role_contract.{key}",
                         nonempty=complete)
+            if complete:
+                require(set(perspectives) <= analysis_lens_ids,
+                        "role.role_contract.perspectives: references an unknown analysis lens")
             persona = charter.get("persona")
             require(isinstance(persona, dict), "role.role_contract.persona: expected an object")
             for key in ("name", "voice", "stance", "humor"):
@@ -254,6 +261,14 @@ def validate(spec, root, ready=False, spec_path=None):
         for role in roles:
             require(role["role_contract"]["reports_to"] in role_ids or role["role_contract"]["reports_to"] in human_targets,
                     "role.role_contract.reports_to: unknown parent role or human authority")
+        reporting = {role["id"]: role["role_contract"]["reports_to"] for role in roles}
+        for role_id in role_ids:
+            visited = set()
+            cursor = role_id
+            while cursor in reporting:
+                require(cursor not in visited, "role reporting lines contain a cycle")
+                visited.add(cursor)
+                cursor = reporting[cursor]
     remaining = set(role_ids)
     while remaining:
         available = {key for key in remaining if not (set(dependencies[key]) & remaining)}
