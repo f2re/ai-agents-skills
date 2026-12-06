@@ -1,10 +1,56 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "system_id": "",
-  "spec_version": "0.1",
+  "spec_version": "0.2",
   "readiness": "draft",
   "objective": "",
   "audience": "",
+  "human_contract": {
+    "principal": "",
+    "requester": "",
+    "operator": "",
+    "decision_owner": "",
+    "output_audience": "",
+    "beneficiaries": [],
+    "affected_parties": [],
+    "escalation_target": "",
+    "conflict_policy": ""
+  },
+  "mandate": {
+    "mission": "",
+    "desired_state": "",
+    "success_criteria": [],
+    "priority_order": [],
+    "hard_constraints": [],
+    "soft_objectives": [],
+    "resource_limits": [],
+    "time_horizon": "",
+    "stop_conditions": []
+  },
+  "worldview": {
+    "core_principles": [],
+    "ethical_frame": "",
+    "non_negotiables": [],
+    "tradeoff_rules": [],
+    "risk_posture": "",
+    "pragmatic_stance": "",
+    "cynicism": {
+      "level": "unspecified",
+      "meaning": "",
+      "boundaries": []
+    },
+    "tone": "",
+    "challenge_policy": ""
+  },
+  "analysis_frame": {
+    "mode": "single",
+    "rationale": "",
+    "lenses": [],
+    "stakeholders": [],
+    "time_horizons": [],
+    "second_order_effects": false,
+    "synthesis_rule": ""
+  },
   "inputs": [],
   "outputs": [],
   "invariants": [],
@@ -31,5 +77,5 @@
   "evaluations": [],
   "results": [],
   "deployment_evidence": "",
-  "next_action": "Fill the task contract from real user answers and available artifacts."
+  "next_action": "Fill the human contract, mandate, worldview, analysis frame and role charters from real answers."
 }
