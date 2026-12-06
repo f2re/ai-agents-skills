@@ -21,9 +21,10 @@ https://github.com/f2re/ai-agents-skills
 
 **For an assistant following this URL to create agents, prompts or an agent system:** read [`build-agent-system/SKILL.md`](.agents/skills/build-agent-system/SKILL.md) first. Reuse known answers, ask 1–3 consequential questions per turn and wait for actual replies. Then build the smallest useful system with ready prompts, contracts, case-based failure tests and first-run instructions. Implement and test what the authorized environment supports. Keep designed, implemented, tested and deployed readiness distinct.
 
-The main conversation owns the interview. Cases carry evidence levels; illustrative examples are not claimed production successes. This route does not preload UI skills or force every task into a multi-agent team.
+The main conversation owns the interview. The builder first identifies the human principal, decision owner, mission, worldview, ethical constraints, affected parties and authority chain; then it selects perspectives and roles by unique function. Cynicism is treated as skeptical realism, never as a waiver of constraints. Cases carry evidence levels; illustrative examples are not claimed production successes. This route does not preload UI skills or force every task into a multi-agent team.
 
 - [Workflow and deliverables / Как это работает](docs/agent-system-design.md)
+- [Human mandate, values, multi-perspective analysis and role charters](.agents/skills/build-agent-system/references/agency-and-values.md)
 - [Explicit starter prompt](templates/BUILD_AGENT_SYSTEM_PROMPT.md)
 - [Case library and anti-patterns](.agents/skills/build-agent-system/references/cases-and-antipatterns.md)
 - [Agent System Architect](agents/agent-system-architect.md)
@@ -222,7 +223,7 @@ See:
 | Area | Skill | Purpose |
 |---|---|---|
 | Integration | [`existing-project-integration`](.agents/skills/existing-project-integration/SKILL.md) | Existing-project inventory, authority and collision-safe merge |
-| Agent Systems | [`build-agent-system`](.agents/skills/build-agent-system/SKILL.md) | Adaptive interview, prompts/contracts, case transfer and evaluation |
+| Agent Systems | [`build-agent-system`](.agents/skills/build-agent-system/SKILL.md) | Human mandate, values, perspectives, role architecture, prompts/contracts, case transfer and evaluation |
 | Routing | [`skill-agent-orchestrator`](.agents/skills/skill-agent-orchestrator/SKILL.md) | Multi-area delegation/synthesis |
 | Routing | [`ui-skill-router`](.agents/skills/ui-skill-router/SKILL.md) | Canonical focused UI routing |
 | Concept | [`anti-slop-ui-direction`](.agents/skills/anti-slop-ui-direction/SKILL.md) | Macro concept gate and Design Direction Contract |
@@ -295,6 +296,11 @@ Project integration uses a non-destructive authority-map model rather than rewri
 ## Core anti-patterns
 
 - one giant designer prompt;
+- an agent with no named human principal or decision owner;
+- persona or cynicism treated as authority to ignore constraints;
+- “achieve the goal at any cost” without hard constraints and stop conditions;
+- one-sided strategic analysis without a justified perspective choice;
+- named roles without distinct outputs, accountability and a removal test;
 - duplicate routers with diverging UI rules;
 - methodology director for a local five-control cleanup;
 - fixing multiple dropdowns one by one without cluster recomposition;
