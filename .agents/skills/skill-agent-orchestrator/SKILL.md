@@ -17,6 +17,10 @@ The job is **multi-area routing, delegation and synthesis**, not detailed UI pat
 6. Load a specialist agent only when its bounded workstream adds value.
 7. Keep requirements, cross-cutting decisions and final integration in the parent thread.
 
+## Agent and prompt system design
+
+Before UI routing, requests to create or improve agents, prompts or an agent system use `build-agent-system` / `agent-system-architect`. The parent owns the adaptive interview; a delegated architect returns bounded work and proposed questions. This upstream design route does not replace the existing UI/domain execution routes below.
+
 ## Gate 1 — existing-project onboarding
 
 If the task installs, migrates, reconciles or integrates this catalog into an established repository with project instructions/design docs/skills/agents/rules, route first to `existing-project-integration` / `project-integration-architect`.

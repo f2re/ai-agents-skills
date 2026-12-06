@@ -25,6 +25,10 @@ The parent agent classifies the request along these axes:
 
 Then it chooses the smallest sufficient toolset.
 
+## Agent-system design route
+
+For creation or improvement of agents, agent systems and prompts, start with `build-agent-system` / `agent-system-architect`. The main assistant retains interview state and asks only the next consequential questions. This route produces contracts, role prompts, evidence-qualified case transfers, evaluations and available implementation. It precedes execution of the eventual domain workflow; weather-data analysis does not automatically require UI roles. See [agent-system-design.md](agent-system-design.md).
+
 ## Existing-project integration gate
 
 When the task is to install or reconcile this library with a repository that already has project memory, skills, agents, rules, design docs or role conventions, use `existing-project-integration` / `project-integration-architect` **before** normal role delegation.

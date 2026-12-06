@@ -13,6 +13,7 @@ The orchestrator does not preload the catalog and does not duplicate detailed co
 
 ## Special gates and domain profiles
 
+- creating/improving agents, prompts or agent systems → `build-agent-system` / `agent-system-architect`; retain interview ownership in the parent;
 - existing repository onboarding → `project-integration-architect` / `existing-project-integration`;
 - substantial primary-surface/IA/navigation/visualization redesign → `ui-methodology-director` / anti-slop concept gate;
 - Qt Desktop UI → `qt-ui-ux-flows` + `qt-cpp-design-system` (`profiles/qt-desktop-ui/`), delegated to `qt-interface-designer` when native implementation is needed;

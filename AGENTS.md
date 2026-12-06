@@ -23,6 +23,10 @@
 17. Anti-slop — decision system, не визуальный стиль: genericity/templateability tests применяются к organizing logic и primary work surface, а не для изобретения нестандартных замен обычным platform controls.
 18. Интеграция в существующий репозиторий обязана быть project-first: не переписывать `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `DESIGN.md`, локальные skills/agents/rules ради регистрации пакета; сначала inventory и authority map, затем native discovery, а semantic merge — только минимальный и обоснованный.
 
+## Разработка агентов и промптов
+
+Для создания или улучшения агентных систем использовать `build-agent-system`: цель и критерии → адаптивные вопросы → минимальная архитектура → промпты/контракты → испытания версии. Сохранять ответы и полномочия пользователя, различать происхождение кейса и его исход. Не выдавать синтетические примеры за успешные внедрения, структурную проверку за проверку поведения или проектный комплект за развёрнутую систему. UI/domain-навыки подключать по фактической задаче.
+
 ## Docomator profile
 
 При работе с Docomator-подобным продуктом сначала проверить фактический проект. Для текущего Docomator canonical interaction spine — `Данные → Шаблон → Выпуск → Результат`; пространство — persistent context, а не дополнительный wizard step. Визуальный template editor организуется вокруг document canvas + contextual inspector; generation — вокруг exact composition/preflight/result; extraction — automatic-first с focused correction.

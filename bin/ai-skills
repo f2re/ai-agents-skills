@@ -462,6 +462,7 @@ cmd_doctor(){
   bash -n "$ROOT/install.sh" "$ROOT/bin/ai-skills"
   local failed=0 skill agent path
   for skill in \
+    build-agent-system \
     skill-agent-orchestrator \
     anti-slop-ui-direction \
     existing-project-integration \
@@ -480,6 +481,7 @@ cmd_doctor(){
     done
   done
   for agent in \
+    agent-system-architect \
     ai-skills-orchestrator \
     ui-methodology-director \
     project-integration-architect \
