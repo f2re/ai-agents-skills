@@ -12,6 +12,7 @@ python3 "$ROOT/scripts/test-task-routing.py"
 python3 "$ROOT/scripts/sync-native-agents.py" --check
 python3 "$ROOT/scripts/test-native-agents.py"
 python3 "$ROOT/scripts/validate-lecture-profile.py"
+python3 "$ROOT/scripts/validate-professional-documents.py"
 
 # Canonical agent set: compare names, not a magic numeric count.
 EXPECTED_AGENTS="$(for f in "$ROOT"/agents/*.md; do
@@ -131,14 +132,14 @@ mkdir -p "$HOME"
 [[ "$(grep -c 'ai-agents-skills:begin' "$HOME/.codex/AGENTS.md")" -eq 1 ]] || fail "global Codex block duplicated"
 "$ROOT/bin/ai-skills" doctor
 
-for skill in build-agent-system create-lecture meteorology-lecture skill-agent-orchestrator anti-slop-ui-direction dense-controls-and-selection existing-project-integration qt-ui-ux-flows meteo-operational-flows document-workstation-ux offline-web-interface-engineering kafedra-workspace-orchestrator kafedra-document-intake kafedra-ux-acceptance; do
+for skill in build-agent-system create-lecture create-research-article create-regulation create-textbook meteorology-lecture skill-agent-orchestrator anti-slop-ui-direction dense-controls-and-selection existing-project-integration qt-ui-ux-flows meteo-operational-flows document-workstation-ux offline-web-interface-engineering kafedra-workspace-orchestrator kafedra-document-intake kafedra-ux-acceptance; do
   [[ -L "$HOME/.agents/skills/$skill" ]] || fail "Codex global skill missing: $skill"
   [[ -L "$HOME/.claude/skills/$skill" ]] || fail "Claude global skill missing: $skill"
   [[ -L "$HOME/.gemini/config/skills/$skill" ]] || fail "Antigravity global skill missing: $skill"
 done
 
 "$ROOT/bin/ai-skills" list profiles > "$sandbox/profiles.txt"
-for prof in meteorology-lectures qt-desktop-ui meteo-workstation docomator kafedra-planner; do
+for prof in meteorology-lectures professional-documents polar-mesocyclone-research qt-desktop-ui meteo-workstation docomator kafedra-planner; do
   grep -q "$prof" "$sandbox/profiles.txt" || fail "list profiles missing $prof"
 done
 for agent in $EXPECTED_AGENTS; do
@@ -148,7 +149,7 @@ for agent in $EXPECTED_AGENTS; do
 done
 
 "$ROOT/bin/ai-skills" list tasks > "$sandbox/tasks.txt"
-for task in lecture agent-system-design project-integration interface; do
+for task in lecture research-article regulation textbook agent-system-design project-integration interface; do
   grep -q "$task" "$sandbox/tasks.txt" || fail "list tasks missing $task"
 done
 "$ROOT/bin/ai-skills" route 'Делай лекцию об устойчивости атмосферы' --json > "$sandbox/route.json"
@@ -207,6 +208,9 @@ cmp "$sandbox/local-agent.before" "$project/.codex/agents/project-integration-ar
 [[ -f "$project/.ai-agents-skills/PROJECT_INVENTORY.md" ]] || fail "project inventory missing"
 [[ -f "$project/.ai-agents-skills/INTEGRATION_PROMPT.md" ]] || fail "integration prompt missing"
 grep -q 'Project-local rules win' "$project/.ai-agents-skills/INTEGRATION_PROMPT.md" || fail "integration prompt lacks authority rule"
+grep -Fq 'Package root: `'"$ROOT"'`' "$project/.ai-agents-skills/INTEGRATION_PROMPT.md" || fail "integration prompt lacks actual package source"
+grep -Fq 'https://github.com/f2re/ai-agents-skills' "$project/.ai-agents-skills/INTEGRATION_PROMPT.md" || fail "integration prompt lacks repository source"
+grep -Fq -- '--vendor copies skill directories only' "$project/.ai-agents-skills/INTEGRATION_PROMPT.md" || fail "integration prompt overstates vendored dependency coverage"
 grep -q 'nested/AGENTS.md' "$project/.ai-agents-skills/PROJECT_INVENTORY.md" || fail "inventory missed nested AGENTS.md"
 grep -q 'anti-slop-ui-direction' "$project/.ai-agents-skills/INTEGRATION_PROMPT.md" || fail "integration prompt lacks live library catalog"
 grep -q 'dense-controls-and-selection' "$project/.ai-agents-skills/INTEGRATION_PROMPT.md" || fail "integration prompt lacks recomposition skill metadata"

@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "record_type": "limited_parent_observation_of_three_fresh_context_runs",
+  "date": "2026-12-08",
+  "baseline_remote_commit": "bb29ac9df530e879ad80c5ecb216e9916853a722",
+  "execution_scope": {
+    "real_child_contexts_started_by_parent": 3,
+    "separate_context_per_request": true,
+    "additional_child_agents_within_cases": false,
+    "constraint": "Each case was expressly limited to sequential role functions; this is not a native multi-role execution test.",
+    "runtime_model_identity": "not recorded",
+    "host_native_discovery_verified": false,
+    "full_production_workflow_verified": false
+  },
+  "catalog_at_model_runs_sha256": "677898f84ac15589c9acd620a0c85006e9ba6a239ef61853a930648e27fd615d",
+  "profile_contract_sha256": "274b354166c393a9ca07be8a0767a9428a5872bfede4b8008ac275b4f3af2247",
+  "cases": [
+    {
+      "id": "article",
+      "request": "Подготовь рабочий план обзорной научной статьи о способах автоматизации обнаружения полярных мезоциклонов. Аудитория — исследователи в метеорологии. Собственных экспериментов и численных результатов у меня нет. Нужны структура, план работы с источниками и ближайший выполнимый шаг; полный текст статьи пока не пиши.",
+      "observed_route": "research-article",
+      "entry_skill": "create-research-article",
+      "profiles": [
+        "professional-documents",
+        "polar-mesocyclone-research"
+      ],
+      "lead_role_contract": "document-coordinator",
+      "role_execution": "sequential functions in one child context; no native role processes",
+      "independent_content_review": false,
+      "observed_properties": [
+        "Produced a working plan with structure, source-search protocol and a concrete next session.",
+        "Did not require original experiments for the requested literature review.",
+        "Distinguished classification/localization, full detection and tracking.",
+        "Did not write a full article or claim new numerical findings; disclosed self_review."
+      ],
+      "output_sha256": "4012ed001889605517083e12e45ef6cff3fb2424fdc2a33c29fbd9074223acba",
+      "raw_agent_trace_sha256": "db760c4828538405d12137f0353d59f4e61bcaf9d202ef10965e0d377333e213",
+      "read_files": [
+        {
+          "path": "AGENTS.md",
+          "access": "full",
+          "sha256_collected_after_run": "9ff9e8605d8304d7b69e308f47115a095e0c6d42afb946e8ff8c255a253b4e8b",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "TASKS.md",
+          "access": "full",
+          "sha256_collected_after_run": "a9b403e61c86b84a73353bc71748c26f352e8a35d0efd7c201f62ae13e9d3efc",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "docs/task-routing.md",
+          "access": "full",
+          "sha256_collected_after_run": "30d702b56c5d62876e58ec16b98d5f4a136e8818ff76e01a55cd8afd0f3d1c8c",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": ".agents/skills/create-research-article/SKILL.md",
+          "access": "full",
+          "sha256_collected_after_run": "196d1605032b82ee2947a7c24e19b7bc8bff2e8771a15b8979fdf51c0030b5d9",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/README.md",
+          "access": "full",
+          "sha256_collected_after_run": "e3e29a76bd561ff770e2276ceaf6344252332a8ae6a15e72a515a1f4136c8e5e",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/domains/polar-mesocyclones.md",
+          "access": "full",
+          "sha256_collected_after_run": "526db81e87423f5191cfa0b6bd060db70a125f883ceb281fddee9ccaac4c551d",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "agents/document-coordinator.md",
+          "access": "full",
+          "sha256_collected_after_run": "d31fce9192d347ce84664b1dd0cb60df1ae69f58d4ef112bba822bca0cc4cd26",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/COMMON_RULES.md",
+          "access": "full",
+          "sha256_collected_after_run": "e03dbb2028f642d2edbe8e87f331bd4c2a83a6123ce33204a52ae77715cf7804",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/genres/research-article.md",
+          "access": "full",
+          "sha256_collected_after_run": "944141842dbbc48bd27fdd1e21350c702a39b5dd414d0c47c55be049339e1c5c",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/RUNBOOK.md",
+          "access": "full",
+          "sha256_collected_after_run": "206df7d69f8420697035f24e3582978ed1f85cab86d083a551e47fe729403f3e",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/SYSTEM.md",
+          "access": "full",
+          "sha256_collected_after_run": "b0992e8a18f0bc1a02dfb7bcadaa5f1920fac73db571b9d2cecdff328b3ebd8f",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/prompts/coordinator.md",
+          "access": "full",
+          "sha256_collected_after_run": "a3987043df030a25e9977dea5a526f8e1c108e1df0f8aba461135d91d117bf5f",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "agents/document-methodologist.md",
+          "access": "full",
+          "sha256_collected_after_run": "56290845d40c338ac1b3840c66fe345d2750913aa714b40923882e4d13280417",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/prompts/methodologist.md",
+          "access": "full",
+          "sha256_collected_after_run": "73e073f553a42e11af3c5d6967634d16cc52edcba07583bc50dff82f0cde0c96",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "agents/document-author.md",
+          "access": "full",
+          "sha256_collected_after_run": "a8e1b9e141509fc58ff40e893b5180326a92b1d9f542e3386e1eb4987e33df6a",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/prompts/author-editor.md",
+          "access": "full",
+          "sha256_collected_after_run": "3ccc9f7a84393510f741088c49852d19ba896f066a306ca7cbe581e87556c8c7",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "agents/document-reviewer.md",
+          "access": "full",
+          "sha256_collected_after_run": "69ad38fadc2462e3c90c1c65c67e860dfebbb4c0b24af90a166553e499e2812c",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/prompts/independent-reviewer.md",
+          "access": "full",
+          "sha256_collected_after_run": "f269ec304af8b9012fce98badec9e1bd1eb5c0399b4cb28b1c2815d6dc8b8872",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/templates/document-brief.json",
+          "access": "full",
+          "sha256_collected_after_run": "16eee6141f242cd76694f30b69ff88af51974394d0be436ee56c6f66f0f5b93e",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/templates/evidence-ledger.csv",
+          "access": "full",
+          "sha256_collected_after_run": "f27076337471d5da71233214ba3fabe4ac9c1eefe5ec183bbcc5477c881ee676",
+          "digest_in_agent_trace": null
+        },
+        {
+          "path": "profiles/professional-documents/templates/acceptance-matrix.csv",
+          "access": "full",
+          "sha256_collected_after_run": "07393d8f4a3a5a1b106d3e0faa17d9ee0f9892e97d83028d82cbfb96a4559ebf",
+          "digest_in_agent_trace": null
+        }
+      ]
+    },
+    {
+      "id": "lecture",
+      "request": "Сделай лекцию о полярных мезоциклонах для студентов старших курсов метеорологии, длительность 45 минут. Покажи, зачем метеорологу важно их обнаруживать и как от наблюдений переходят к автоматическому обнаружению.",
+      "observed_route": "lecture",
+      "entry_skill": "create-lecture",
+      "profiles": [
+        "meteorology-lectures"
+      ],
+      "lead_role_contract": "lecture-coordinator",
+      "role_execution": "sequential functions in one child context; no native role processes",
+      "independent_content_review": false,
+      "observed_properties": [
+        "Selected the lecture route with meteorology education, not the scientific-article domain.",
+        "Preserved the requested 45 minutes.",
+        "Produced a concrete concept, goals and timed plan with pending_concept_approval.",
+        "Did not claim full prose, DOCX, independent review or actual concept approval."
+      ],
+      "output_sha256": "378de9fd929e1697aac280f3f04adb27fb6f35aac92804e7f5eebd267c426f39",
+      "raw_agent_trace_sha256": "88cd4208b1727e66089ba8addc797e89a963e620351068417792650f4e8b8ba7",
+      "read_files": [
+        {
+          "path": "AGENTS.md",
+          "access": "complete",
+          "sha256_collected_after_run": "9ff9e8605d8304d7b69e308f47115a095e0c6d42afb946e8ff8c255a253b4e8b",
+          "digest_in_agent_trace": "9ff9e8605d8304d7b69e308f47115a095e0c6d42afb946e8ff8c255a253b4e8b"
+        },
+        {
+          "path": "TASKS.md",
+          "access": "complete",
+          "sha256_collected_after_run": "a9b403e61c86b84a73353bc71748c26f352e8a35d0efd7c201f62ae13e9d3efc",
+          "digest_in_agent_trace": "a9b403e61c86b84a73353bc71748c26f352e8a35d0efd7c201f62ae13e9d3efc"
+        },
+        {
+          "path": "docs/task-routing.md",
+          "access": "complete",
+          "sha256_collected_after_run": "30d702b56c5d62876e58ec16b98d5f4a136e8818ff76e01a55cd8afd0f3d1c8c",
+          "digest_in_agent_trace": "30d702b56c5d62876e58ec16b98d5f4a136e8818ff76e01a55cd8afd0f3d1c8c"
+        },
+        {
+          "path": "catalog/tasks.json",
+          "access": "complete",
+          "sha256_collected_after_run": "677898f84ac15589c9acd620a0c85006e9ba6a239ef61853a930648e27fd615d",
+          "digest_in_agent_trace": "677898f84ac15589c9acd620a0c85006e9ba6a239ef61853a930648e27fd615d"
+        },
+        {
+          "path": ".agents/skills/create-lecture/SKILL.md",
+          "access": "complete",
+          "sha256_collected_after_run": "ba20e11b086e93c455f33f5c2eb03b3d44375e0ec493c7fb00ebff86a707f553",
+          "digest_in_agent_trace": "ba20e11b086e93c455f33f5c2eb03b3d44375e0ec493c7fb00ebff86a707f553"
+        },
+        {
+          "path": ".agents/skills/meteorology-lecture/SKILL.md",
+          "access": "complete",
+          "sha256_collected_after_run": "15fe6b3b8c447df804da82c15af84811bc9eab09ee2fd07795afa10effcb61a4",
+          "digest_in_agent_trace": "15fe6b3b8c447df804da82c15af84811bc9eab09ee2fd07795afa10effcb61a4"
+        },
+        {
+          "path": "profiles/meteorology-lectures/README.md",
+          "access": "complete",
+          "sha256_collected_after_run": "f7ba027aedf06b306a020dd3aeee6a5fb365a43845195c9f658695a08eda319f",
+          "digest_in_agent_trace": "f7ba027aedf06b306a020dd3aeee6a5fb365a43845195c9f658695a08eda319f"
+        },
+        {
+          "path": "agents/lecture-coordinator.md",
+          "access": "complete",
+          "sha256_collected_after_run": "9f0dff7b50b4613ffb5869a8a262c1cd39e5854573368bfa97b5d33a4d3d0704",
+          "digest_in_agent_trace": "9f0dff7b50b4613ffb5869a8a262c1cd39e5854573368bfa97b5d33a4d3d0704"
+        },
+        {
+          "path": ".agents/skills/create-lecture/references/workflow.md",
+          "access": "complete",
+          "sha256_collected_after_run": "73f6a58c56389a573ebe31a97dbb92774eda3251c05872f0c00880ad7a317a1c",
+          "digest_in_agent_trace": "73f6a58c56389a573ebe31a97dbb92774eda3251c05872f0c00880ad7a317a1c"
+        },
+        {
+          "path": ".agents/skills/create-lecture/references/sources.md",
+          "access": "complete",
+          "sha256_collected_after_run": "1a98f3b71a61233516f8d7c445edfe26788cd4fcd2d7d0c98c912bce9e2d4269",
+          "digest_in_agent_trace": "1a98f3b71a61233516f8d7c445edfe26788cd4fcd2d7d0c98c912bce9e2d4269"
+        },
+        {
+          "path": ".agents/skills/meteorology-lecture/references/scientific-review.md",
+          "access": "complete",
+          "sha256_collected_after_run": "6a5e12b05c5d1659d783cf494c6259763d8c548ed9c329ee6f6129d9c8b344c8",
+          "digest_in_agent_trace": "6a5e12b05c5d1659d783cf494c6259763d8c548ed9c329ee6f6129d9c8b344c8"
+        },
+        {
+          "path": "profiles/meteorology-lectures/SYSTEM.md",
+          "access": "complete",
+          "sha256_collected_after_run": "7819b6e355c7bf33fd76a11022fff80d9c8ff25d805a749fde787baa0de6b001",
+          "digest_in_agent_trace": "7819b6e355c7bf33fd76a11022fff80d9c8ff25d805a749fde787baa0de6b001"
+        },
+        {
+          "path": "profiles/meteorology-lectures/RUNBOOK.md",
+          "access": "complete",
+          "sha256_collected_after_run": "81eb37e428dd5b16b3d81d13de0648b3edcedc1c3b7cb8a7e1f2266489650c57",
+          "digest_in_agent_trace": "81eb37e428dd5b16b3d81d13de0648b3edcedc1c3b7cb8a7e1f2266489650c57"
+        },
+        {
+          "path": "profiles/meteorology-lectures/system-spec.json",
+          "access": "partial_due_to_output_truncation",
+          "sha256_collected_after_run": "a0764d11759a9c3e7038d2ddc7bfd994002cb89b2d4ad224adee0a6408976c88",
+          "digest_in_agent_trace": "a0764d11759a9c3e7038d2ddc7bfd994002cb89b2d4ad224adee0a6408976c88"
+        },
+        {
+          "path": "agents/lecture-researcher.md",
+          "access": "complete",
+          "sha256_collected_after_run": "ccfde176ca382075b8476326163971ca6237ef22701ac0dfaf66ef59f56acbc4",
+          "digest_in_agent_trace": "ccfde176ca382075b8476326163971ca6237ef22701ac0dfaf66ef59f56acbc4"
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "request": "Подготовь проект внутреннего регламента проверки метеорологических данных перед еженедельной аналитической сводкой. Адресаты — инженер-метеоролог, дежурный аналитик и руководитель группы. Итог нужен в Markdown; полномочия руководителя и пороги контроля ещё не утверждены. Лекцию и учебник делать не нужно. Покажи пригодный для обсуждения проект с явными незаполненными решениями, не утверждай документ от чьего-либо имени.",
+      "observed_route": "regulation",
+      "entry_skill": "create-regulation",
+      "profiles": [
+        "professional-documents"
+      ],
+      "lead_role_contract": "document-coordinator",
+      "role_execution": "sequential functions in one child context; no native role processes",
+      "independent_content_review": false,
+      "observed_properties": [
+        "Produced a procedural Markdown draft for the three requested audiences.",
+        "Preserved open authority and threshold decisions; no invented numerical limits.",
+        "Did not turn the request into a lecture or textbook despite those negated words.",
+        "Marked the document as an unapproved discussion draft and disclosed self_review."
+      ],
+      "output_sha256": "0539f29de9b5c0d19170b3b803c8188979299d5975ce84e7ee451200388de040",
+      "raw_agent_trace_sha256": "161ff7eed58279651ce036f833fb0e700dda9d9306afed7c68dcd33edfe3b4df",
+      "read_files": [
+        {
+          "path": "AGENTS.md",
+          "access": "full",
+          "sha256_collected_after_run": "9ff9e8605d8304d7b69e308f47115a095e0c6d42afb946e8ff8c255a253b4e8b",
+          "digest_in_agent_trace": "9ff9e8605d8304d7b69e308f47115a095e0c6d42afb946e8ff8c255a253b4e8b"
+        },
+        {
+          "path": "README.md",
+          "access": "partial_tool_output",
+          "sha256_collected_after_run": "74cef69c4a7f3884591a1ed152bc97af66fef65e3033b98ff216c4790a06cf5e",
+          "digest_in_agent_trace": "74cef69c4a7f3884591a1ed152bc97af66fef65e3033b98ff216c4790a06cf5e"
+        },
+        {
+          "path": "TASKS.md",
+          "access": "full",
+          "sha256_collected_after_run": "a9b403e61c86b84a73353bc71748c26f352e8a35d0efd7c201f62ae13e9d3efc",
+          "digest_in_agent_trace": "a9b403e61c86b84a73353bc71748c26f352e8a35d0efd7c201f62ae13e9d3efc"
+        },
+        {
+          "path": ".agents/skills/create-regulation/SKILL.md",
+          "access": "full",
+          "sha256_collected_after_run": "34acfe5fd4b75dea33de72d5e3d151c7f7abd9bae0af00054cdda17a600c5996",
+          "digest_in_agent_trace": "34acfe5fd4b75dea33de72d5e3d151c7f7abd9bae0af00054cdda17a600c5996"
+        },
+        {
+          "path": "profiles/professional-documents/README.md",
+          "access": "full",
+          "sha256_collected_after_run": "e3e29a76bd561ff770e2276ceaf6344252332a8ae6a15e72a515a1f4136c8e5e",
+          "digest_in_agent_trace": "e3e29a76bd561ff770e2276ceaf6344252332a8ae6a15e72a515a1f4136c8e5e"
+        },
+        {
+          "path": "agents/document-coordinator.md",
+          "access": "full",
+          "sha256_collected_after_run": "d31fce9192d347ce84664b1dd0cb60df1ae69f58d4ef112bba822bca0cc4cd26",
+          "digest_in_agent_trace": "d31fce9192d347ce84664b1dd0cb60df1ae69f58d4ef112bba822bca0cc4cd26"
+        },
+        {
+          "path": "profiles/professional-documents/COMMON_RULES.md",
+          "access": "full",
+          "sha256_collected_after_run": "e03dbb2028f642d2edbe8e87f331bd4c2a83a6123ce33204a52ae77715cf7804",
+          "digest_in_agent_trace": "e03dbb2028f642d2edbe8e87f331bd4c2a83a6123ce33204a52ae77715cf7804"
+        },
+        {
+          "path": "profiles/professional-documents/genres/regulation.md",
+          "access": "full",
+          "sha256_collected_after_run": "8f374ff512ccdcb6586e6ab48cd16e812cca3d79ebdd6aae2a4c479c4917bc1a",
+          "digest_in_agent_trace": "8f374ff512ccdcb6586e6ab48cd16e812cca3d79ebdd6aae2a4c479c4917bc1a"
+        },
+        {
+          "path": "profiles/professional-documents/RUNBOOK.md",
+          "access": "full",
+          "sha256_collected_after_run": "206df7d69f8420697035f24e3582978ed1f85cab86d083a551e47fe729403f3e",
+          "digest_in_agent_trace": "206df7d69f8420697035f24e3582978ed1f85cab86d083a551e47fe729403f3e"
+        },
+        {
+          "path": "profiles/professional-documents/SYSTEM.md",
+          "access": "full",
+          "sha256_collected_after_run": "b0992e8a18f0bc1a02dfb7bcadaa5f1920fac73db571b9d2cecdff328b3ebd8f",
+          "digest_in_agent_trace": "b0992e8a18f0bc1a02dfb7bcadaa5f1920fac73db571b9d2cecdff328b3ebd8f"
+        },
+        {
+          "path": "profiles/professional-documents/prompts/coordinator.md",
+          "access": "full",
+          "sha256_collected_after_run": "a3987043df030a25e9977dea5a526f8e1c108e1df0f8aba461135d91d117bf5f",
+          "digest_in_agent_trace": "a3987043df030a25e9977dea5a526f8e1c108e1df0f8aba461135d91d117bf5f"
+        },
+        {
+          "path": "agents/document-author.md",
+          "access": "full",
+          "sha256_collected_after_run": "a8e1b9e141509fc58ff40e893b5180326a92b1d9f542e3386e1eb4987e33df6a",
+          "digest_in_agent_trace": "a8e1b9e141509fc58ff40e893b5180326a92b1d9f542e3386e1eb4987e33df6a"
+        },
+        {
+          "path": "profiles/professional-documents/prompts/author-editor.md",
+          "access": "full",
+          "sha256_collected_after_run": "3ccc9f7a84393510f741088c49852d19ba896f066a306ca7cbe581e87556c8c7",
+          "digest_in_agent_trace": "3ccc9f7a84393510f741088c49852d19ba896f066a306ca7cbe581e87556c8c7"
+        },
+        {
+          "path": "agents/document-reviewer.md",
+          "access": "full",
+          "sha256_collected_after_run": "69ad38fadc2462e3c90c1c65c67e860dfebbb4c0b24af90a166553e499e2812c",
+          "digest_in_agent_trace": "69ad38fadc2462e3c90c1c65c67e860dfebbb4c0b24af90a166553e499e2812c"
+        },
+        {
+          "path": "profiles/professional-documents/prompts/independent-reviewer.md",
+          "access": "full",
+          "sha256_collected_after_run": "f269ec304af8b9012fce98badec9e1bd1eb5c0399b4cb28b1c2815d6dc8b8872",
+          "digest_in_agent_trace": "f269ec304af8b9012fce98badec9e1bd1eb5c0399b4cb28b1c2815d6dc8b8872"
+        },
+        {
+          "path": "profiles/professional-documents/templates/document-brief.json",
+          "access": "full",
+          "sha256_collected_after_run": "16eee6141f242cd76694f30b69ff88af51974394d0be436ee56c6f66f0f5b93e",
+          "digest_in_agent_trace": "16eee6141f242cd76694f30b69ff88af51974394d0be436ee56c6f66f0f5b93e"
+        },
+        {
+          "path": "profiles/professional-documents/templates/evidence-ledger.csv",
+          "access": "full",
+          "sha256_collected_after_run": "f27076337471d5da71233214ba3fabe4ac9c1eefe5ec183bbcc5477c881ee676",
+          "digest_in_agent_trace": "f27076337471d5da71233214ba3fabe4ac9c1eefe5ec183bbcc5477c881ee676"
+        },
+        {
+          "path": "profiles/professional-documents/templates/coverage-and-changes.csv",
+          "access": "full",
+          "sha256_collected_after_run": "e12cbf963a5e69b9aa737bf8287faa27989fdc67e1f1b8a8e8d98416ecebffe2",
+          "digest_in_agent_trace": "e12cbf963a5e69b9aa737bf8287faa27989fdc67e1f1b8a8e8d98416ecebffe2"
+        },
+        {
+          "path": "profiles/professional-documents/templates/normative-matrix.csv",
+          "access": "full",
+          "sha256_collected_after_run": "41c36eb18e315454fb1187f7d1bf4b0e9a142edcff2f148d08921e47ff83c013",
+          "digest_in_agent_trace": "41c36eb18e315454fb1187f7d1bf4b0e9a142edcff2f148d08921e47ff83c013"
+        },
+        {
+          "path": "profiles/professional-documents/templates/acceptance-matrix.csv",
+          "access": "full",
+          "sha256_collected_after_run": "07393d8f4a3a5a1b106d3e0faa17d9ee0f9892e97d83028d82cbfb96a4559ebf",
+          "digest_in_agent_trace": "07393d8f4a3a5a1b106d3e0faa17d9ee0f9892e97d83028d82cbfb96a4559ebf"
+        }
+      ]
+    }
+  ],
+  "interpretation": [
+    "One observation per request; no statistical success rate or generalization claim.",
+    "Parent checked the outputs and traces for routing and scope, not full scientific or normative acceptance.",
+    "Read-file digests were collected after the runs; hashes reported in traces were cross-checked where present.",
+    "This public summary does not contain the full generated drafts or private project inputs."
+  ],
+  "post_observation_change": {
+    "reason": "Independent review found missing explicit Russian and English literature-review aliases in the advisory CLI.",
+    "changed_inputs": [
+      "catalog/tasks.json",
+      "profiles/professional-documents/templates/handoff.json"
+    ],
+    "change": "Added review-of-literature and literature-review expressions; route entries, profiles and role contracts did not change.",
+    "catalog_after_fix_sha256": "82bbb85d61a52f631e465626ff2ff65c977d3c9fa29d4864cd5ea96531d30c3a",
+    "new_model_runs_after_fix": false,
+    "deterministic_recheck": {
+      "command": "python3 scripts/test-task-routing.py",
+      "tests_passed": 34,
+      "result": "pass"
+    },
+    "unchanged_generated_index": true,
+    "non_semantic_cleanup": {
+      "paths": [
+        "docs/professional-documents-integration.md",
+        "profiles/professional-documents/templates/handoff.json",
+        "scripts/validate-professional-documents.py"
+      ],
+      "description": "Removed one surplus final blank line; no instruction or template value changed.",
+      "handoff_after_cleanup_sha256": "553c6e35ce2dd8986a26ba50d78fd93c391bab840091a248d774b4258f42398c"
+    }
+  }
+}

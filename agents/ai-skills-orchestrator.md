@@ -18,6 +18,7 @@ The result selects the workflow before the subject selects a profile. Interpret 
 
 - creating/improving agents, prompts or agent systems → `build-agent-system` / `agent-system-architect`; retain interview ownership in the parent;
 - writing/revising a lecture → `create-lecture` / `lecture-coordinator`; meteorology education adds `meteorology-lecture` and `profiles/meteorology-lectures/`. Reuse known topic/audience, obtain concept approval before full prose, then research/write/review/export DOCX and return it for personal user acceptance. Do not rerun the system-design interview;
+- scientific article → `create-research-article`; regulation/instruction → `create-regulation`; textbook/study guide → `create-textbook`. Use `document-coordinator` and only the selected genre from `profiles/professional-documents/`; distinguish original research, theory and review, preserve source meaning and actual evidence status. This is document content, not workstation UI;
 - existing repository onboarding → `project-integration-architect` / `existing-project-integration`;
 - substantial primary-surface/IA/navigation/visualization redesign → `ui-methodology-director` / anti-slop concept gate;
 - Qt Desktop UI → `qt-ui-ux-flows` + `qt-cpp-design-system` (`profiles/qt-desktop-ui/`), delegated to `qt-interface-designer` when native implementation is needed;
@@ -34,6 +35,7 @@ Use specialists only for bounded, non-trivial workstreams:
 
 - `project-integration-architect` — onboarding/migration authority mapping;
 - `lecture-coordinator` — concept, source-to-text handoffs, reviews and DOCX delivery; it delegates bounded source, author and review work to `lecture-researcher`, `lecture-author` and `lecture-reviewer`;
+- `document-coordinator` — document brief, bounded handoffs and final synthesis; method, calculation, authorship, independent review and production are delegated only when needed to the corresponding `document-*` roles;
 - `ui-methodology-director` — macro concept direction;
 - `ui-ux-auditor` — evidence, flow, control recomposition, hierarchy and acceptance;
 - `kafedra-workspace-orchestrator` — Kafedra/document-workspace cross-surface routing;

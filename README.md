@@ -6,7 +6,7 @@
 
 [![Validate skills](https://github.com/f2re/ai-agents-skills/actions/workflows/validate-skills.yml/badge.svg)](https://github.com/f2re/ai-agents-skills/actions/workflows/validate-skills.yml)
 
-A reusable instruction library for lecture preparation, agent-system design, safe repository integration and interface engineering. Select the workflow by the requested result, then add the relevant domain or stack profile.
+A reusable instruction library for lectures, research articles, professional regulations, textbooks, agent-system design, safe repository integration and interface engineering. Select the workflow by the requested result, then add the relevant domain or stack profile.
 
 </div>
 
@@ -22,6 +22,7 @@ https://github.com/f2re/ai-agents-skills
 **For an assistant following this URL:** read this introduction and [`TASKS.md`](TASKS.md), then only the selected skill, profile and canonical role. [`catalog/tasks.json`](catalog/tasks.json) is the canonical task catalog; `TASKS.md` is generated from it. Reuse the user's answers and project-local instructions. Do not preload the catalog or launch every agent.
 
 - **«Сделай лекцию…»** selects [`create-lecture`](.agents/skills/create-lecture/SKILL.md). Meteorological education adds [`meteorology-lecture`](.agents/skills/meteorology-lecture/SKILL.md) and the [meteorology lecture profile](profiles/meteorology-lectures/README.md).
+- **«Подготовь научную статью…»**, **«Разработай регламент…»**, **«Напиши учебник…»** select [`create-research-article`](.agents/skills/create-research-article/SKILL.md), [`create-regulation`](.agents/skills/create-regulation/SKILL.md), or [`create-textbook`](.agents/skills/create-textbook/SKILL.md). They share the [professional-document profile](profiles/professional-documents/README.md), with genre-specific evidence and acceptance.
 - **«Разработай систему агентов для лекций»** selects [`build-agent-system`](.agents/skills/build-agent-system/SKILL.md): the requested result is the system itself.
 - **Interface work** retains the focused [`ui-skill-router`](.agents/skills/ui-skill-router/SKILL.md) and existing UI profiles. A weather article is neither a lecture nor a workstation UI merely because of its subject.
 
@@ -34,6 +35,14 @@ A URL is a readable instruction entry. It does not install or register agents, p
 The [profile](profiles/meteorology-lectures/README.md) supports a teacher and a department team, different student levels, physical explanations and connections between concepts. The agreed baseline is a full **DOCX** lecture, normally **90 minutes**, with essential physical reasoning and formulas in the main text and rigorous derivations or calculations in a separate deeper layer. Longer lectures are possible when the assignment calls for them; this is not an unlimited-length default.
 
 The user first agrees the central idea, learning outcomes and plan. The system then researches, writes and reviews the text autonomously within that concept; the user personally accepts the final lecture. Four focused functions cover coordination, research, authorship/DOCX and review. See [SYSTEM.md](profiles/meteorology-lectures/SYSTEM.md) and [RUNBOOK.md](profiles/meteorology-lectures/RUNBOOK.md). A proposed pilot concept is not a completed lecture or evidence of a live Codex/Antigravity run.
+
+### Preparing professional documents
+
+The [professional-document profile](profiles/professional-documents/README.md) covers research manuscripts, regulations/instructions and textbooks/study guides. Start with the selected genre, retain the reader's task, collect sources and applicable requirements, preserve meaningful source content through a change ledger, then write, independently review and produce the final files.
+
+Six reusable functions cover coordination, methodology, optional computation, authorship, review and standards/production. They are activated by need. A review article does not require invented experiments; an empirical result is not upgraded from reported to reproduced without actual execution. GOST applicability and publisher rules are checked for the particular document. The optional [PMC research checklist](profiles/professional-documents/domains/polar-mesocyclones.md) distinguishes localization, detection and tracking without claiming any completed private research.
+
+See [integration and verification evidence](docs/professional-documents-integration.md). Native adapters provide discovery/configuration; actual host execution remains a separate check.
 
 ### Designing a new agent system
 
@@ -199,6 +208,7 @@ Worked cases: [`dense-controls-and-selection/references/control-recomposition.md
 | Profile | Target | Entry skills |
 |---|---|---|
 | [`profiles/meteorology-lectures/`](profiles/meteorology-lectures/README.md) | Conceptual lectures for meteorological education; full DOCX text | `create-lecture`, `meteorology-lecture` |
+| [`profiles/professional-documents/`](profiles/professional-documents/README.md) | Research articles, regulations/instructions and textbooks with evidence, changes and applicable norms | `create-research-article`, `create-regulation`, `create-textbook` |
 | [`profiles/qt-desktop-ui/`](profiles/qt-desktop-ui/README.md) | Native Qt Widgets / QML / C++ desktop interfaces | `qt-ui-ux-flows`, `qt-cpp-design-system` |
 | [`profiles/meteo-workstation/`](profiles/meteo-workstation/README.md) | Operational weather maps, radar/forecast timelines, Qwt plots & offline WebUI | `meteo-operational-flows`, `meteorologist-workstation-ux` |
 | [`docs/docomator-ui-profile.md`](docs/docomator-ui-profile.md) | Document-automation workbench on offline HTML/CSS/JS | `document-workstation-ux`, `offline-web-interface-engineering` |
@@ -247,6 +257,9 @@ See:
 | Agent Systems | [`build-agent-system`](.agents/skills/build-agent-system/SKILL.md) | Human mandate, values, perspectives, role architecture, prompts/contracts, case transfer and evaluation |
 | Lectures | [`create-lecture`](.agents/skills/create-lecture/SKILL.md) | Lecture brief, concept, source-backed writing, review and delivery |
 | Meteorology education | [`meteorology-lecture`](.agents/skills/meteorology-lecture/SKILL.md) | Physical reasoning, scientific checks and the meteorology lecture profile |
+| Scientific writing | [`create-research-article`](.agents/skills/create-research-article/SKILL.md) | Original, theoretical, review and methodological manuscripts with evidence-qualified results |
+| Regulations | [`create-regulation`](.agents/skills/create-regulation/SKILL.md) | Professional actions, roles, triggers, exceptions and approval status |
+| Education | [`create-textbook`](.agents/skills/create-textbook/SKILL.md) | Learning outcomes, coherent explanations, examples and transfer tasks |
 | Routing | [`skill-agent-orchestrator`](.agents/skills/skill-agent-orchestrator/SKILL.md) | Multi-area delegation/synthesis |
 | Routing | [`ui-skill-router`](.agents/skills/ui-skill-router/SKILL.md) | Canonical focused UI routing |
 | Concept | [`anti-slop-ui-direction`](.agents/skills/anti-slop-ui-direction/SKILL.md) | Macro concept gate and Design Direction Contract |
@@ -286,6 +299,12 @@ See:
 | [`lecture-researcher`](agents/lecture-researcher.md) | Sources, supported claims, disagreements and scientific limitations |
 | [`lecture-author`](agents/lecture-author.md) | Coherent lecture text and DOCX preparation within the agreed concept |
 | [`lecture-reviewer`](agents/lecture-reviewer.md) | Scientific and educational defects, revision checks and readiness evidence |
+| [`document-coordinator`](agents/document-coordinator.md) | Document brief, genre route, bounded delegation and final synthesis |
+| [`document-methodologist`](agents/document-methodologist.md) | Definitions, sources, content model and testable methodology |
+| [`document-computational-researcher`](agents/document-computational-researcher.md) | Actual reproducible calculations, code, parameters and run evidence |
+| [`document-author`](agents/document-author.md) | One coherent text with coverage and substantive changes |
+| [`document-reviewer`](agents/document-reviewer.md) | Independent substantive review tied to exact artifact versions |
+| [`document-production-editor`](agents/document-production-editor.md) | Applicable norms, publisher requirements and checked final files |
 | [`ui-methodology-director`](agents/ui-methodology-director.md) | Macro primary-surface concept direction only |
 | [`ui-ux-auditor`](agents/ui-ux-auditor.md) | Existing UI evidence, flow, control fragmentation/recomposition, acceptance |
 | [`kafedra-workspace-orchestrator`](agents/kafedra-workspace-orchestrator.md) | Kafedra/document-workspace multi-surface routing and synthesis |

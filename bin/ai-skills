@@ -325,6 +325,10 @@ render_library_catalog(){
 render_integration_prompt(){
   local project="$1"
   cat "$ROOT/templates/EXISTING_PROJECT_INTEGRATION_PROMPT.md"
+  printf '\n\n## Capability package source\n\n'
+  printf 'Package root: `%s`\n\n' "$ROOT"
+  printf 'Source repository: https://github.com/f2re/ai-agents-skills\n\n'
+  printf 'Resolve this package\047s TASKS.md, catalog/, profiles/, agents/ and integrations/ from that root, not from the target project. --vendor copies skill directories only; it does not make their package-level references self-contained. If the package root is unavailable, retrieve the referenced files from the selected source repository before using them. Preserve target-project authority and never substitute similarly named local files silently.\n'
   printf '\n\n---\n\n## Detected inventory for this repository\n\n'
   render_inventory "$project" markdown
   printf '\n\n---\n\n'
@@ -465,6 +469,9 @@ cmd_doctor(){
   for skill in \
     build-agent-system \
     create-lecture \
+    create-research-article \
+    create-regulation \
+    create-textbook \
     meteorology-lecture \
     skill-agent-orchestrator \
     anti-slop-ui-direction \
@@ -489,6 +496,12 @@ cmd_doctor(){
     lecture-researcher \
     lecture-author \
     lecture-reviewer \
+    document-coordinator \
+    document-methodologist \
+    document-computational-researcher \
+    document-author \
+    document-reviewer \
+    document-production-editor \
     ai-skills-orchestrator \
     ui-methodology-director \
     project-integration-architect \

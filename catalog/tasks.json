@@ -11,11 +11,14 @@
       "priority": 100,
       "dominates": [
         "lecture",
+        "research-article",
+        "regulation",
+        "textbook",
         "interface"
       ],
       "patterns": [
-        "(?:созда\\w*|разработ\\w*|спроект\\w*|постро\\w*|улучш\\w*|настро\\w*)\\s+(?:(?:\\w+)\\s+){0,4}(?:агент\\w*|промпт\\w*)",
-        "(?:build|design|create|improve)\\s+(?:\\w+\\s+){0,4}(?:agent(?:s|ic)?|prompt(?:s)?)"
+        "(?:созда\\w*|разработ\\w*|спроект\\w*|постро\\w*|улучш\\w*|настро\\w*|напиш\\w*|состав\\w*)\\s+(?:(?:\\w+)\\s+){0,4}(?:агент\\w*|промпт\\w*)",
+        "(?:build|design|create|improve|write)\\s+(?:\\w+\\s+){0,4}(?:agent(?:s|ic)?|prompt(?:s)?)"
       ],
       "examples": [
         "Помоги спроектировать систему агентов для лекций",
@@ -60,6 +63,62 @@
       "boundary": "Ask only missing topic/audience/use constraints. Use the meteorology overlay only for meteorological education; do not start the agent-design interview."
     },
     {
+      "id": "research-article",
+      "title": "Подготовить или переработать научную статью",
+      "intent": "The deliverable is a scientific article, research manuscript, review article or substantive revision.",
+      "entry": ".agents/skills/create-research-article/SKILL.md",
+      "agent": "document-coordinator",
+      "priority": 60,
+      "dominates": [],
+      "patterns": [
+        "стать[яиюеёй]\\w*|статей|рукопис\\w*|\\b(?:research|scientific|review)\\s+(?:paper|article|manuscript)\\b|\\bmanuscript\\b",
+        "\\b(?:обзор\\w*\\s+(?:научн\\w*\\s+)?литератур\\w*|литературн\\w*\\s+обзор\\w*)\\b",
+        "\\bliterature\\s+review\\b"
+      ],
+      "examples": [
+        "Подготовь научную статью об автоматическом обнаружении полярных мезоциклонов",
+        "Напиши обзорную статью о методах обнаружения вихрей",
+        "Revise this research manuscript"
+      ],
+      "boundary": "Article content, not document-workbench UI or agent-system design. Determine original/theoretical/review intent; do not invent results or require experiments for a literature review."
+    },
+    {
+      "id": "regulation",
+      "title": "Разработать регламент, инструкцию или положение",
+      "intent": "The deliverable establishes a professional procedure, responsibilities, conditions, exceptions or operating instructions.",
+      "entry": ".agents/skills/create-regulation/SKILL.md",
+      "agent": "document-coordinator",
+      "priority": 60,
+      "dominates": [],
+      "patterns": [
+        "регламент\\w*|инструкци\\w*|\\bинструкцию\\b|\\bположение\\b|\\b(?:standard operating procedure|operating procedure|sop)\\b"
+      ],
+      "examples": [
+        "Разработай регламент контроля входных данных",
+        "Подготовь инструкцию оператора метеостанции",
+        "Write a standard operating procedure for data checks"
+      ],
+      "boundary": "Write the procedure itself. Software implementing it goes to interface/engineering; agent instructions go to agent-system design when that is the requested output. Do not invent mandatory norms or approval."
+    },
+    {
+      "id": "textbook",
+      "title": "Подготовить учебник, пособие или учебную главу",
+      "intent": "The deliverable is a textbook, study guide, teaching chapter or structured learning material.",
+      "entry": ".agents/skills/create-textbook/SKILL.md",
+      "agent": "document-coordinator",
+      "priority": 60,
+      "dominates": [],
+      "patterns": [
+        "учебник\\w*|учебн\\w*\\s+(?:пособи\\w*|материал\\w*|глав\\w*)|\\btextbook\\b|\\bstudy guide\\b|\\bteaching chapter\\b"
+      ],
+      "examples": [
+        "Напиши главу учебника по синоптической метеорологии",
+        "Подготовь учебное пособие по оценке прогнозов",
+        "Create a textbook chapter on uncertainty"
+      ],
+      "boundary": "A lecture uses create-lecture and its own concept contract. Learning objectives, prerequisites, explained examples and transfer tasks govern textbook content; do not invent data or discard source meaning."
+    },
+    {
       "id": "interface",
       "title": "Спроектировать, реализовать или проверить интерфейс",
       "intent": "The deliverable is UI/UX, controls, navigation, visualization or an application work surface.",
@@ -93,6 +152,40 @@
       "agent": "lecture-coordinator",
       "patterns": [
         "метеоролог\\w*|атмосфер\\w*|конвекц\\w*|синопти\\w*|осадк\\w*|циклон\\w*|аэролог\\w*|meteorolog\\w*|atmospher\\w*|convection|\\bcape\\b|\\bcin\\b|weather|forecast"
+      ]
+    },
+    {
+      "id": "professional-documents",
+      "title": "Профессиональные статьи, регламенты и учебные тексты",
+      "entry": "profiles/professional-documents/README.md",
+      "route_ids": [
+        "research-article",
+        "regulation",
+        "textbook"
+      ],
+      "skills": [
+        "create-research-article",
+        "create-regulation",
+        "create-textbook"
+      ],
+      "agent": "document-coordinator",
+      "patterns": [
+        ".*"
+      ]
+    },
+    {
+      "id": "polar-mesocyclone-research",
+      "title": "Исследование автоматического обнаружения ПМЦ",
+      "entry": "profiles/professional-documents/domains/polar-mesocyclones.md",
+      "route_ids": [
+        "research-article"
+      ],
+      "skills": [
+        "create-research-article"
+      ],
+      "agent": "document-coordinator",
+      "patterns": [
+        "\\bпмц\\b|полярн\\w*\\s+(?:мезоциклон\\w*|циклон\\w*|депресси\\w*)|\\bpolar\\s+(?:mesocyclone|low)s?\\b"
       ]
     },
     {

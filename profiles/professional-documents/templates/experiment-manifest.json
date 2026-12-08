@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "template_kind": "experiment-manifest",
+  "is_template": true,
+  "usage": "Заполните рабочую копию для одного эксперимента. records_templates описывает форму записей и не содержит данных. Переносите нужную форму в соответствующий массив только для реально назначенного объекта.",
+  "experiment_id": null,
+  "protocol_revision": null,
+  "research_question": null,
+  "hypothesis": null,
+  "falsification_condition": null,
+  "state": "planned",
+  "evidence_status": "unknown",
+  "human_owner": null,
+  "comparison": {
+    "target_task": null,
+    "evaluation_unit": null,
+    "reference_labels": null,
+    "reference_uncertainty": null,
+    "matching_rule": null,
+    "baseline": null,
+    "equal_input_conditions": null,
+    "tuning_budget": null,
+    "development_validation_split": null,
+    "related_event_leakage_check": null,
+    "metrics": [],
+    "negative_cases": null,
+    "exclusions": [],
+    "sensitivity_checks": [],
+    "success_criteria": []
+  },
+  "resources": {
+    "availability": "unknown",
+    "compute_environment": null,
+    "estimated_cost": null,
+    "approved_limits": null,
+    "required_access": [],
+    "stop_conditions": []
+  },
+  "data_sources": [],
+  "implementation": {
+    "repository_reference": null,
+    "code_revision": null,
+    "uncommitted_patch_reference": null,
+    "uncommitted_patch_sha256": null,
+    "environment_reference": null,
+    "environment_sha256": null,
+    "runtime_versions": {},
+    "parameters": {},
+    "random_seeds": null,
+    "reconstruction_of_earlier_work": {
+      "status": "unknown",
+      "historical_reference": null,
+      "known_differences": [],
+      "equivalence_check_reference": null
+    }
+  },
+  "execution_plan": {
+    "planned_command": null,
+    "planned_working_directory": null,
+    "expected_output_types": [],
+    "expected_duration": null,
+    "agreed_scope": null,
+    "completion_criteria": [],
+    "control_run_purpose": null
+  },
+  "runs": [],
+  "results": [],
+  "review": {
+    "reviewer": null,
+    "checked_protocol_revision": null,
+    "checked_run_ids": [],
+    "verification_method": null,
+    "verification_record_reference": null,
+    "verdict": "unverified",
+    "limitations": [],
+    "negative_results": [],
+    "disagreements": [],
+    "completed_scope": null,
+    "remaining_work_with_reason": []
+  },
+  "records_templates": {
+    "data_source": {
+      "dataset_id": null,
+      "provider_and_reference": null,
+      "dataset_version": null,
+      "retrieved_at": null,
+      "access_and_license": null,
+      "subset_definition": null,
+      "time_start": null,
+      "time_end": null,
+      "time_zone": null,
+      "time_semantics": null,
+      "calendar": null,
+      "spatial_reference": null,
+      "variables_and_units": {},
+      "preprocessing_reference": null,
+      "local_artifact_reference": null,
+      "sha256": null,
+      "evidence_status": "unknown"
+    },
+    "run": {
+      "run_id": null,
+      "state": "planned",
+      "protocol_revision": null,
+      "code_revision": null,
+      "input_dataset_ids": [],
+      "parameters_reference": null,
+      "parameters_sha256": null,
+      "environment_reference": null,
+      "actual_command": null,
+      "actual_working_directory": null,
+      "started_at": null,
+      "finished_at": null,
+      "exit_code": null,
+      "execution_receipt_reference": null,
+      "stdout_log_reference": null,
+      "stderr_log_reference": null,
+      "logs_sha256": null,
+      "output_artifacts": [],
+      "reproduces_run_id": null,
+      "evidence_status": "unknown"
+    },
+    "output_artifact": {
+      "artifact_id": null,
+      "reference": null,
+      "sha256": null,
+      "media_type": null,
+      "producer_run_id": null
+    },
+    "result": {
+      "result_id": null,
+      "run_ids": [],
+      "output_artifact_ids": [],
+      "metric_or_quantity": null,
+      "value": null,
+      "unit": null,
+      "sample_size": null,
+      "uncertainty": null,
+      "interpretation": null,
+      "evidence_status": "unknown",
+      "verification_record_reference": null
+    }
+  },
+  "value_conventions": {
+    "run_state": [
+      "planned",
+      "running",
+      "executed",
+      "failed",
+      "interrupted",
+      "unknown"
+    ],
+    "evidence_status": [
+      "unknown",
+      "reported",
+      "reproduced",
+      "verified"
+    ],
+    "verification_verdict": [
+      "pass",
+      "fail",
+      "unverified"
+    ],
+    "unknown_values": "null означает неизвестное значение; оно не равно нулю. estimated_cost=null не означает бесплатный запуск.",
+    "execution_rule": "planned не равен executed. Состояние executed требует фактического запуска и подтверждения; exit_code=0 само по себе не доказывает научную корректность.",
+    "evidence_rule": "reported — результат сообщён; reproduced — повторный запуск подтверждён; verified — установленные критерии проверены по свидетельствам. Хеш подтверждает идентичность содержимого, а не истинность вывода.",
+    "secret_handling": "Не записывайте токены и пароли в команды или журналы манифеста; используйте имена переменных и безопасные ссылки на среду."
+  }
+}

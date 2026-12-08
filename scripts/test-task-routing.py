@@ -43,7 +43,57 @@ class TaskRoutingTests(unittest.TestCase):
         self.assert_route("Design the Docomator document workbench", ["interface"], ["docomator"])
 
     def test_document_output_and_weather_subject_do_not_imply_ui(self):
-        self.assert_route("Напиши научную статью об атмосферной конвекции в DOCX", [], status="fallback")
+        self.assert_route("Напиши научную статью об атмосферной конвекции в DOCX", ["research-article"], ["professional-documents"])
+
+    def test_pmc_article_gets_only_relevant_research_overlay(self):
+        self.assert_route("Подготовь статью об автоматическом обнаружении полярных мезоциклонов", ["research-article"], ["professional-documents", "polar-mesocyclone-research"])
+
+    def test_pmc_lecture_keeps_lecture_contract(self):
+        self.assert_route("Подготовь лекцию о полярных мезоциклонах", ["lecture"], ["meteorology-lectures"])
+
+    def test_literature_review_does_not_require_an_empirical_route(self):
+        self.assert_route("Подготовь обзорную статью о методах обнаружения вихрей без новых экспериментов", ["research-article"], ["professional-documents"])
+
+    def test_english_article(self):
+        self.assert_route("Revise this research manuscript", ["research-article"], ["professional-documents"])
+
+    def test_russian_literature_review_without_article_keyword(self):
+        for query in ["Подготовь обзор литературы по прогнозированию осадков", "Составь литературный обзор методов верификации"]:
+            with self.subTest(query=query):
+                self.assert_route(query, ["research-article"], ["professional-documents"])
+
+    def test_english_literature_review_without_article_keyword(self):
+        self.assert_route("Write a literature review on forecast verification", ["research-article"], ["professional-documents"])
+
+    def test_professional_regulation(self):
+        self.assert_route("Разработай регламент контроля входных метеорологических данных", ["regulation"], ["professional-documents"])
+
+    def test_operator_instruction(self):
+        self.assert_route("Подготовь инструкцию оператора метеостанции", ["regulation"], ["professional-documents"])
+
+    def test_textbook_is_not_a_lecture(self):
+        self.assert_route("Напиши главу учебника по синоптической метеорологии", ["textbook"], ["professional-documents"])
+
+    def test_study_guide(self):
+        self.assert_route("Create a study guide on probability", ["textbook"], ["professional-documents"])
+
+    def test_design_agents_for_documents_remains_design(self):
+        self.assert_route("Спроектируй систему агентов для научных статей и регламентов", ["agent-system-design"])
+
+    def test_agent_instructions_are_not_an_operating_regulation(self):
+        self.assert_route("Напиши инструкции для агентов", ["agent-system-design"])
+
+    def test_agent_design_as_article_subject_stays_ambiguous(self):
+        self.assert_route("Напиши статью о том, как создать систему агентов", ["agent-system-design", "research-article"], ["professional-documents"], status="multiple_intents")
+
+    def test_document_app_overlap_is_exposed_to_parent(self):
+        self.assert_route("Спроектируй интерфейс редактора научных статей", ["research-article", "interface"], ["professional-documents"], status="multiple_intents")
+
+    def test_negated_lecture_and_requested_regulation(self):
+        self.assert_route("Не делай лекцию, подготовь регламент обработки данных", ["lecture", "regulation"], ["professional-documents"], status="needs_interpretation")
+
+    def test_document_and_lecture_are_separate_outputs(self):
+        self.assert_route("Подготовь научную статью, затем сделай лекцию", ["lecture", "research-article"], ["professional-documents"], status="multiple_intents")
 
     def test_weather_data_task_does_not_imply_workstation(self):
         self.assert_route("Проанализируй метеорологические данные и сравни прогнозы", [], status="fallback")

@@ -11,6 +11,8 @@ The canonical skills live once under `.agents/skills/`, role contracts under `ag
 
 Codex project definitions under `.codex/agents/` are generated from `codex/agents/`. Antigravity's `.agents/agents.json` manifest points to `antigravity/agents/`. Both discover shared skills under `.agents/skills/`. The lecture team has the four canonical roles `lecture-coordinator`, `lecture-researcher`, `lecture-author` and `lecture-reviewer`, with adapters for all three platforms; native identifiers follow each platform's adapter format.
 
+Professional documents add six canonical functions: `document-coordinator`, `document-methodologist`, `document-computational-researcher`, `document-author`, `document-reviewer` and `document-production-editor`. All three platforms route them to the shared profile; the coordinator activates only functions needed by the task. Existing lecture and UI roles retain their scope.
+
 Use Python 3.11 or newer and regenerate Codex mirrors after adapter changes:
 
 ```bash

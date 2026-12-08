@@ -43,7 +43,14 @@ def discover(query: str, catalog: dict, task_id: str | None = None) -> dict:
         # A negated mention is not authorization to perform that workflow.
         negated = re.search(r"\b(?:не|not|don't|dont)\b", normalized) is not None
         sequenced = re.search(r"\b(?:затем|потом|далее|then|afterwards)\b", normalized) is not None
-        if not negated and not sequenced:
+        # Preserve a requested text when agent design is its subject. This is
+        # only a conservative ambiguity signal; the parent resolves meaning.
+        content_request = re.search(
+            r"(?:напиш\w*|подготов\w*|состав\w*|write|prepare)\s+"
+            r"(?:\w+\s+){0,3}(?:стать[яиюеёй]\w*|лекци\w*|лекцию|учебник\w*|"
+            r"article|paper|lecture|textbook)\b", normalized
+        ) is not None
+        if not negated and not sequenced and not content_request:
             dominated = {name for item in candidates for name in item.get("dominates", [])}
             candidates = [item for item in candidates if item["id"] not in dominated]
         if candidates:
@@ -203,7 +210,7 @@ def render_index(catalog: dict) -> str:
         "",
         catalog["fallback"]["instruction"],
         "",
-        "Do not route an unsupported scientific article to lecture authoring just because it is a document, or to agent-system design just because agents will perform the work. Distinguish missing domain instructions from a missing tool or source.",
+        "Scientific articles, regulations and textbooks have their own document routes. Select only the entry skill for the requested genre from the shared professional-documents profile; do not load all of its skills. Unsupported outputs still use the fallback. Distinguish missing domain instructions from a missing tool or source.",
         "",
         "## Local navigation commands",
         "",

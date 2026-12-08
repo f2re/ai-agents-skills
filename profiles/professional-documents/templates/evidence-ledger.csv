@@ -1,0 +1,1 @@
+claim_id,document_revision,document_section,claim_text,claim_kind,evidence_status,source_kind,source_reference,source_version,source_locator,checked_at,derivation_or_run_id,output_artifact_reference,output_sha256,limitations,conflicts,reviewer,verification_method,verification_record_reference,verification_verdict,notes

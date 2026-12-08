@@ -1,0 +1,120 @@
+{
+  "profile_id": "journal-hmc",
+  "profile_version": "2026-12-08",
+  "status": "optional_reference_snapshot_needs_recheck",
+  "journal": "Гидрометеорологические исследования и прогнозы",
+  "issn": "2618-9631",
+  "selection_basis": "Пример издательского профиля; пригодность, требования и актуальность устанавливаются для конкретной статьи.",
+  "vak": {
+    "status": "unverified",
+    "publisher_url": "https://meteoinfo.ru/proceedings",
+    "official_list_page": "https://vak.gisnauka.ru/documents/editions",
+    "exact_row_verified": false,
+    "category": null,
+    "applicability": "Проверять только если принадлежность перечню требуется задачей автора.",
+    "recheck_trigger": "При необходимости для конкретной подачи проверить точную запись, ISSN, специальность и действующие правила."
+  },
+  "sources": [
+    {
+      "id": "author_rules",
+      "url": "https://meteoinfo.ru/images/misc/proceedings/new-2025/rules-for-authors.pdf",
+      "publication_date": null,
+      "source_snapshot_reported_read_at": "2026-12-08",
+      "current_verification": "unverified"
+    },
+    {
+      "id": "references_rules",
+      "url": "https://meteoinfo.ru/images/misc/proceedings/new-2025/rules-for-the-design-of-literature.pdf",
+      "publication_date": null,
+      "source_snapshot_reported_read_at": "2026-12-08",
+      "current_verification": "unverified"
+    }
+  ],
+  "summary_only": true,
+  "requirements": [
+    {
+      "id": "J1",
+      "source": "author_rules",
+      "summary": "Word; A4; Times New Roman 12; интервал 1,5; общий объём до 20 страниц.",
+      "current_verification": "unverified"
+    },
+    {
+      "id": "J2",
+      "source": "author_rules",
+      "summary": "Поля: верх/низ/левое 25 мм, правое 15 мм; абзацный отступ 1 см.",
+      "current_verification": "unverified"
+    },
+    {
+      "id": "J3",
+      "source": "author_rules",
+      "summary": "Русские и английские заглавие, аннотация, ключевые слова и подписи; УДК и авторские сведения.",
+      "current_verification": "unverified"
+    },
+    {
+      "id": "J4",
+      "source": "author_rules",
+      "summary": "Таблицы и рисунки после текста; отдельные файлы рисунков; одинаковые результаты не дублировать графиком и таблицей.",
+      "current_verification": "unverified"
+    },
+    {
+      "id": "J5",
+      "source": "author_rules",
+      "summary": "Единицы СИ; формулы редактируемые. Точные технические параметры проверять по исходному PDF.",
+      "current_verification": "unverified"
+    },
+    {
+      "id": "J6",
+      "source": "references_rules",
+      "summary": "Нумерованный алфавитный список: русскоязычные источники перед иностранными; ссылки — номера в квадратных скобках.",
+      "current_verification": "unverified"
+    },
+    {
+      "id": "J7",
+      "source": "references_rules",
+      "summary": "Отдельный латинизированный References для всех позиций; DOI при наличии; проверять официальные переводы названий.",
+      "current_verification": "unverified"
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "JA1",
+      "issue": "Правила приводят ориентиры аннотации 100–200 слов и 850 знаков/не менее 10 строк без однозначного единого ограничения.",
+      "action": "Перед финальным выпуском уточнить применяемый редакцией объём; не выдумывать точный предел.",
+      "status": "unverified"
+    }
+  ],
+  "standards_cited_by_journal": [
+    {
+      "designation": "ГОСТ 7.82–2001",
+      "current_status": "unverified",
+      "applicability": "unverified",
+      "citation_reported_by_snapshot": true,
+      "citation_verified": false
+    },
+    {
+      "designation": "ГОСТ 7.1–2003",
+      "current_status": "unverified",
+      "applicability": "unverified",
+      "citation_reported_by_snapshot": true,
+      "citation_verified": false
+    },
+    {
+      "designation": "ГОСТ 7.0.5–2008",
+      "current_status": "unverified",
+      "applicability": "unverified",
+      "citation_reported_by_snapshot": true,
+      "citation_verified": false
+    }
+  ],
+  "acceptance_limits": [
+    "Профиль сохраняет краткое резюме источников; перед применением сверить оригиналы и их действующую редакцию.",
+    "В этой интеграции не выполнена новая проверка журнальных правил или актуального государственного перечня.",
+    "Журнал и требования ВАК не назначаются всем статьям по умолчанию.",
+    "Упоминание стандарта редакцией не подтверждает его актуальность или обязательность для иных документов.",
+    "Научное рецензирование и проверка конечных файлов выполняются отдельно."
+  ],
+  "activation": "Только после явного выбора этого издания для конкретного документа.",
+  "selected_by_default": false,
+  "source_snapshot_provenance": "Резюме из предоставленного переносимого комплекта. Включение в профиль не является новой проверкой источников.",
+  "integration_verification": "unverified"
+}

@@ -1,0 +1,25 @@
+{
+  "is_template": true,
+  "task_id": null,
+  "from_role": null,
+  "to_role": null,
+  "genre": null,
+  "brief_version": null,
+  "input_artifacts": [],
+  "input_sha256": {},
+  "output_artifacts": [],
+  "output_sha256": {},
+  "evidence_ids": [],
+  "decisions": [],
+  "open_issues": [],
+  "requested_action": null,
+  "acceptance_criteria": [],
+  "writer_lock_owner": null,
+  "review": {
+    "status": "not_reviewed",
+    "reviewer_context": null,
+    "reviewed_sha256": null
+  },
+  "next_allowed_actions": [],
+  "blocked_actions": []
+}

@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "template_kind": "document-brief",
+  "is_template": true,
+  "usage": "Создайте рабочую копию. Заполните известные поля, неизвестные оставьте null или unknown. После назначения document_id установите is_template=false; это не означает готовность документа.",
+  "document_id": null,
+  "revision": null,
+  "genre": null,
+  "working_title": null,
+  "language": null,
+  "state": "draft",
+  "human_contract": {
+    "principal": null,
+    "requester": null,
+    "operator": null,
+    "decision_owner": null,
+    "escalation_target": null
+  },
+  "purpose": {
+    "problem": null,
+    "desired_reader_action": null,
+    "primary_audience": null,
+    "assumed_prior_knowledge": null,
+    "scope": null,
+    "exclusions": null,
+    "success_criteria": []
+  },
+  "source_materials": [],
+  "source_material_fields": [
+    "source_id",
+    "reference",
+    "version",
+    "owner",
+    "access_status",
+    "allowed_use",
+    "sha256",
+    "evidence_status"
+  ],
+  "content_contract": {
+    "required_topics": [],
+    "protected_meanings_and_author_emphases": [],
+    "terminology_reference": null,
+    "style_reference": null,
+    "preferred_voice": null,
+    "allowed_editorial_changes": null,
+    "changes_requiring_human_decision": null
+  },
+  "genre_details": {
+    "regulation": {
+      "applicability": null,
+      "process_owner": null,
+      "mandatory_basis": null,
+      "exception_and_recovery_policy": null
+    },
+    "textbook": {
+      "learning_outcomes": [],
+      "prerequisites": [],
+      "transfer_task": null,
+      "learning_assessment_method": null
+    },
+    "research_article": {
+      "research_kind": "unknown",
+      "research_stage": "unknown",
+      "research_question": null,
+      "novelty_hypothesis": null,
+      "existing_results_status": "unknown",
+      "experimental_protocol_reference": null,
+      "result_registry_reference": null,
+      "review_search_protocol_reference": null,
+      "theoretical_verification_reference": null,
+      "agreed_research_scope": null,
+      "completion_criteria": [],
+      "unavailable_work_with_reason": [],
+      "domain_profiles": []
+    }
+  },
+  "publication_contract": {
+    "destination": null,
+    "format_profile": null,
+    "profile_version_or_checked_at": null,
+    "required_formats": [],
+    "applicable_norms": [],
+    "unresolved_normative_conflicts": []
+  },
+  "execution_contract": {
+    "permitted_reads": [],
+    "permitted_writes": [],
+    "external_actions": "unknown",
+    "available_resources": "unknown",
+    "resource_limits": null,
+    "deadline": null,
+    "stop_conditions": [],
+    "open_questions": []
+  },
+  "acceptance_contract": {
+    "matrix_reference": null,
+    "reviewer": null,
+    "required_checks": [],
+    "human_release_decision": "unknown"
+  },
+  "value_conventions": {
+    "genre": [
+      "regulation",
+      "textbook",
+      "research_article",
+      "unknown"
+    ],
+    "research_stage": [
+      "unknown",
+      "idea",
+      "planned",
+      "preliminary",
+      "executed",
+      "reproduced",
+      "verified"
+    ],
+    "evidence_status": [
+      "unknown",
+      "reported",
+      "reproduced",
+      "verified"
+    ],
+    "verification_verdict": [
+      "pass",
+      "fail",
+      "unverified"
+    ],
+    "missing_values": "JSON: null для отсутствующего значения; unknown для неизвестного состояния. CSV: unknown для неизвестного поля; not_applicable только с основанием в notes.",
+    "csv_templates": "CSV содержат только заголовки. Каждая добавленная строка должна описывать реальное требование, утверждение или изменение. Пример или ожидаемый результат необходимо прямо обозначить в соответствующих полях.",
+    "research_kind": [
+      "original_empirical",
+      "theoretical",
+      "review",
+      "methods",
+      "unknown"
+    ],
+    "profile_selection": "Предметные и журнальные профили выбираются явно по задаче; отсутствие выбора не включает профиль по умолчанию."
+  }
+}

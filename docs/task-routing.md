@@ -6,7 +6,7 @@
 
 The parent first identifies the requested result, then the relevant subject or stack. Read metadata before selected `SKILL.md` bodies and role contracts; do not preload all skills or instantiate the whole role catalog. Existing user decisions, explicit skill choices and project-local authority take precedence over reusable defaults.
 
-The boundary is practical: “Сделай лекцию” uses `create-lecture`; meteorological education adds `meteorology-lecture` and its profile. “Разработай систему агентов для лекций” uses `build-agent-system`. Interface work keeps the established `ui-skill-router`. A weather article has neither lecture nor interface intent merely because it concerns meteorology or ends as DOCX.
+The boundary is practical: “Сделай лекцию” uses `create-lecture`; meteorological education adds `meteorology-lecture` and its profile. “Разработай систему агентов для лекций” uses `build-agent-system`. Interface work keeps the established `ui-skill-router`. A scientific weather article uses `create-research-article`; a professional procedure uses `create-regulation`; a textbook uses `create-textbook`. They share professional-document contracts and activate only the chosen genre. Meteorology or DOCX alone does not imply lecture or interface work.
 
 For several requested outputs, make a short dependency plan and route each output. Negated examples, quoted tasks and background context are not instructions to execute those workflows.
 
@@ -36,6 +36,12 @@ See [installation and registration](installation-and-registration.md), [platform
 The [meteorology lecture profile](../profiles/meteorology-lectures/README.md) records the teacher/department use case, audience adaptation, source-backed physical explanations, 90-minute baseline, main and deeper mathematical layers, and complete DOCX text.
 
 The user agrees the central idea, learning outcomes and plan before full drafting; preliminary source checks may support that concept. The system then completes research, writing, review and correction autonomously within the concept; the user personally accepts the result. Routine source checks and reviewer corrections do not introduce new approval ceremonies. Material changes to the agreed concept are surfaced to its decision owner. A proposed concept, a structural validator and a finished lecture are different results.
+
+## Professional-document state
+
+Article, regulation and textbook routes use one shared profile and six optional functions, led by `document-coordinator`. Select the article type and reader task, account for source meaning and substantive changes, establish applicable norms early, and bind review to the delivered version. Only calculations require the computational function; a literature review is not blocked by missing experimental data. The user retains final acceptance. Do not transfer the lecture-specific concept approval gate to all genres.
+
+The generic professional-document profile lists available entry skills; load only the one selected by the route. The polar-mesocyclone overlay is eligible only for `research-article`. Journal examples are optional and require a matching destination and a fresh requirements check. None of these routes modifies a document-workbench application merely because the output is DOCX.
 
 ## No specialized match
 

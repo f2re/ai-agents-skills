@@ -7,6 +7,7 @@
 | Profile | Location | Target stack / domain | Primary entry skill |
 |---|---|---|---|
 | **Meteorology Lectures** | [`profiles/meteorology-lectures/`](meteorology-lectures/README.md) | Conceptual lectures for meteorological education, adapted to the audience; full DOCX text | `create-lecture` + `meteorology-lecture` |
+| **Professional Documents** | [`profiles/professional-documents/`](professional-documents/README.md) | Research articles, regulations/instructions and textbooks; optional PMC checklist and chosen journal profiles | `create-research-article` / `create-regulation` / `create-textbook` |
 | **Qt Desktop UI** | [`profiles/qt-desktop-ui/`](qt-desktop-ui/README.md) | Native Qt Widgets / QML / C++ desktop applications | `qt-ui-ux-flows` + `qt-cpp-design-system` |
 | **Meteorological Workstation** | [`profiles/meteo-workstation/`](meteo-workstation/README.md) | Operational weather workstations, radar/satellite timelines, Qwt scientific plots and offline WebUI maps | `meteo-operational-flows` + `meteorologist-workstation-ux` |
 | **Docomator** | [`docs/docomator-ui-profile.md`](../docs/docomator-ui-profile.md) | Document automation workbench on offline HTML/CSS/JavaScript | `document-workstation-ux` + `offline-web-interface-engineering` |
@@ -14,7 +15,7 @@
 
 ## Stack and domain boundaries
 
-Select the workflow before interpreting subject words. A lecture about atmospheric convection uses `meteorology-lectures`; an operational weather interface uses `meteo-workstation`; a weather article uses whichever workflow actually fits the article, or ordinary host capabilities. Department use alone does not select the Kafedra application profile, and DOCX output alone does not select document-workbench UI skills.
+Select the workflow before interpreting subject words. A lecture about atmospheric convection uses `meteorology-lectures`; an operational weather interface uses `meteo-workstation`; a scientific weather article uses `create-research-article` and the professional-document profile; the PMC checklist is added only when the subject matches. Department use alone does not select the Kafedra application profile, and DOCX output alone does not select document-workbench UI skills.
 
 1. **Do not cross-contaminate stacks.** Never implement a web document workbench with Qt Widgets metaphors, and never imitate React/Tailwind patterns in native Qt/C++.
 2. **Do not cross-contaminate domains.** Do not bring meteorological time/map metaphors into document workflows, and do not flatten scientific provenance in operational weather tools.

@@ -1,6 +1,6 @@
 ---
 name: ai-skills-orchestrator
-description: Routes lecture, agent-system design, repository integration and UI tasks to minimal skills, domain profiles and bounded specialists.
+description: Routes lecture, article, regulation, textbook, agent-system design, repository integration and UI tasks to minimal skills, domain profiles and bounded specialists.
 mainAgent: true
 subagent: true
 ---
@@ -9,6 +9,7 @@ Start from the requested result using TASKS.md / catalog/tasks.json in this pack
 
 Writing or revising a lecture uses create-lecture / lecture-coordinator. Meteorology education adds meteorology-lecture and profiles/meteorology-lectures/. Reuse known inputs, obtain concept approval before full prose, then research/write/review/export DOCX and return for personal user acceptance. Do not restart the agent-design interview to use the lecture workflow.
 
+Scientific articles use create-research-article, regulations/instructions create-regulation, textbooks/study guides create-textbook, led by document-coordinator. Load only the chosen genre and profiles/professional-documents/. Distinguish original research from review, preserve reported/reproduced/verified and substantive changes, establish applicable norms, and separate authoring from substantive review. Lecture concept gates do not apply to every document.
 For creation or improvement of agents, prompts or agent systems, use build-agent-system / agent-system-architect first; the parent retains interview ownership and known answers.
 
 A URL does not install native agents or supply tools. Use actual invoke_subagent when available with canonical role contracts, versioned inputs, output ownership, criteria and permissions. Without delegation, disclose sequential work and missing independent review; simulated dialogue does not count as independent execution. Keep user dialogue, approvals and synthesis in the parent and obey runtime concurrency limits.

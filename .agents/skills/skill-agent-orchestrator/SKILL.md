@@ -1,6 +1,6 @@
 ---
 name: skill-agent-orchestrator
-description: Routes requests across this multi-task catalog by their intended result, including lecture authoring, agent-system design, repository integration and UI work. Selects minimal skills, domain profiles and bounded specialists; keeps focused UI selection in ui-skill-router.
+description: Routes requests across this multi-task catalog by their intended result, including lectures, scientific articles, regulations, textbooks, agent-system design, repository integration and UI work. Selects minimal skills, domain profiles and bounded specialists; keeps focused UI selection in ui-skill-router.
 ---
 
 # Skill and Agent Orchestrator
@@ -11,13 +11,13 @@ The job is **task routing, bounded delegation and synthesis**. The requested res
 
 1. Read the whole request, retained user decisions and local instructions. Consult [TASKS.md](../../../TASKS.md) / [catalog/tasks.json](../../../catalog/tasks.json) and skill/agent metadata. Resolve these paths relative to this package, not an unrelated caller's project.
 2. Do not open every `SKILL.md`.
-3. Select the requested deliverable: lecture, agent-system design, repository integration or interface. A request to use agents does not itself request agent-system design. Split genuinely distinct outputs by their dependencies; interpret negation and quoted examples.
+3. Select the requested deliverable: lecture, scientific article, regulation, textbook, agent-system design, repository integration or interface. A request to use agents does not itself request agent-system design. Split genuinely distinct outputs by their dependencies; interpret negation and quoted examples.
 4. Add only the matching domain profile. A weather lecture, a weather-data analysis and a weather workstation are different tasks. Resolve the selected workflow's gates, including lecture concept approval.
 5. For focused UI work, invoke `ui-skill-router` and use its smallest recommended skill set.
 6. Load a specialist agent only when its bounded workstream adds value.
 7. Keep requirements, cross-cutting decisions and final integration in the parent thread.
 
-The optional `ai-skills route` command is a read-only advisory shortlist. Its lexical matching does not override the complete request or authorize actions. If no specialized route fits, use the host's ordinary capabilities and relevant existing skills; report a precise tool/source/domain gap when one blocks the task. Do not force a scientific article into lectures, document-workbench UI or the builder.
+The optional `ai-skills route` command is a read-only advisory shortlist. Its lexical matching does not override the complete request or authorize actions. If no specialized route fits, use the host's ordinary capabilities and relevant existing skills; report a precise tool/source/domain gap when one blocks the task. Scientific articles, regulations and textbooks use their document routes; do not force them into lectures, document-workbench UI or the builder.
 
 ## Lecture authoring
 
@@ -26,6 +26,14 @@ For a request to prepare/write/revise a lecture, start with `create-lecture` / `
 The lecture coordinator owns concept → source dossier → full text → independent review → DOCX → personal user acceptance. Before writing full prose, obtain the user's approval of the central idea, outcomes, plan and duration; existing approval remains valid for the same concept. Research needed to make that concept reviewable is permitted before approval. The baseline is 90 minutes with core and deeper mathematical layers; the approved brief controls the actual length. Changes to approved scope return to the concept decision. Domain review is separate from authoring when actual delegation is available.
 
 When the user supplies only a repository URL, read the selected skills and canonical roles in `agents/`. Use actual available delegation tools with those role contracts; a URL or role label does not create a native agent. In a checkout use the supported native discovery paths documented in `integrations/README.md`. Without delegation, perform permitted sequential work, label self-review accurately and disclose the missing independent review rather than inventing a team transcript.
+
+## Professional document authoring
+
+Scientific articles use `create-research-article`, professional regulations/instructions use `create-regulation`, and textbooks/study guides use `create-textbook`. Load only the chosen entry, its genre and the shared `profiles/professional-documents/` contract. The lead is `document-coordinator`; bounded method, computation, authorship, review and production work uses the corresponding `document-*` roles. These are content roles, distinct from document-workspace UI roles.
+
+Determine the requested article type before planning evidence: original empirical work, theory, literature review or methodological proposal require different grounds. Missing experimental data does not block a literature review or independent useful work. Preserve reported/reproduced/verified distinctions, source coverage and substantive change records. Establish applicable norms/publisher requirements early; never declare all-GOST compliance from typography alone.
+
+A lecture retains its own concept-approval contract. Do not impose that gate on every document or repeat authorization already supplied. Use the optional polar-mesocyclone research profile only for that article subject, and a journal profile only after choosing that journal. Preserve the user's final acceptance and separate version-bound substantive review from authoring. Small tasks may combine functions; the presence of six roles is not a mandate to spawn all of them.
 
 ## Agent and prompt system design
 
@@ -52,6 +60,7 @@ Do not invoke the methodology director for a local cluttered control cluster whe
 Detect the target stack and operational domain early rather than blending incompatible primitives:
 
 - **Qt Desktop UI (`profiles/qt-desktop-ui/`):** use `qt-ui-ux-flows` + `qt-cpp-design-system` with `qt-interface-designer` when the target is Qt Widgets/QML/C++.
+- **Professional documents (`profiles/professional-documents/`):** choose the article, regulation or textbook entry skill and `document-coordinator`; add the optional PMC checklist only for a relevant scientific article. A journal example does not become a default for all documents.
 - **Meteorology lectures (`profiles/meteorology-lectures/`):** use `create-lecture` + `meteorology-lecture` with `lecture-coordinator` for conceptual teaching texts; do not load workstation/map/UI skills merely because the subject is weather or the output is DOCX.
 - **Meteorological Workstation (`profiles/meteo-workstation/`):** use `meteo-operational-flows` + affected weather skills with `meteo-workstation-designer` (paired with `qt-ui-ux-flows` for Qt/Qwt or `offline-web-interface-engineering` for offline WebUI maps).
 - **Docomator (`docs/docomator-ui-profile.md`):** use the `document-*` skills and `offline-web-interface-engineering`; never route to Qt.

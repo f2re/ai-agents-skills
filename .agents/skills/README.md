@@ -13,6 +13,14 @@ Focused skills are discovered progressively: read metadata, choose a workflow by
 - [`ui-audit-and-acceptance`](ui-audit-and-acceptance/SKILL.md) — final behavior, control-fragmentation, domain and concept-regression audit.
 - [`kafedra-workspace-orchestrator`](kafedra-workspace-orchestrator/SKILL.md) — Kafedra/document-workspace routing and synthesis while preserving project-local authority.
 
+## Professional document content
+
+- [`create-research-article`](create-research-article/SKILL.md) — original, theoretical, review or methodological article; evidence status, comparable evaluation and independent review.
+- [`create-regulation`](create-regulation/SKILL.md) — professional procedure with actors, triggers, actions, exceptions and applicable requirements.
+- [`create-textbook`](create-textbook/SKILL.md) — coherent learning text with prerequisites, worked examples and transfer tasks.
+
+These share [professional-document contracts](../../profiles/professional-documents/README.md); select only the requested genre. Document authoring is distinct from document-workbench UI. Lectures retain the focused workflow below.
+
 ## Lecture preparation
 
 - [`create-lecture`](create-lecture/SKILL.md) — prepare or revise lecture content: use the brief, agree the concept where required, research, write, review and deliver.
