@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meteorology Lecture"
+  short_description: "Teach weather mechanisms with scientific checks"
+  default_prompt: "Use $meteorology-lecture to develop a conceptual meteorology lecture."

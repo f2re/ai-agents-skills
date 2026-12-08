@@ -1,0 +1,24 @@
+Local development checks, 2026-12-08
+Scope: contract consistency and synthetic exporter fixtures only.
+Runtime: 3.12.16; pandoc 3.1.11.1
+Command: python3 scripts/validate-lecture-profile.py --require-pandoc
+Exit: 0
+
+PASS: complete schema-v2 contract and referenced local artifacts
+PASS: pilot has no claimed approval or full lecture
+PASS: missing Pandoc is an explicit blocker
+PASS: real Pandoc DOCX preserves native equations, image, heading, table and Unicode
+PASS: unrequested overwrite; existing DOCX preserved
+PASS: pending approval; existing DOCX preserved
+PASS: missing approval provenance; existing DOCX preserved
+PASS: stale concept approval; existing DOCX preserved
+PASS: missing local image; existing DOCX preserved
+PASS: unmaterialized remote image; existing DOCX preserved
+PASS: image outside lecture directory; existing DOCX preserved
+PASS: unsupported mathematics; existing DOCX preserved
+PASS: raw markup that could disappear; existing DOCX preserved
+NOTE: synthetic conversion checks do not authenticate consent, review scientific content, or inspect layout
+
+Observed development correction: an initial raw-markup test used HTML div. Pandoc parsed it as native Div and exported it, so that fixture did not represent unsupported raw markup. The test was corrected to a custom HTML tag, observed as RawInline, and the expected rejection then passed. This was a test-design correction, not a suppressed exporter failure.
+
+Not measured: actual Codex/Antigravity role execution; user consent identity; meteorological quality; student learning; final lecture layout. Profile remains designed.

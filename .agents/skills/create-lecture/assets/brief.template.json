@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "topic": null,
+  "audience": null,
+  "language": "ru",
+  "purpose": [
+    "understanding",
+    "transfer",
+    "professional_application"
+  ],
+  "duration_minutes": 90,
+  "format": "docx",
+  "decision_owner": null,
+  "concept_approval_required": true,
+  "source_policy": "Autonomous discovery; verify actual access and claim support",
+  "prerequisites": [],
+  "assumptions": [],
+  "known_user_choices": [],
+  "unknowns": [
+    "topic",
+    "audience",
+    "decision_owner"
+  ]
+}

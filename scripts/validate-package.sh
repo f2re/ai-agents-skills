@@ -7,21 +7,16 @@ fail(){ echo "ERROR: $*" >&2; exit 1; }
 bash -n "$ROOT/install.sh" "$ROOT/bin/ai-skills" "$ROOT/scripts/install-ui-skills.sh" "$ROOT/scripts/validate-skills.sh" "$ROOT/scripts/validate-docomator-profile.sh" "$ROOT/scripts/validate-qt-meteo-profiles.sh"
 "$ROOT/scripts/validate-skills.sh"
 python3 "$ROOT/scripts/validate-agent-system-builder.py"
+python3 "$ROOT/scripts/task_catalog.py" validate --check-index
+python3 "$ROOT/scripts/test-task-routing.py"
+python3 "$ROOT/scripts/sync-native-agents.py" --check
+python3 "$ROOT/scripts/test-native-agents.py"
+python3 "$ROOT/scripts/validate-lecture-profile.py"
 
 # Canonical agent set: compare names, not a magic numeric count.
-EXPECTED_AGENTS="$(cat <<'EOF'
-agent-system-architect
-ai-skills-orchestrator
-document-workspace-designer
-kafedra-workspace-orchestrator
-meteo-workstation-designer
-motion-interaction-reviewer
-project-integration-architect
-qt-interface-designer
-ui-methodology-director
-ui-ux-auditor
-EOF
-)"
+EXPECTED_AGENTS="$(for f in "$ROOT"/agents/*.md; do
+  [[ "$(basename "$f")" == README.md ]] || basename "$f" .md
+done | sort)"
 
 list_codex_agents(){
   local f
@@ -136,21 +131,34 @@ mkdir -p "$HOME"
 [[ "$(grep -c 'ai-agents-skills:begin' "$HOME/.codex/AGENTS.md")" -eq 1 ]] || fail "global Codex block duplicated"
 "$ROOT/bin/ai-skills" doctor
 
-for skill in build-agent-system skill-agent-orchestrator anti-slop-ui-direction dense-controls-and-selection existing-project-integration qt-ui-ux-flows meteo-operational-flows document-workstation-ux offline-web-interface-engineering kafedra-workspace-orchestrator kafedra-document-intake kafedra-ux-acceptance; do
+for skill in build-agent-system create-lecture meteorology-lecture skill-agent-orchestrator anti-slop-ui-direction dense-controls-and-selection existing-project-integration qt-ui-ux-flows meteo-operational-flows document-workstation-ux offline-web-interface-engineering kafedra-workspace-orchestrator kafedra-document-intake kafedra-ux-acceptance; do
   [[ -L "$HOME/.agents/skills/$skill" ]] || fail "Codex global skill missing: $skill"
   [[ -L "$HOME/.claude/skills/$skill" ]] || fail "Claude global skill missing: $skill"
   [[ -L "$HOME/.gemini/config/skills/$skill" ]] || fail "Antigravity global skill missing: $skill"
 done
 
 "$ROOT/bin/ai-skills" list profiles > "$sandbox/profiles.txt"
-for prof in qt-desktop-ui meteo-workstation docomator kafedra-planner; do
+for prof in meteorology-lectures qt-desktop-ui meteo-workstation docomator kafedra-planner; do
   grep -q "$prof" "$sandbox/profiles.txt" || fail "list profiles missing $prof"
 done
-for agent in agent-system-architect ai-skills-orchestrator document-workspace-designer kafedra-workspace-orchestrator ui-methodology-director ui-ux-auditor project-integration-architect; do
+for agent in $EXPECTED_AGENTS; do
   [[ -L "$HOME/.codex/agents/$agent.toml" ]] || fail "Codex global agent missing: $agent"
   [[ -L "$HOME/.claude/agents/$agent.md" ]] || fail "Claude global agent missing: $agent"
   [[ -f "$HOME/.gemini/config/agents/$agent/agent.md" ]] || fail "Antigravity global agent missing: $agent"
 done
+
+"$ROOT/bin/ai-skills" list tasks > "$sandbox/tasks.txt"
+for task in lecture agent-system-design project-integration interface; do
+  grep -q "$task" "$sandbox/tasks.txt" || fail "list tasks missing $task"
+done
+"$ROOT/bin/ai-skills" route 'Делай лекцию об устойчивости атмосферы' --json > "$sandbox/route.json"
+python3 - "$sandbox/route.json" <<'PY'
+import json, sys
+result = json.load(open(sys.argv[1], encoding='utf-8'))
+assert result['advisory_only'] is True
+assert [item['id'] for item in result['routes']] == ['lecture']
+assert [item['id'] for item in result['profiles']] == ['meteorology-lectures']
+PY
 
 grep -q 'ai-agents-skills:begin' "$HOME/.codex/AGENTS.md" || fail "Codex managed global block missing"
 grep -q 'ai-agents-skills:begin' "$HOME/.claude/CLAUDE.md" || fail "Claude managed global block missing"

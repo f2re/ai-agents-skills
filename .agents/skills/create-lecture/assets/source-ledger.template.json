@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "sources": [],
+  "claims": [],
+  "source_record_fields": [
+    "id",
+    "url_or_file",
+    "title",
+    "author_when_observed",
+    "date_or_edition_when_observed",
+    "locator",
+    "access_status",
+    "accessed_at",
+    "access_note"
+  ],
+  "claim_record_fields": [
+    "id",
+    "claim",
+    "type",
+    "source_ids",
+    "locators",
+    "assumptions",
+    "applicability",
+    "verification_status",
+    "conflicts"
+  ]
+}

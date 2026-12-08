@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "purpose": "Предварительная библиография концепции, не законченный ledger утверждений лекции",
+  "provenance": "Краткие сведения переданы предметным исследователем координатору; сборщик профиля не заявляет самостоятельного полного чтения",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Penn State METEO 300",
+      "url": "https://courses.ems.psu.edu/meteo300/node/557",
+      "access_status": "partial",
+      "access_note": "Предметный исследователь сообщил о проверке; сборщик профиля получил только краткое содержание. Перед фактической лекцией повторно проверить нужные разделы.",
+      "received_date": "2026-12-08"
+    },
+    {
+      "id": "S2",
+      "title": "Intricacies of Instabilities, NSSL page",
+      "url": "https://www.nssl.noaa.gov/projects/csi/reply.html",
+      "access_status": "partial",
+      "access_note": "Предметный исследователь сообщил о проверке различий условной и потенциальной неустойчивости; сборщик профиля получил резюме, не полный текст.",
+      "received_date": "2026-12-08"
+    },
+    {
+      "id": "S3",
+      "title": "NOAA NSSL product description",
+      "url": "https://cbwofs.nssl.noaa.gov/product-description",
+      "access_status": "partial",
+      "access_note": "Предметный исследователь сообщил о проверке. Определения диагностик относятся к конкретной реализации.",
+      "received_date": "2026-12-08"
+    },
+    {
+      "id": "S4",
+      "title": "NOAA JetStream: Ingredients for a Thunderstorm",
+      "url": "https://www.noaa.gov/jetstream/thunderstorms/ingredients-for-thunderstorm",
+      "access_status": "partial",
+      "access_note": "Предметный исследователь сообщил о проверке; сборщик профиля получил резюме.",
+      "received_date": "2026-12-08"
+    },
+    {
+      "id": "S5",
+      "title": "Morrison 2022, DOI 10.1175/JAS-D-21-0056.1",
+      "url": "https://doi.org/10.1175/JAS-D-21-0056.1",
+      "access_status": "partial",
+      "access_note": "Исследователю была доступна только аннотация через UCAR; полный текст недоступен. Не ссылаться на детали полного текста.",
+      "received_date": "2026-12-08"
+    }
+  ],
+  "claims": []
+}

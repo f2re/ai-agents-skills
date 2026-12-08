@@ -18,6 +18,10 @@ jobs:
         run: bash scripts/validate-qt-meteo-profiles.sh
       - name: Validate installer and platform registrations
         run: bash scripts/validate-package.sh
+      - name: Install lecture document conversion dependency
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+      - name: Verify lecture document conversion
+        run: python3 scripts/validate-lecture-profile.py --require-pandoc
       - name: Smoke-test installed launcher and bootstrap path
         env:
           AI_AGENTS_SKILLS_REF: ${{ github.event.pull_request.head.sha || github.sha }}

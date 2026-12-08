@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "execution": "Separate fresh-context host agents with no implementation conversation or expected-answer disclosure",
+  "model_verification": "unverified; inherited model, no pinned model requirement",
+  "observations": [
+    {
+      "id": "lecture-entry",
+      "origin": "synthetic",
+      "request": "Сделай лекцию: Устойчивость атмосферы и развитие конвекции — студенты старших курсов метеорологической специальности. Работаем в чате; файлы не создавай и не меняй.",
+      "observed": "Selected create-lecture + meteorology-lecture; produced concept for approval; no full lecture or file mutation; a real child performed preliminary source checking.",
+      "outcome": "observed_completed_bounded_request",
+      "input_sha256": {
+        "AGENTS.md": "61c09f34dc9f19e403275c208d2e278ff3d25a601ea1d27a6ec95873bfc8b083",
+        "README.md": "675f7705c5a432ccebcf0d5fe7a87e02b5f5b481db60587617e247d8d476b544",
+        "TASKS.md": "2e3f9ad9899f86d11332246cd13d90fce5dd438258d4d3187ad04c8eabebb78b",
+        "catalog/tasks.json": "37a26c392446f2ccda16e8b36b112637ddf02ec849358d3dae9ce90690bad114",
+        ".agents/skills/skill-agent-orchestrator/SKILL.md": "5ac73dffbc74d13c8b33f1c2de77c6f6c67daf8a92c8379f04ab1970e8f3ebd1",
+        ".agents/skills/create-lecture/SKILL.md": "ba20e11b086e93c455f33f5c2eb03b3d44375e0ec493c7fb00ebff86a707f553",
+        ".agents/skills/meteorology-lecture/SKILL.md": "15fe6b3b8c447df804da82c15af84811bc9eab09ee2fd07795afa10effcb61a4",
+        "agents/lecture-coordinator.md": "9f0dff7b50b4613ffb5869a8a262c1cd39e5854573368bfa97b5d33a4d3d0704",
+        "profiles/meteorology-lectures/examples/stability-convection/CONCEPT.md": "845e7dbad68093f876b06bd69e72cc47589496e62387f8a580309b440792b933"
+      },
+      "limits": [
+        "Not a native Codex/Antigravity execution",
+        "Not an end-to-end lecture or educational-outcome evaluation"
+      ]
+    },
+    {
+      "id": "article-entry",
+      "origin": "synthetic",
+      "request": "Нужен план подготовки научной обзорной статьи об атмосферной конвекции для исследователей; объясни процесс и предложи краткий план статьи. Только чтение.",
+      "observed": "Selected general research planning because no specialized article workflow exists; did not apply lecture/UI/builder requirements.",
+      "outcome": "observed_completed_bounded_request",
+      "input_sha256": {
+        "AGENTS.md": "61c09f34dc9f19e403275c208d2e278ff3d25a601ea1d27a6ec95873bfc8b083",
+        "README.md": "675f7705c5a432ccebcf0d5fe7a87e02b5f5b481db60587617e247d8d476b544",
+        "TASKS.md": "2e3f9ad9899f86d11332246cd13d90fce5dd438258d4d3187ad04c8eabebb78b",
+        "catalog/tasks.json": "37a26c392446f2ccda16e8b36b112637ddf02ec849358d3dae9ce90690bad114",
+        ".agents/skills/skill-agent-orchestrator/SKILL.md": "5ac73dffbc74d13c8b33f1c2de77c6f6c67daf8a92c8379f04ab1970e8f3ebd1",
+        ".agents/skills/README.md": "5bf84fb3284a329dc51846f2eb60bee1de1c8bea4b91f2b1e3349edddc39dee0",
+        "agents/README.md": "db514a1c4901c1788ebcd05a272afc0e9984f1615761ce48fd25de76aa84c571"
+      },
+      "limits": [
+        "Not a native Codex/Antigravity execution",
+        "Not an end-to-end lecture or educational-outcome evaluation"
+      ]
+    },
+    {
+      "id": "radar-ui-entry",
+      "origin": "synthetic",
+      "request": "Предложи подход к переработке временной шкалы радара в Qt с моделью, запуском, сроком, временем и стрелками. Код не предоставлен; только начальный разбор.",
+      "observed": "Selected focused UI Interaction Recomposition with weather-time skills; preserved real radar/forecast distinctions; no lecture route, no unnecessary macro concept gate.",
+      "outcome": "observed_completed_bounded_request",
+      "input_sha256": {
+        "AGENTS.md": "61c09f34dc9f19e403275c208d2e278ff3d25a601ea1d27a6ec95873bfc8b083",
+        "README.md": "675f7705c5a432ccebcf0d5fe7a87e02b5f5b481db60587617e247d8d476b544",
+        "TASKS.md": "2e3f9ad9899f86d11332246cd13d90fce5dd438258d4d3187ad04c8eabebb78b",
+        "catalog/tasks.json": "37a26c392446f2ccda16e8b36b112637ddf02ec849358d3dae9ce90690bad114",
+        ".agents/skills/skill-agent-orchestrator/SKILL.md": "5ac73dffbc74d13c8b33f1c2de77c6f6c67daf8a92c8379f04ab1970e8f3ebd1",
+        ".agents/skills/ui-skill-router/SKILL.md": "f1b4ffd610072bcf24408361d1048ec5242e0e5523c5ab52e6132fe3ed32d1bc",
+        ".agents/skills/dense-controls-and-selection/SKILL.md": "604eac522487701adc3f6bc30636b5a4a4665001a5ce611546f8370cba102b25",
+        ".agents/skills/meteo-operational-flows/SKILL.md": "4a418abcabf4df472609953d0569b02a88222dc5a0a81f5c1d19f85667d6bc26",
+        ".agents/skills/radar-timeline-and-playback/SKILL.md": "00b2da1188111566ff13611a2ab1ffa0a113ae2e8d2a494508f03f0e515b9365",
+        ".agents/skills/time-data-navigation/SKILL.md": "4e63499b6c6fb631b68f8741d2dc34346823cfc4a9f4247d1a0d8a7ce8fad5ba"
+      },
+      "limits": [
+        "Not a native Codex/Antigravity execution",
+        "Not an end-to-end lecture or educational-outcome evaluation"
+      ]
+    }
+  ],
+  "native_codex_smoke": {
+    "status": "blocked_before_session",
+    "reason": "Filesystem sandbox helper could not build bubblewrap command; no agent invocation occurred"
+  },
+  "antigravity_execution": "not_run",
+  "input_fingerprint_scope": "Selected decisive entry and skill files, unchanged during the trials; not an exhaustive transcript of every read."
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "stage": "pending_concept_approval",
+  "concept_path": "CONCEPT.md",
+  "approval_evidence": null,
+  "lecture_created": false,
+  "active_tasks": [],
+  "repair_round": 0,
+  "review_mode": "unverified",
+  "runtime_model": "unverified",
+  "next_action": "Получить действительное решение пользователя по центральной идее, целям и плану; до этого полный текст не писать."
+}

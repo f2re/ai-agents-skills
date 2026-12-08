@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "stage": "briefing",
+  "concept_sha256": null,
+  "approval_evidence": null,
+  "source_sha256": null,
+  "docx_sha256": null,
+  "active_tasks": [],
+  "repair_round": 0,
+  "max_repair_rounds": 2,
+  "review_mode": "unverified",
+  "runtime_model": "unverified",
+  "criteria": [],
+  "next_action": "Extract known task details, then ask only for consequential missing inputs."
+}

@@ -23,7 +23,9 @@ Commands:
   prompt [PATH]                  Print a repository-aware semantic integration prompt.
   project [PATH] [--vendor]      Compatibility alias for `integrate`.
   update                         Refresh from main and re-register.
-  list [skills|agents|profiles] Show catalog metadata without loading skill bodies.
+  list [tasks|skills|agents|profiles] Show catalog metadata without loading skill bodies.
+  route REQUEST [--json]         Suggest task/profile entries; never run agents or write files.
+  route --task-id ID [REQUEST]   Explicit task selection for the advisory lookup.
   status                         Show source and registration locations.
   doctor                         Validate source plus global registrations.
   uninstall                      Remove managed global registrations/blocks only.
@@ -437,13 +439,10 @@ cmd_list(){
         printf '%-38s %s\n' "$name" "$desc"
       done
       ;;
-    profiles)
-      printf '%-24s %-38s %s\n' "qt-desktop-ui" "profiles/qt-desktop-ui/" "Native Qt Widgets/QML/C++ UI/UX flows, off-thread async, Model/View, HiDPI"
-      printf '%-24s %-38s %s\n' "meteo-workstation" "profiles/meteo-workstation/" "Operational weather maps, radar/forecast timelines, Qwt plots and offline WebUI"
-      printf '%-24s %-38s %s\n' "docomator" "docs/docomator-ui-profile.md" "Document-automation workbench on offline HTML/CSS/JavaScript"
-      printf '%-24s %-38s %s\n' "kafedra-planner" "profiles/kafedra-planner/" "Department document, plan, assignment, calendar and provenance workspace"
+    tasks|profiles)
+      python3 "$ROOT/scripts/task_catalog.py" list "${1}"
       ;;
-    *) die "list expects 'skills', 'agents' or 'profiles'" ;;
+    *) die "list expects 'tasks', 'skills', 'agents' or 'profiles'" ;;
   esac
 }
 
@@ -460,9 +459,13 @@ cmd_status(){
 cmd_doctor(){
   "$ROOT/scripts/validate-skills.sh"
   bash -n "$ROOT/install.sh" "$ROOT/bin/ai-skills"
+  python3 "$ROOT/scripts/task_catalog.py" validate --check-index
+  python3 "$ROOT/scripts/sync-native-agents.py" --check
   local failed=0 skill agent path
   for skill in \
     build-agent-system \
+    create-lecture \
+    meteorology-lecture \
     skill-agent-orchestrator \
     anti-slop-ui-direction \
     existing-project-integration \
@@ -482,6 +485,10 @@ cmd_doctor(){
   done
   for agent in \
     agent-system-architect \
+    lecture-coordinator \
+    lecture-researcher \
+    lecture-author \
+    lecture-reviewer \
     ai-skills-orchestrator \
     ui-methodology-director \
     project-integration-architect \
@@ -533,6 +540,7 @@ case "${1:-help}" in
   project) shift; cmd_project "$@" ;;
   update) shift; cmd_update "$@" ;;
   list) shift; cmd_list "$@" ;;
+  route) shift; python3 "$ROOT/scripts/task_catalog.py" route "$@" ;;
   status) shift; cmd_status "$@" ;;
   doctor) shift; cmd_doctor "$@" ;;
   uninstall) shift; cmd_uninstall "$@" ;;

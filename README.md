@@ -2,24 +2,42 @@
 
 # AI Agents Skills
 
-**Agent-system design, project-first integration and interface engineering for Codex, Claude Code and Google Antigravity**
+**Task-focused skills and agent systems for Codex, Claude Code and Google Antigravity**
 
 [![Validate skills](https://github.com/f2re/ai-agents-skills/actions/workflows/validate-skills.yml/badge.svg)](https://github.com/f2re/ai-agents-skills/actions/workflows/validate-skills.yml)
 
-A reusable engineering layer for coding agents: safe repository integration, UI/UX decision systems, document-automation workstations, offline web UI, native Qt/C++, meteorological workstations, Qwt/scientific visualization, motion/direct manipulation and evidence-based acceptance.
+A reusable instruction library for lecture preparation, agent-system design, safe repository integration and interface engineering. Select the workflow by the requested result, then add the relevant domain or stack profile.
 
 </div>
 
-## Start here: build an agent system from a task
+## Start here: give the URL and your task
 
 Дайте помощнику эту ссылку и задачу:
 
 ```text
 https://github.com/f2re/ai-agents-skills
-Помоги сделать систему агентов для [моя задача].
+Сделай лекцию об устойчивости атмосферы для студентов старших курсов метеорологической специальности.
 ```
 
-**For an assistant following this URL to create agents, prompts or an agent system:** read [`build-agent-system/SKILL.md`](.agents/skills/build-agent-system/SKILL.md) first. Reuse known answers, ask 1–3 consequential questions per turn and wait for actual replies. Then build the smallest useful system with ready prompts, contracts, case-based failure tests and first-run instructions. Implement and test what the authorized environment supports. Keep designed, implemented, tested and deployed readiness distinct.
+**For an assistant following this URL:** read this introduction and [`TASKS.md`](TASKS.md), then only the selected skill, profile and canonical role. [`catalog/tasks.json`](catalog/tasks.json) is the canonical task catalog; `TASKS.md` is generated from it. Reuse the user's answers and project-local instructions. Do not preload the catalog or launch every agent.
+
+- **«Сделай лекцию…»** selects [`create-lecture`](.agents/skills/create-lecture/SKILL.md). Meteorological education adds [`meteorology-lecture`](.agents/skills/meteorology-lecture/SKILL.md) and the [meteorology lecture profile](profiles/meteorology-lectures/README.md).
+- **«Разработай систему агентов для лекций»** selects [`build-agent-system`](.agents/skills/build-agent-system/SKILL.md): the requested result is the system itself.
+- **Interface work** retains the focused [`ui-skill-router`](.agents/skills/ui-skill-router/SKILL.md) and existing UI profiles. A weather article is neither a lecture nor a workstation UI merely because of its subject.
+
+If no specialized workflow fits, inspect skill/role metadata and use the host's ordinary capabilities, stating any specific missing source, instruction or tool. See the [routing contract](docs/task-routing.md) and [reusable task prompt](templates/START_TASK_PROMPT.md).
+
+A URL is a readable instruction entry. It does not install or register agents, provide tools, create independent contexts or deploy a service. Use actual delegation when the host exposes it; otherwise disclose sequential execution and any missing independent review. [Platform setup](docs/installation-and-registration.md) distinguishes a checkout, global installation and integration into another project.
+
+### Preparing meteorology lectures
+
+The [profile](profiles/meteorology-lectures/README.md) supports a teacher and a department team, different student levels, physical explanations and connections between concepts. The agreed baseline is a full **DOCX** lecture, normally **90 minutes**, with essential physical reasoning and formulas in the main text and rigorous derivations or calculations in a separate deeper layer. Longer lectures are possible when the assignment calls for them; this is not an unlimited-length default.
+
+The user first agrees the central idea, learning outcomes and plan. The system then researches, writes and reviews the text autonomously within that concept; the user personally accepts the final lecture. Four focused functions cover coordination, research, authorship/DOCX and review. See [SYSTEM.md](profiles/meteorology-lectures/SYSTEM.md) and [RUNBOOK.md](profiles/meteorology-lectures/RUNBOOK.md). A proposed pilot concept is not a completed lecture or evidence of a live Codex/Antigravity run.
+
+### Designing a new agent system
+
+For creation or improvement of agents, prompts or an agent system, use `build-agent-system`. Reuse known answers, ask 1–3 consequential questions per turn and wait for actual replies. Then build the smallest useful system with ready prompts, contracts, case-based failure tests and first-run instructions. Implement and test what the authorized environment supports. Keep designed, implemented, tested and deployed readiness distinct.
 
 The main conversation owns the interview. The builder first identifies the human principal, decision owner, mission, worldview, ethical constraints, affected parties and authority chain; then it selects perspectives and roles by unique function. Cynicism is treated as skeptical realism, never as a waiver of constraints. Cases carry evidence levels; illustrative examples are not claimed production successes. This route does not preload UI skills or force every task into a multi-agent team.
 
@@ -30,9 +48,7 @@ The main conversation owns the interview. The builder first identifies the human
 - [Agent System Architect](agents/agent-system-architect.md)
 - [Validation scope and observed trials](docs/agent-system-builder-evaluation.md)
 
-A URL is an entry point for an assistant that can read the repository; it does not itself install a skill, provide tools or deploy a service.
-
-## Why this exists
+## Interface engineering background
 
 Coding agents commonly fail at two different levels:
 
@@ -49,6 +65,8 @@ It also integrates into established repositories without replacing project-owned
 The library is deliberately multi-domain. Shared interaction principles are reused, while platform/domain skills are selected only for the actual project. A local HTML/CSS/JavaScript document product should not be implemented as Qt merely because Qt skills are present, and a document workflow should not inherit meteorological map/time metaphors merely because the original catalog started there.
 
 ## Install
+
+Catalog and native metadata tooling requires **Python 3.11+**. Pandoc is needed for actual lecture DOCX export, not for discovery, routing or installation; see the [lecture runbook](profiles/meteorology-lectures/RUNBOOK.md).
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/f2re/ai-agents-skills/main/install.sh | bash
@@ -77,7 +95,9 @@ ai-skills integrate . --vendor
 
 See [`docs/existing-project-integration.md`](docs/existing-project-integration.md) for the authority-map/onboarding details.
 
-## Design routing
+## UI design routing
+
+These routes apply after the requested result has been identified as interface work. General task selection remains in [`TASKS.md`](TASKS.md).
 
 ```mermaid
 flowchart TD
@@ -178,6 +198,7 @@ Worked cases: [`dense-controls-and-selection/references/control-recomposition.md
 
 | Profile | Target | Entry skills |
 |---|---|---|
+| [`profiles/meteorology-lectures/`](profiles/meteorology-lectures/README.md) | Conceptual lectures for meteorological education; full DOCX text | `create-lecture`, `meteorology-lecture` |
 | [`profiles/qt-desktop-ui/`](profiles/qt-desktop-ui/README.md) | Native Qt Widgets / QML / C++ desktop interfaces | `qt-ui-ux-flows`, `qt-cpp-design-system` |
 | [`profiles/meteo-workstation/`](profiles/meteo-workstation/README.md) | Operational weather maps, radar/forecast timelines, Qwt plots & offline WebUI | `meteo-operational-flows`, `meteorologist-workstation-ux` |
 | [`docs/docomator-ui-profile.md`](docs/docomator-ui-profile.md) | Document-automation workbench on offline HTML/CSS/JS | `document-workstation-ux`, `offline-web-interface-engineering` |
@@ -224,6 +245,8 @@ See:
 |---|---|---|
 | Integration | [`existing-project-integration`](.agents/skills/existing-project-integration/SKILL.md) | Existing-project inventory, authority and collision-safe merge |
 | Agent Systems | [`build-agent-system`](.agents/skills/build-agent-system/SKILL.md) | Human mandate, values, perspectives, role architecture, prompts/contracts, case transfer and evaluation |
+| Lectures | [`create-lecture`](.agents/skills/create-lecture/SKILL.md) | Lecture brief, concept, source-backed writing, review and delivery |
+| Meteorology education | [`meteorology-lecture`](.agents/skills/meteorology-lecture/SKILL.md) | Physical reasoning, scientific checks and the meteorology lecture profile |
 | Routing | [`skill-agent-orchestrator`](.agents/skills/skill-agent-orchestrator/SKILL.md) | Multi-area delegation/synthesis |
 | Routing | [`ui-skill-router`](.agents/skills/ui-skill-router/SKILL.md) | Canonical focused UI routing |
 | Concept | [`anti-slop-ui-direction`](.agents/skills/anti-slop-ui-direction/SKILL.md) | Macro concept gate and Design Direction Contract |
@@ -259,6 +282,10 @@ See:
 | [`ai-skills-orchestrator`](agents/ai-skills-orchestrator.md) | Complex multi-area routing and synthesis |
 | [`agent-system-architect`](agents/agent-system-architect.md) | Task-specific agents and prompts through focused questions and evidence-based evaluation |
 | [`project-integration-architect`](agents/project-integration-architect.md) | Existing-repository onboarding only |
+| [`lecture-coordinator`](agents/lecture-coordinator.md) | Lecture concept, user dialogue, handoffs and final synthesis |
+| [`lecture-researcher`](agents/lecture-researcher.md) | Sources, supported claims, disagreements and scientific limitations |
+| [`lecture-author`](agents/lecture-author.md) | Coherent lecture text and DOCX preparation within the agreed concept |
+| [`lecture-reviewer`](agents/lecture-reviewer.md) | Scientific and educational defects, revision checks and readiness evidence |
 | [`ui-methodology-director`](agents/ui-methodology-director.md) | Macro primary-surface concept direction only |
 | [`ui-ux-auditor`](agents/ui-ux-auditor.md) | Existing UI evidence, flow, control fragmentation/recomposition, acceptance |
 | [`kafedra-workspace-orchestrator`](agents/kafedra-workspace-orchestrator.md) | Kafedra/document-workspace multi-surface routing and synthesis |
@@ -267,7 +294,7 @@ See:
 | [`meteo-workstation-designer`](agents/meteo-workstation-designer.md) | Meteorological operational UX, including time/model control recomposition |
 | [`motion-interaction-reviewer`](agents/motion-interaction-reviewer.md) | Gestures, scrub/drag, motion and feedback |
 
-Do not spawn all roles. Document automation uses the focused document skills directly unless an existing auditor/motion/concept specialist adds a bounded independent workstream.
+Do not spawn all roles. Lecture review uses a separate context when available; a sequential self-review must be labelled as such. Document automation uses the focused document skills directly unless an existing auditor/motion/concept specialist adds a bounded independent workstream.
 
 ## Platform registration
 
@@ -277,7 +304,9 @@ Do not spawn all roles. Document automation uses the focused document skills dir
 | Claude Code | `~/.claude/skills/` | `~/.claude/agents/*.md` |
 | Antigravity | `~/.gemini/config/skills/` + compatibility links | `~/.gemini/config/agents/<name>/agent.md` |
 
-Project integration uses a non-destructive authority-map model rather than rewriting root design/instruction files.
+In this repository's checkout, Codex project agents are generated under `.codex/agents/` from `integrations/codex/agents/`. Antigravity uses `.agents/agents.json` to reference `integrations/antigravity/agents/`; both use the shared `.agents/skills/` catalog. See [integration details](integrations/README.md).
+
+Integration into another established project uses a non-destructive authority-map model rather than rewriting root design/instruction files or installing the entire team.
 
 ## CLI
 
@@ -288,14 +317,20 @@ Project integration uses a non-destructive authority-map model rather than rewri
 | `ai-skills integrate [path]` | Stage safe integration adapter + architect |
 | `ai-skills integrate [path] --vendor` | Also vendor non-conflicting skills |
 | `ai-skills prompt [path]` | Print repository-aware integration prompt |
-| `ai-skills list skills` / `agents` / `profiles` | Metadata-only catalog and domain profiles |
+| `ai-skills list tasks` / `profiles` / `skills` / `agents` | Metadata-only task, profile, skill and role discovery |
+| `ai-skills route '<query>' [--json] [--task-id <id>]` | Read-only route suggestion; the parent interprets the actual request |
 | `ai-skills doctor` | Validate corpus and registrations |
 | `ai-skills update` | Refresh installation |
 | `ai-skills uninstall` | Remove package-managed global registrations |
 
+`route` does not execute keywords or grant permission. Explicit task selection, the user's meaning and project/runtime constraints override its shortlist.
+
 ## Core anti-patterns
 
 - one giant designer prompt;
+- choosing a workflow from a subject word instead of the requested result;
+- treating a repository URL or role name as a running native subagent;
+- claiming independent review from a single-context role simulation;
 - an agent with no named human principal or decision owner;
 - persona or cynicism treated as authority to ignore constraints;
 - “achieve the goal at any cost” without hard constraints and stop conditions;
@@ -328,12 +363,18 @@ GitHub Actions checks skill structure (including explicit `Patterns`/`Anti-patte
 Run locally:
 
 ```bash
+python3 scripts/task_catalog.py validate --check-index
+python3 scripts/sync-native-agents.py --check
+python3 scripts/test-task-routing.py
+python3 scripts/test-native-agents.py
 bash scripts/validate-skills.sh
 python3 scripts/validate-agent-system-builder.py
 bash scripts/validate-docomator-profile.sh
 bash scripts/validate-qt-meteo-profiles.sh
 bash scripts/validate-package.sh
 ```
+
+Task catalog and adapter checks establish structural consistency; they do not establish live IDE execution, scientific correctness or learning outcomes. See [how to extend the task catalog](docs/task-routing.md#adding-a-task-family).
 
 ## Research
 

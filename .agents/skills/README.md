@@ -1,6 +1,6 @@
 # AI Agents Skills catalog
 
-Focused skills are discovered progressively instead of loading one monolithic design prompt. Project-local instructions and actual implementation stack always win over reusable defaults.
+Focused skills are discovered progressively: read metadata, choose a workflow by its requested result, then read only the relevant instructions. Project-local instructions and actual capabilities always win over reusable defaults. Start with the generated [`TASKS.md`](../../TASKS.md); its canonical source is [`catalog/tasks.json`](../../catalog/tasks.json).
 
 ## Orchestration, integration and concept direction
 
@@ -12,6 +12,13 @@ Focused skills are discovered progressively instead of loading one monolithic de
 - [`design-evidence-and-intent`](design-evidence-and-intent/SKILL.md) — evidence, user intent and product constraints before redesign.
 - [`ui-audit-and-acceptance`](ui-audit-and-acceptance/SKILL.md) — final behavior, control-fragmentation, domain and concept-regression audit.
 - [`kafedra-workspace-orchestrator`](kafedra-workspace-orchestrator/SKILL.md) — Kafedra/document-workspace routing and synthesis while preserving project-local authority.
+
+## Lecture preparation
+
+- [`create-lecture`](create-lecture/SKILL.md) — prepare or revise lecture content: use the brief, agree the concept where required, research, write, review and deliver.
+- [`meteorology-lecture`](meteorology-lecture/SKILL.md) — meteorological education overlay: physical mechanisms, scientific evidence, mathematical depth and the [lecture profile](../../profiles/meteorology-lectures/README.md).
+
+Producing a lecture selects this workflow; designing the agents that will produce lectures selects `build-agent-system`. A weather article or a DOCX file alone does not select lecture or UI skills. The meteorology profile requires user agreement on the concept before full drafting and personal final acceptance; its baseline is a 90-minute DOCX lecture with main and deeper mathematical layers.
 
 ## Document automation / Docomator
 
@@ -52,7 +59,7 @@ For current Docomator work, these skills adapt the generic interaction principle
 
 Profile docs: [`profiles/kafedra-planner/README.md`](../../profiles/kafedra-planner/README.md).
 
-## Meteorology
+## Meteorological interfaces
 
 - [`meteo-operational-flows`](meteo-operational-flows/SKILL.md) — end-to-end operational weather flows across Qt/Qwt and offline WebUI (valid-time spine, radar gaps, map LOD/probe, partial-layer recovery, linked plots, model comparison, hazards).
 - [`meteorologist-workstation-ux`](meteorologist-workstation-ux/SKILL.md) — professional workstation structure.
@@ -66,11 +73,10 @@ Profile docs: [`profiles/kafedra-planner/README.md`](../../profiles/kafedra-plan
 - [`motion-feedback-and-microinteractions`](motion-feedback-and-microinteractions/SKILL.md) — purposeful, frequency-aware and interruptible motion for document, Qt and other professional UI.
 - [`gesture-and-direct-manipulation`](gesture-and-direct-manipulation/SKILL.md) — mouse/trackpad/wheel/drag/scrub/snap semantics and accessible alternatives.
 
-## Routing rule
+## Focused UI composition
 
-- create/improve agents, an agent system or prompts from a task → `build-agent-system` / Agent System Architect; the parent owns the interview;
-- established-repository onboarding → `existing-project-integration` / Project Integration Architect;
-- complex multi-area task → `skill-agent-orchestrator`;
+General task routing and fallback are defined in [`TASKS.md`](../../TASKS.md) and [the routing contract](../../docs/task-routing.md). The following notes apply only after interface work is selected:
+
 - Kafedra/document-workspace multi-surface task → `kafedra-workspace-orchestrator` after project-authority inventory;
 - focused UI task → `ui-skill-router`;
 - substantial primary-surface/IA concept change → `anti-slop-ui-direction` before implementation;
@@ -82,7 +88,8 @@ Profile docs: [`profiles/kafedra-planner/README.md`](../../profiles/kafedra-plan
 
 ## Profiles
 
-- [`profiles/README.md`](../../profiles/README.md) — index and cross-stack/domain isolation rules across all four profiles.
+- [`profiles/README.md`](../../profiles/README.md) — profile index and task/domain/stack boundaries.
+- [`profiles/meteorology-lectures/README.md`](../../profiles/meteorology-lectures/README.md) — conceptual meteorology lectures, role contracts and first-run instructions.
 - [`profiles/qt-desktop-ui/README.md`](../../profiles/qt-desktop-ui/README.md) — native Qt/C++ UI/UX reference flows and anti-pattern gate.
 - [`profiles/meteo-workstation/README.md`](../../profiles/meteo-workstation/README.md) — meteorological workstation operational flows and truth gates.
 - [`docs/docomator-ui-profile.md`](../../docs/docomator-ui-profile.md) and [`docs/docomator-ui-review-checklist.md`](../../docs/docomator-ui-review-checklist.md) — Docomator document-automation profile and checklist.

@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "description": "Task intent selects the workflow; subject matter selects a profile. This catalog is discovery metadata, not permission to execute.",
+  "routes": [
+    {
+      "id": "agent-system-design",
+      "title": "Создать или улучшить агентов и промпты",
+      "intent": "The requested deliverable is an agent system, agent, role architecture or prompt.",
+      "entry": ".agents/skills/build-agent-system/SKILL.md",
+      "agent": "agent-system-architect",
+      "priority": 100,
+      "dominates": [
+        "lecture",
+        "interface"
+      ],
+      "patterns": [
+        "(?:созда\\w*|разработ\\w*|спроект\\w*|постро\\w*|улучш\\w*|настро\\w*)\\s+(?:(?:\\w+)\\s+){0,4}(?:агент\\w*|промпт\\w*)",
+        "(?:build|design|create|improve)\\s+(?:\\w+\\s+){0,4}(?:agent(?:s|ic)?|prompt(?:s)?)"
+      ],
+      "examples": [
+        "Помоги спроектировать систему агентов для лекций",
+        "Create an agent system for weather analysis"
+      ],
+      "boundary": "Producing a lecture, report or UI is execution, not automatically agent-system design."
+    },
+    {
+      "id": "project-integration",
+      "title": "Интегрировать каталог в существующий проект",
+      "intent": "Install, migrate or reconcile this catalog with an existing project's instructions and roles.",
+      "entry": ".agents/skills/existing-project-integration/SKILL.md",
+      "agent": "project-integration-architect",
+      "priority": 90,
+      "dominates": [],
+      "patterns": [
+        "(?:интегрир\\w*|внедр\\w*|подключ\\w*|установ\\w*).{0,80}(?:репозитор\\w*|проект\\w*|каталог\\w*|скилл\\w*|навык\\w*)",
+        "(?:integrate|install|onboard|reconcile).{0,80}(?:catalog|repository|project|skills)"
+      ],
+      "examples": [
+        "Интегрируй этот каталог в существующий репозиторий",
+        "Integrate these skills into an existing project"
+      ],
+      "boundary": "Inspect local authority first; do not replace existing project roles or instructions."
+    },
+    {
+      "id": "lecture",
+      "title": "Подготовить или переработать лекцию",
+      "intent": "The deliverable is lecture content, a lecture concept or a lecture revision.",
+      "entry": ".agents/skills/create-lecture/SKILL.md",
+      "agent": "lecture-coordinator",
+      "priority": 60,
+      "dominates": [],
+      "patterns": [
+        "лекци\\w*|лекцию|лекция|лекций|lecture(?:s)?"
+      ],
+      "examples": [
+        "Делай лекцию",
+        "Подготовь лекцию об устойчивости атмосферы",
+        "Create a lecture about probability"
+      ],
+      "boundary": "Ask only missing topic/audience/use constraints. Use the meteorology overlay only for meteorological education; do not start the agent-design interview."
+    },
+    {
+      "id": "interface",
+      "title": "Спроектировать, реализовать или проверить интерфейс",
+      "intent": "The deliverable is UI/UX, controls, navigation, visualization or an application work surface.",
+      "entry": ".agents/skills/ui-skill-router/SKILL.md",
+      "agent": null,
+      "priority": 40,
+      "dominates": [],
+      "patterns": [
+        "интерфейс\\w*|\\bui\\b|\\bux\\b|\\bqt\\b|\\bqml\\b|\\bqwt\\b|виджет\\w*|выпадающ\\w*|ползун\\w*|dashboard|dropdown|workstation|\\bwebui\\b|\\bdocomator\\b|kafedra planner|радарн\\w*\\s+(?:карт\\w*|шкал\\w*|таймлайн\\w*)"
+      ],
+      "examples": [
+        "Исправь временную шкалу радара в Qt",
+        "Убери лишние dropdown в интерфейсе",
+        "Design the Docomator document workbench"
+      ],
+      "boundary": "Use the focused UI router; a meteorological topic or DOCX output alone does not imply a workstation UI."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "meteorology-lectures",
+      "title": "Подготовка метеорологических лекций",
+      "entry": "profiles/meteorology-lectures/README.md",
+      "route_ids": [
+        "lecture"
+      ],
+      "skills": [
+        "create-lecture",
+        "meteorology-lecture"
+      ],
+      "agent": "lecture-coordinator",
+      "patterns": [
+        "метеоролог\\w*|атмосфер\\w*|конвекц\\w*|синопти\\w*|осадк\\w*|циклон\\w*|аэролог\\w*|meteorolog\\w*|atmospher\\w*|convection|\\bcape\\b|\\bcin\\b|weather|forecast"
+      ]
+    },
+    {
+      "id": "qt-desktop-ui",
+      "title": "Qt desktop UI",
+      "entry": "profiles/qt-desktop-ui/README.md",
+      "route_ids": [
+        "interface"
+      ],
+      "skills": [
+        "qt-ui-ux-flows",
+        "qt-cpp-design-system"
+      ],
+      "agent": "qt-interface-designer",
+      "patterns": [
+        "\\bqt\\b|\\bqml\\b|\\bqwt\\b|qwidget"
+      ]
+    },
+    {
+      "id": "meteo-workstation",
+      "title": "Meteorological workstation",
+      "entry": "profiles/meteo-workstation/README.md",
+      "route_ids": [
+        "interface"
+      ],
+      "skills": [
+        "meteo-operational-flows",
+        "meteorologist-workstation-ux"
+      ],
+      "agent": "meteo-workstation-designer",
+      "patterns": [
+        "метео\\w*|радар\\w*|прогноз\\w*|погод\\w*|weather|radar|forecast|meteorolog"
+      ]
+    },
+    {
+      "id": "docomator",
+      "title": "Docomator document workbench",
+      "entry": "docs/docomator-ui-profile.md",
+      "route_ids": [
+        "interface"
+      ],
+      "skills": [
+        "document-workstation-ux",
+        "offline-web-interface-engineering"
+      ],
+      "agent": null,
+      "patterns": [
+        "docomator|докомат\\w*"
+      ]
+    },
+    {
+      "id": "kafedra-planner",
+      "title": "Kafedra Planner / document workspace",
+      "entry": "profiles/kafedra-planner/README.md",
+      "route_ids": [
+        "interface"
+      ],
+      "skills": [
+        "kafedra-workspace-orchestrator"
+      ],
+      "agent": "kafedra-workspace-orchestrator",
+      "patterns": [
+        "kafedra|кафедр\\w*"
+      ]
+    }
+  ],
+  "fallback": {
+    "id": "general",
+    "instruction": "Inspect metadata in .agents/skills/README.md and agents/README.md for a genuine match. If none exists, use the host's ordinary capabilities and state any specific gap. Do not silently use lecture/UI/builder workflows or invent a skill. Ask a short question only if the requested output remains ambiguous."
+  }
+}

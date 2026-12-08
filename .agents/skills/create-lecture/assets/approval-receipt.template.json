@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "kind": "concept_approval",
+  "decision": "pending",
+  "decision_owner": null,
+  "evidence_reference": null,
+  "approved_at": null,
+  "concept_sha256": null,
+  "note": "Fill only from actual human approval of this exact concept. This file is not identity authentication."
+}

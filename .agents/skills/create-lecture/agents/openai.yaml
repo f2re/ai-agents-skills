@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create a Lecture"
+  short_description: "Plan, research, write and review complete lectures"
+  default_prompt: "Use $create-lecture to prepare a lecture for my audience."

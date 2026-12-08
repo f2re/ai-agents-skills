@@ -2,32 +2,53 @@
 
 ## Goal
 
-Give coding agents deep UI/UX knowledge without making every request carry the entire design corpus, one giant designer prompt or a swarm of subagents, and integrate that capability into mature repositories without replacing their existing agent architecture.
+Give the assistant a focused workflow for the requested result: lecture preparation, agent-system design, project integration or interface work. Load only relevant instructions and integrate into mature repositories without replacing their existing authority or roles.
 
 The architecture uses four layers:
 
-1. **Discovery metadata** — skill names and descriptions answer “is this relevant?”
-2. **Focused gates when needed** — `existing-project-integration` answers “how does this fit the current repository?”, while `anti-slop-ui-direction` answers “what operational idea should organize this substantial UI?”
+1. **Discovery metadata** — [`catalog/tasks.json`](../catalog/tasks.json), its generated [`TASKS.md`](../TASKS.md), and skill/role descriptions answer “what result is requested and which instructions fit?”
+2. **Focused gates when needed** — preserve project authority during integration, agree a lecture concept where its profile requires it, or establish the organizing concept of a substantial UI.
 3. **Focused instructions** — selected `SKILL.md` bodies answer “how should this concern be handled?”
 4. **Specialist agents** — optional bounded roles for independent analysis/implementation when delegation adds value.
 
 ## Routing contract
 
-The parent agent classifies the request along these axes:
+The parent interprets the complete request before considering subject words or a CLI shortlist:
 
-- task class: normal development vs existing-repository onboarding/integration;
+- requested result: content, an agent system, integration or an interface;
+- principal, audience, known answers and granted authority;
 - user intent: audit, design, implementation, repair, review;
+- actual tools, access, native discovery and delegation capabilities;
+
+For interface work, preserve the existing focused routing axes:
+
 - concept status: settled local behavior vs substantial new/redesigned work surface;
 - stack: Qt/C++, local offline web, generic desktop;
 - domain profile (`profiles/README.md`): general UI, `qt-desktop-ui`, `meteo-workstation`, `docomator`, `kafedra-planner`;
 - interaction: selection, navigation, time, map, loading, gesture, motion;
 - complexity: small sequential edit vs independent workstreams.
 
-Then it chooses the smallest sufficient toolset.
+Then it chooses the smallest sufficient toolset. The [task routing contract](task-routing.md) defines precedence, mixed requests and fallback; this document does not maintain a second task table. A weather article does not become lecture preparation or UI work because of its topic.
 
 ## Agent-system design route
 
 For creation or improvement of agents, agent systems and prompts, start with `build-agent-system` / `agent-system-architect`. The main assistant retains interview state and asks only the next consequential questions. This route produces contracts, role prompts, evidence-qualified case transfers, evaluations and available implementation. It precedes execution of the eventual domain workflow; weather-data analysis does not automatically require UI roles. See [agent-system-design.md](agent-system-design.md).
+
+## Lecture preparation route
+
+For a lecture, use `create-lecture`; add `meteorology-lecture` and the [meteorology lecture profile](../profiles/meteorology-lectures/README.md) only for meteorological education. Do not repeat the agent-system design interview for a content request. Reuse the established audience, duration, format and authority; ask only consequential missing details.
+
+The lecture coordinator owns the concept and dialogue, the researcher produces supported claims and source limitations, the author produces the full text/DOCX, and the reviewer checks scientific and educational quality against the exact version. These are distinct outputs, not a requirement for four concurrent processes. Separate the scientific and educational review contexts when the task warrants it.
+
+The meteorology profile requires user agreement on the central idea, learning outcomes and plan before the full lecture is drafted. Preliminary source checks may support the concept. Preparation and correction then proceed autonomously within that concept. The user personally accepts the final text, including department use. Routine source choices, paragraphs and reviewer fixes do not add new approval gates. Its baseline is a 90-minute DOCX lecture with a main explanation and deeper mathematical layer; any extension must fit the assignment.
+
+## Runtime delegation and fallback
+
+Reading a repository URL supplies instructions, not native agent registration or execution. When actual subagent tools are available, delegate bounded independent outputs with the relevant role/skill, input versions, output ownership, criteria, permissions and stop conditions. Keep one writer per shared artifact.
+
+When delegation is unavailable, perform the permitted work sequentially and disclose the limitation. A simulated reviewer in the author's context is self-review. Do not label it independent or invent launch receipts. A missing tool blocks only the steps that require it; preserve usable preparation and state the exact gap. Models and permissions remain controlled by the host.
+
+The checkout's native discovery and generated adapters are documented in [installation-and-registration.md](installation-and-registration.md) and [integrations/README.md](../integrations/README.md).
 
 ## Existing-project integration gate
 
@@ -44,7 +65,7 @@ The integration gate:
 
 Do not start by installing all library roles into the project. That would make role duplication a filesystem side effect rather than an architectural decision.
 
-## Concept gate
+## UI concept gate
 
 Use `anti-slop-ui-direction` or the bounded `ui-methodology-director` before implementation when a task materially changes:
 
@@ -59,11 +80,10 @@ Skip it for trivial/local changes with an established interaction concept.
 
 The gate returns a **Design Direction Contract**: primary job/work object, three considered mechanisms, selected defining mechanism, rejection-test results, invariants, non-goals and the smallest downstream route. It is not a brainstorming transcript.
 
-### Typical routes
+### UI routes after task selection
 
 | Task | Route |
 |---|---|
-| Integrate this catalog into an established repository | Project Integration Architect → authority map → native additions / minimal semantic merge |
 | Rename a label | main agent; no specialist |
 | Fix one overloaded combo box | `dense-controls-and-selection` |
 | Audit an existing screen | `design-evidence-and-intent` + `interaction-contracts-and-flow` + `ui-audit-and-acceptance`; optionally UI/UX Auditor |
@@ -87,6 +107,8 @@ Subagents are useful when they reduce context contention or parallelize independ
 - prefer read-heavy specialists and one integration owner;
 - the parent agent keeps requirements, product decisions and final patch ownership.
 
+For agent-system and lecture work, plan at most three active child contexts unless the task and runtime justify a different bound. Total role count and simultaneous execution are separate choices; the actual runtime limit always applies.
+
 The methodology director is usually sequential because downstream implementation should share one accepted concept rather than race on competing concepts.
 
 ## Synthesis requirement
@@ -96,10 +118,10 @@ The user should not receive contradictory specialist reports. The parent agent m
 1. merge duplicate findings;
 2. distinguish evidence from preference;
 3. resolve conflicts against project authority and domain constraints;
-4. preserve or explicitly reopen the Design Direction Contract;
-5. turn recommendations into one coherent interaction model;
-6. implement/plan the change;
-7. run anti-slop regression when applicable and final acceptance criteria.
+4. preserve the agreed lecture concept, task contract or UI Design Direction Contract; surface material changes to the appropriate decision owner;
+5. turn recommendations into one coherent result;
+6. implement the authorized change or prepare the requested artifact;
+7. check the current version against relevant acceptance criteria, including anti-slop regression only for applicable UI work.
 
 ## DESIGN.md
 
@@ -112,6 +134,10 @@ For normal UI/product work, read existing design memory when relevant. Store onl
 ## Anti-patterns
 
 - `load all skills` before every task;
+- choosing lecture/UI/agent-design work from subject words or file extensions alone;
+- treating `route` output as execution authority;
+- claiming registered or independent agents from a URL or role simulation;
+- drafting the complete meteorology lecture before the agreed concept gate;
 - installing every library agent into an established project before inspecting existing roles;
 - using root instruction files as package-registration indexes;
 - creating/replacing `DESIGN.md` during deterministic installation;
