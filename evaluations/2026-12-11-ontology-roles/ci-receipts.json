@@ -1,0 +1,57 @@
+{
+  "repository": "f2re/ai-agents-skills",
+  "pull_request": 14,
+  "receipts": [
+    {
+      "commit": "f5c8538adf7369e9d89de3675aa827668e33a279",
+      "tree": "74b37622782b3888de93d9d69830a55a54456d5d",
+      "event": "pull_request",
+      "runs": [
+        {
+          "id": 48716933565,
+          "name": "Validate skills",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 50,
+          "jobs_url": "https://api.github.com/repos/f2re/ai-agents-skills/actions/runs/48716933565/jobs",
+          "logs_url": "https://api.github.com/repos/f2re/ai-agents-skills/actions/runs/48716933565/logs",
+          "workflow_id": 347693200
+        }
+      ]
+    },
+    {
+      "commit": "b9829bc8abd52720580ef23f444c8ccbe7e7ed3b",
+      "tree": "a96ee1b66d5f0b1b1f3bbe9fe54f2213ff1fc9ed",
+      "event": "pull_request",
+      "runs": [
+        {
+          "id": 48718290309,
+          "name": "Validate skills",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 51,
+          "jobs_url": "https://api.github.com/repos/f2re/ai-agents-skills/actions/runs/48718290309/jobs",
+          "logs_url": "https://api.github.com/repos/f2re/ai-agents-skills/actions/runs/48718290309/logs",
+          "workflow_id": 347693200
+        }
+      ]
+    },
+    {
+      "commit": "ea0e21a592215cbfd9a2b1eaf7b2a1ba27df9f67",
+      "tree": "27388db6809d4382e1c8be922e609ddffabbba9b",
+      "event": "pull_request",
+      "runs": [
+        {
+          "id": 48723555595,
+          "name": "Validate skills",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 52,
+          "jobs_url": "https://api.github.com/repos/f2re/ai-agents-skills/actions/runs/48723555595/jobs",
+          "logs_url": "https://api.github.com/repos/f2re/ai-agents-skills/actions/runs/48723555595/logs",
+          "workflow_id": 347693200
+        }
+      ]
+    }
+  ]
+}

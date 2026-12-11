@@ -1,0 +1,13 @@
+[
+  ".agents/skills/create-lecture/SKILL.md",
+  ".agents/skills/meteorology-lecture/SKILL.md",
+  "integrations/antigravity/agents/lecture-coordinator/agent.md",
+  "profiles/meteorology-lectures/METHOD.md",
+  "profiles/meteorology-lectures/prompts/lecture-coordinator.md",
+  "profiles/meteorology-lectures/README.md",
+  ".agents/skills/create-lecture/references/workflow.md",
+  ".agents/skills/meteorology-lecture/references/scientific-review.md",
+  "profiles/meteorology-lectures/ROLE_MAP.md",
+  "profiles/meteorology-lectures/role-overlays/lecture-coordinator.md",
+  ".agents/skills/create-lecture/references/sources.md"
+]

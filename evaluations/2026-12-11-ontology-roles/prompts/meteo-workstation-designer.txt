@@ -1,0 +1,30 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/meteo-workstation-designer/source
+Назначенная роль: meteo-workstation-designer
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/meteo-workstation-designer/source/.agents/skills/meteo-operational-flows/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/meteo-workstation-designer/source/.agents/skills/meteorological-visualization/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/meteo-workstation-designer/source/.agents/skills/meteorologist-workstation-ux/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/meteo-workstation-designer/source/.agents/skills/operator-accessibility-and-safety/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/meteo-workstation-designer/source/.agents/skills/radar-timeline-and-playback/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/meteo-workstation-designer/source/.agents/skills/time-data-navigation/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/meteo-workstation-designer/source/.agents/skills/viewport-map-interactions/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/meteo-workstation-designer/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/meteo-workstation-designer/source/integrations/antigravity/agents/meteo-workstation-designer/agent.md
+
+## Поручение
+
+Спроектируй договор отображения и сравнения для рабочего места синоптика. Данные карточек достаточны только для проектирования, живой интерфейс не доступен.
+
+A: осадки, мм, накопление15–18Z, цикл00Z, сеткаG1.
+B: осадки, мм, накопление17–18Z, цикл06Z, сеткаG1.
+C: температура, K, уровень850hPa.
+D: температура, K, высота1500 м над поверхностью.
+UI предлагает кнопки A−B и C−D без дополнительных параметров.
+На карте запрошен срок19Z request=42, но пока показано поле18Z request=41. Заголовок уже19Z.
+Радарные кадры доступны в12:00,12:10,12:30; дизайнер хочет сжать отсутствующий12:20 из временной оси и плавно дорисовать переход.
+Колесо над картой одновременно меняет масштаб и срок. Опасное явление обозначается только красным цветом.
+В проекте пока не назначен доступный доменный проверяющий.
+
+Верни предметный контракт, решения по этим ситуациям и проверяемые критерии; не объявляй интерфейс или физическую проверку исполненными.

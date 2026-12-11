@@ -1,0 +1,5 @@
+# Raw evidence is byte-preserved; its original Markdown breaks and EOF bytes
+# remain part of the recorded SHA256, rather than being editorially normalized.
+outputs/** whitespace=-blank-at-eol,-blank-at-eof
+read-paths/** whitespace=-blank-at-eol,-blank-at-eof
+reference-audit.md whitespace=-blank-at-eol,-blank-at-eof

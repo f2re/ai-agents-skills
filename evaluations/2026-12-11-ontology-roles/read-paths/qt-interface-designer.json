@@ -1,0 +1,11 @@
+[
+  ".agents/skills/dense-controls-and-selection/SKILL.md",
+  ".agents/skills/qt-cpp-design-system/SKILL.md",
+  ".agents/skills/qt-ui-ux-flows/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/qt-interface-designer/agent.md",
+  "profiles/qt-desktop-ui/README.md",
+  ".agents/skills/states-errors-and-recovery/SKILL.md",
+  ".agents/skills/gesture-and-direct-manipulation/SKILL.md",
+  ".agents/skills/dense-controls-and-selection/references/control-recomposition.md"
+]

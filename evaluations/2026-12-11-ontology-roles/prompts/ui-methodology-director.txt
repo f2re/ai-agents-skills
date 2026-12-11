@@ -1,0 +1,18 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ui-methodology-director/source
+Назначенная роль: ui-methodology-director
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ui-methodology-director/source/.agents/skills/anti-slop-ui-direction/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ui-methodology-director/source/.agents/skills/design-evidence-and-intent/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ui-methodology-director/source/.agents/skills/document-workstation-ux/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ui-methodology-director/source/.agents/skills/information-hierarchy-and-density/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ui-methodology-director/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ui-methodology-director/source/integrations/antigravity/agents/ui-methodology-director/agent.md
+
+## Поручение
+
+Нужна новая основная поверхность offline-системы выпуска документов. Пользователь — оператор учебного отдела. За смену он выбирает набор данных, проверяет готовность шаблона, выпускает20–80 документов и разбирает несколько исключений. Текущее предложение: отдельная карточка на каждую техническую таблицу БД плюс общая панель графиков. Разработчик спрашивает, какой основной механизм организации работы выбрать.
+
+Стек остаётся local HTML/CSS/JS. Пространство пользователя постоянно; переключение пространства не является обязательным шагом выпуска. Нужны понятный состав выпуска, точное число результатов, связь ошибок с исходными данными. Изменения кода пока не поручены.
+Верни обоснованную концепцию и договор передачи реализатору. Удобство оператора нужно сопоставить с проверяемостью состава и результатов.

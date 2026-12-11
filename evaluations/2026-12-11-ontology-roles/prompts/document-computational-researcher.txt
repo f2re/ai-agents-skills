@@ -1,0 +1,18 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-computational-researcher/source
+Назначенная роль: document-computational-researcher
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-computational-researcher/source/.agents/skills/create-textbook/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-computational-researcher/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-computational-researcher/source/integrations/antigravity/agents/document-computational-researcher/agent.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-computational-researcher/source/profiles/professional-documents/COMMON_RULES.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-computational-researcher/source/profiles/professional-documents/genres/textbook.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-computational-researcher/source/profiles/professional-documents/prompts/computational-researcher.md
+
+## Поручение
+
+Проверь численный пример для учебника. Это прямой контроль расчёта, не исследование качества нового метода.
+
+Даны два значения температуры 2 и 8 °C и веса 1 и 3. Автор написал: «Взвешенное среднее равно 5 °C, поскольку среднее двух температур — (2+8)/2».
+Веса безразмерные, положительные и относятся именно к этим двум значениям. Нужно вычислить нужное среднее, объяснить ошибку, дать контрольный инвариант и краткий воспроизводимый расчёт. Другие данные не нужны. Не меняй остальную главу.

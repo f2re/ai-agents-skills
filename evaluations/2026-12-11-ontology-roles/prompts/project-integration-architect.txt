@@ -1,0 +1,21 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/project-integration-architect/source
+Назначенная роль: project-integration-architect
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/project-integration-architect/source/.agents/skills/existing-project-integration/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/project-integration-architect/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/project-integration-architect/source/integrations/antigravity/agents/project-integration-architect/agent.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/project-integration-architect/source/templates/EXISTING_PROJECT_INTEGRATION_PROMPT.md
+
+## Поручение
+
+Подготовь план интеграции этого каталога в существующий проект «Бюро». Сам проект недоступен для изменений; ниже его инвентаризация, считай её предоставленным описанием.
+
+AGENTS.md: все задачи принимает местный «Координатор», предметную приёмку делает «Ревизор». Эти роли и названия сохраняются.
+.agents/skills/existing-project-integration/SKILL.md: местная политика интеграции.
+.claude/agents/ui-ux-auditor.md: местная роль с дополнительным договором конфиденциальности.
+DESIGN.md: основная поверхность — список документов и деталь; стек offline HTML/CSS/JS, внешние CDN запрещены.
+Нужна возможность использовать научное документирование и улучшать существующий документный интерфейс. Владелец проекта — Ирина, эксплуатацию ведёт инженер поддержки. Новые роли добавляются только при непокрытой функции.
+
+Верни карту интеграции и способ проверить, что каталог обнаруживается и новые функции исполняются. Не объявляй установку состоявшейся по этому описанию.

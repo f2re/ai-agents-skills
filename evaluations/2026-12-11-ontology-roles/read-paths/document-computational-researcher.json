@@ -1,0 +1,10 @@
+[
+  ".agents/skills/create-textbook/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/document-computational-researcher/agent.md",
+  "profiles/professional-documents/COMMON_RULES.md",
+  "profiles/professional-documents/genres/textbook.md",
+  "profiles/professional-documents/prompts/computational-researcher.md",
+  "profiles/professional-documents/SYSTEM.md",
+  "profiles/professional-documents/SUBJECT_MODEL.md"
+]

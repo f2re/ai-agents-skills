@@ -1,0 +1,20 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/qt-interface-designer/source
+Назначенная роль: qt-interface-designer
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/qt-interface-designer/source/.agents/skills/dense-controls-and-selection/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/qt-interface-designer/source/.agents/skills/qt-cpp-design-system/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/qt-interface-designer/source/.agents/skills/qt-ui-ux-flows/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/qt-interface-designer/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/qt-interface-designer/source/integrations/antigravity/agents/qt-interface-designer/agent.md
+
+## Поручение
+
+Предложи реализацию одного Qt/Qwt-флоу в виде схемы состояний и небольшого псевдокода, без изменения проекта.
+
+Принятый замысел: карта и шкала valid time, model/run доступны в контекстном popover; lead вычисляется из выбранных run и valid time. Пользователь часто листает сроки клавиатурой.
+Действующий код делает тяжёлый расчёт в GUI-потоке. ЗапросA для18Z запущен первым, запросB для19Z вторым; B приходит раньшеA. Каждый callback без проверки записывает результат в одну модель и меняет заголовок. При pending карта очищается глобальным spinner.
+Инженер предлагает заменить шкалу времени набором пяти независимых dropdowns Model/Run/Lead/Time/Apply, потому что так устроен backend.
+
+Стек — существующий Qt Widgets/Qwt, исходные измерения менять нельзя. Нужны ownership, commit, актуальность ответа, keyboard/focus и минимальное отображение на нативные примитивы.

@@ -1,0 +1,12 @@
+[
+  ".agents/skills/create-research-article/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/document-methodologist/agent.md",
+  "profiles/professional-documents/COMMON_RULES.md",
+  "profiles/professional-documents/domains/polar-mesocyclones.md",
+  "profiles/professional-documents/genres/research-article.md",
+  "profiles/professional-documents/prompts/methodologist.md",
+  "profiles/professional-documents/SUBJECT_MODEL.md",
+  "profiles/professional-documents/templates/subject-model.json",
+  "profiles/professional-documents/RUNBOOK.md"
+]

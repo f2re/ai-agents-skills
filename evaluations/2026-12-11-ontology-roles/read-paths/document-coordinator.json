@@ -1,0 +1,18 @@
+[
+  ".agents/skills/create-research-article/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/document-coordinator/agent.md",
+  "profiles/professional-documents/COMMON_RULES.md",
+  "profiles/professional-documents/genres/research-article.md",
+  "profiles/professional-documents/prompts/coordinator.md",
+  "profiles/professional-documents/RUNBOOK.md",
+  "profiles/professional-documents/SYSTEM.md",
+  "profiles/professional-documents/SUBJECT_MODEL.md",
+  "profiles/professional-documents/templates/document-brief.json",
+  "profiles/professional-documents/templates/handoff.json",
+  "agents/document-methodologist.md",
+  "profiles/professional-documents/templates/evidence-ledger.csv",
+  "profiles/professional-documents/templates/coverage-and-changes.csv",
+  "profiles/professional-documents/templates/acceptance-matrix.csv",
+  "profiles/professional-documents/prompts/methodologist.md"
+]

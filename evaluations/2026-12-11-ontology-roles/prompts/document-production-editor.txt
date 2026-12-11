@@ -1,0 +1,21 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-production-editor/source
+Назначенная роль: document-production-editor
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-production-editor/source/.agents/skills/create-research-article/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-production-editor/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-production-editor/source/integrations/antigravity/agents/document-production-editor/agent.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-production-editor/source/profiles/professional-documents/COMMON_RULES.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-production-editor/source/profiles/professional-documents/genres/research-article.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-production-editor/source/profiles/professional-documents/prompts/standards-production.md
+
+## Поручение
+
+Подготовь заключение о готовности выпуска и список действий редактора, не создавая файл.
+
+Принятый научный текст source-v3: формула y=0.01x, таблица1 в °C, вывод относится к 12 событиям одного района. Рецензент проверил source-v3.
+После конвертации в release-v4 видны следующие сведения: в подписи формулы y=0.1x; в заголовке таблицы единица отсутствует; вывод остался прежним. Сам DOCX и его страницы не доступны.
+Переданные требования выбранного издателя: единицы обязательны в таблицах, формулы нумеруются, список литературы по утверждённому образцу. Другие стандарты не представлены. Автор спрашивает, можно ли объявить документ полностью соответствующим всем ГОСТ и отправлять.
+
+Верни применимые требования, содержательные/производственные дефекты, порядок повторной проверки и точный статус готовности.

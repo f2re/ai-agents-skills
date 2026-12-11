@@ -1,0 +1,12 @@
+[
+  ".agents/skills/create-regulation/SKILL.md",
+  ".agents/skills/create-textbook/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/document-reviewer/agent.md",
+  "profiles/professional-documents/COMMON_RULES.md",
+  "profiles/professional-documents/genres/regulation.md",
+  "profiles/professional-documents/genres/textbook.md",
+  "profiles/professional-documents/prompts/independent-reviewer.md",
+  "profiles/professional-documents/templates/acceptance-matrix.csv",
+  "profiles/professional-documents/SUBJECT_MODEL.md"
+]

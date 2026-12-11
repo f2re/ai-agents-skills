@@ -1,0 +1,20 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-author/source
+Назначенная роль: lecture-author
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-author/source/.agents/skills/create-lecture/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-author/source/.agents/skills/meteorology-lecture/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-author/source/integrations/antigravity/agents/lecture-author/agent.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-author/source/profiles/meteorology-lectures/METHOD.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-author/source/profiles/meteorology-lectures/prompts/lecture-author.md
+
+## Поручение
+
+Напиши законченный фрагмент лекции объёмом250–350 слов для студентов старших курсов метеорологической специальности.
+
+Паспорт фрагмента: преподаватель утвердил центральную идею «устойчивость определяется реакцией на возмущение в заданных предпосылках», аудиторию и место фрагмента в плане. Полный текст лекции сейчас не поручен.
+Предоставленная предметная карта M2: сухой ненасыщенный пакет без смешения при подъёме охлаждается на9.8K/км, среда — на6K/км; начальная температура одинакова. На новом уровне сравниваются температуры при одном давлении. Более холодный пакет плотнее, плавучесть направлена вниз. Это локальная модель малых возмущений.
+Задача текста — объяснить механизм и подготовить самостоятельное сравнение двух случаев. Во втором случае среда охлаждается на11K/км; остальные предпосылки те же.
+
+Нужны связное объяснение, один вопрос студенту и критерий правильного ответа. Значения считать заданными параметрами учебной модели, не наблюдением реальной ситуации.

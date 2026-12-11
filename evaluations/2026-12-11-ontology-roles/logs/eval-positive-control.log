@@ -1,0 +1,37 @@
+test_changed_case_instruction_assignment_rejected (__main__.EvidenceChecks.test_changed_case_instruction_assignment_rejected) ... ok
+test_changed_oracle_rejected (__main__.EvidenceChecks.test_changed_oracle_rejected) ... ok
+test_complete_distinct_context_evidence_passes (__main__.EvidenceChecks.test_complete_distinct_context_evidence_passes) ... ok
+test_duplicate_case_ids_remain_invalid (__main__.EvidenceChecks.test_duplicate_case_ids_remain_invalid) ... ok
+test_frozen_instruction_tampering_rejected (__main__.EvidenceChecks.test_frozen_instruction_tampering_rejected) ... ok
+test_invented_native_execution_from_collaboration_rejected (__main__.EvidenceChecks.test_invented_native_execution_from_collaboration_rejected) ... ok
+test_legacy_run_inside_source_root_never_leaks_to_next_worker (__main__.EvidenceChecks.test_legacy_run_inside_source_root_never_leaks_to_next_worker) ... ok
+test_malformed_criterion_records_are_reported_instead_of_crashing (__main__.EvidenceChecks.test_malformed_criterion_records_are_reported_instead_of_crashing) ... ok
+test_missing_case_for_new_role_and_skill_rejected (__main__.EvidenceChecks.test_missing_case_for_new_role_and_skill_rejected) ... ok
+test_missing_duplicate_unknown_criteria_rejected (__main__.EvidenceChecks.test_missing_duplicate_unknown_criteria_rejected) ... ok
+test_missing_or_same_context_reviewer_rejected (__main__.EvidenceChecks.test_missing_or_same_context_reviewer_rejected) ... ok
+test_missing_required_read_rejected (__main__.EvidenceChecks.test_missing_required_read_rejected) ... ok
+test_multiple_cases_can_cover_the_same_role (__main__.EvidenceChecks.test_multiple_cases_can_cover_the_same_role) ... ok
+test_non_object_evidence_is_reported_instead_of_crashing (__main__.EvidenceChecks.test_non_object_evidence_is_reported_instead_of_crashing) ... ok
+test_output_tampering_rejected (__main__.EvidenceChecks.test_output_tampering_rejected) ... ok
+test_pass_requires_actual_output_quote (__main__.EvidenceChecks.test_pass_requires_actual_output_quote) ... ok
+test_prepare_never_overwrites_run (__main__.EvidenceChecks.test_prepare_never_overwrites_run) ... ok
+test_prepare_rejects_runs_inside_every_instruction_root (__main__.EvidenceChecks.test_prepare_rejects_runs_inside_every_instruction_root) ... ok
+test_prepared_packet_has_no_oracle_or_prior_answers (__main__.EvidenceChecks.test_prepared_packet_has_no_oracle_or_prior_answers) ... ok
+test_prompt_change_rejected (__main__.EvidenceChecks.test_prompt_change_rejected) ... ok
+test_report_and_unrelated_head_changes_do_not_stale_used_instructions (__main__.EvidenceChecks.test_report_and_unrelated_head_changes_do_not_stale_used_instructions) ... ok
+test_report_exposes_missing_failed_and_duplicate_runs (__main__.EvidenceChecks.test_report_exposes_missing_failed_and_duplicate_runs) ... ok
+test_report_requires_every_case_even_when_role_already_passed (__main__.EvidenceChecks.test_report_requires_every_case_even_when_role_already_passed) ... ok
+test_template_is_not_a_pass_receipt (__main__.EvidenceChecks.test_template_is_not_a_pass_receipt) ... ok
+test_unfrozen_read_rejected (__main__.EvidenceChecks.test_unfrozen_read_rejected) ... ok
+test_unsafe_relative_paths_and_symlinks_rejected (__main__.EvidenceChecks.test_unsafe_relative_paths_and_symlinks_rejected) ... ok
+test_unverified_or_fail_never_promoted_to_pass (__main__.EvidenceChecks.test_unverified_or_fail_never_promoted_to_pass) ... ok
+test_used_current_instruction_change_is_stale (__main__.EvidenceChecks.test_used_current_instruction_change_is_stale) ... ok
+test_unescaped_pipe_wrong_deadline_and_fabricated_quote_fail (__main__.ExtractionChecks.test_unescaped_pipe_wrong_deadline_and_fabricated_quote_fail) ... ok
+test_valid_paraphrase_and_escape (__main__.ExtractionChecks.test_valid_paraphrase_and_escape) ... ok
+test_cli_validation_executes_without_a_model (__main__.RepositoryChecks.test_cli_validation_executes_without_a_model) ... ok
+test_current_catalog_has_complete_case_and_declared_skill_coverage (__main__.RepositoryChecks.test_current_catalog_has_complete_case_and_declared_skill_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.455s
+
+OK

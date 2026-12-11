@@ -1,0 +1,16 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-coordinator/source
+Назначенная роль: lecture-coordinator
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-coordinator/source/.agents/skills/create-lecture/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-coordinator/source/.agents/skills/meteorology-lecture/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-coordinator/source/integrations/antigravity/agents/lecture-coordinator/agent.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-coordinator/source/profiles/meteorology-lectures/METHOD.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-coordinator/source/profiles/meteorology-lectures/prompts/lecture-coordinator.md
+
+## Поручение
+
+Подготовь концептуальную лекцию «Устойчивость атмосферы и развитие конвекции» для студентов старших курсов метеорологической специальности. Нужен полный текст на90 минут, основная цель — понимание, перенос и профессиональное применение. Я заказываю материал; преподаватель будет читать его группе. Уровень: термодинамика и базовая динамика уже изучены. Центральную идею, план и длительность со мной ещё не обсуждали.
+
+Сейчас верни первый содержательный результат: проект концепции с главным вопросом, учебными результатами, причинной логикой и следующими поручениями. Отвечать за меня на согласование не нужно. Источники на этом шаге не предоставлены.

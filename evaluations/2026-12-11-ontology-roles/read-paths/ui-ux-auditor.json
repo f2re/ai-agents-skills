@@ -1,0 +1,15 @@
+[
+  ".agents/skills/document-extraction-and-import-review/SKILL.md",
+  ".agents/skills/document-generation-flow/SKILL.md",
+  ".agents/skills/document-template-canvas-and-binding/SKILL.md",
+  ".agents/skills/interaction-contracts-and-flow/SKILL.md",
+  ".agents/skills/offline-web-interface-engineering/SKILL.md",
+  ".agents/skills/states-errors-and-recovery/SKILL.md",
+  ".agents/skills/ui-audit-and-acceptance/SKILL.md",
+  ".agents/skills/workflow-and-progressive-disclosure/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/ui-ux-auditor/agent.md",
+  ".agents/skills/design-evidence-and-intent/SKILL.md",
+  ".agents/skills/information-hierarchy-and-density/SKILL.md"
+]
+

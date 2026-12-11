@@ -1,0 +1,19 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-audience-advocate/source
+Назначенная роль: lecture-audience-advocate
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-audience-advocate/source/.agents/skills/create-lecture/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-audience-advocate/source/.agents/skills/meteorology-lecture/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-audience-advocate/source/integrations/antigravity/agents/lecture-audience-advocate/agent.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-audience-advocate/source/profiles/meteorology-lectures/METHOD.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-audience-advocate/source/profiles/meteorology-lectures/prompts/lecture-audience-advocate.md
+
+## Поручение
+
+Оцени учебный замысел с позиции студентов и профессионального применения.
+
+Заказчик курса хочет уложиться в90 минут. Преподаватель обещает охват20 индексов устойчивости. Студенты старших курсов знают базовую термодинамику, но ещё не уверенно интерпретируют профили. План:70 минут определений и формул,15 минут демонстрации одного профиля,5 минут вопросов. Итоговая проверка — назвать определения пяти индексов. Заявленный результат — самостоятельно объяснять, почему конвекция возникла или не возникла, и выбирать дополнительные данные.
+Реальных ответов студентов и наблюдений об учебном эффекте нет.
+
+Верни рекомендации преподавателю и заказчику: что в этом плане помогает или мешает заявленному результату, какая проверка применения нужна, какие компромиссы должен решить человек. Не выдавай предположения о студенте за измеренные факты.

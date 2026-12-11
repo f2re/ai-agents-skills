@@ -1,0 +1,24 @@
+[
+  "../prompt.txt",
+  ".agents/skills/skill-agent-orchestrator/SKILL.md",
+  ".agents/skills/ui-skill-router/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/ai-skills-orchestrator/agent.md",
+  "integrations/shared/global-orchestration.md",
+  "templates/START_TASK_PROMPT.md",
+  "README.md",
+  "TASKS.md",
+  "catalog/ROLE_MAP.md",
+  ".agents/skills/create-research-article/SKILL.md",
+  "profiles/professional-documents/README.md",
+  "agents/document-coordinator.md",
+  "profiles/professional-documents/domains/polar-mesocyclones.md",
+  "profiles/professional-documents/COMMON_RULES.md",
+  "profiles/professional-documents/RUNBOOK.md",
+  "profiles/professional-documents/SYSTEM.md",
+  "profiles/professional-documents/prompts/coordinator.md",
+  "profiles/professional-documents/genres/research-article.md",
+  "profiles/professional-documents/templates/document-brief.json",
+  "profiles/professional-documents/SUBJECT_MODEL.md"
+]
+

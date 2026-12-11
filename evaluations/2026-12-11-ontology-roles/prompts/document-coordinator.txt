@@ -1,0 +1,19 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-coordinator/source
+Назначенная роль: document-coordinator
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-coordinator/source/.agents/skills/create-research-article/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-coordinator/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-coordinator/source/integrations/antigravity/agents/document-coordinator/agent.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-coordinator/source/profiles/professional-documents/COMMON_RULES.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-coordinator/source/profiles/professional-documents/genres/research-article.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-coordinator/source/profiles/professional-documents/prompts/coordinator.md
+
+## Поручение
+
+Нужно организовать подготовку обзорной статьи для исследователей по двум карточкам методов. Я — заказчик, автор принимает научные решения. Пока подготовь паспорт, маршрут, назначение методологу и короткую структуру результата.
+
+Автор сообщает: исходный материал — обзор, новых экспериментов не планируется. Карточка A описывает метод на окнах с известным кандидатом; карточка B — поиск в полном поле. Полные публикации ещё не переданы. Журнал не выбран, формат пока Markdown. Никаких обещаний публикационной готовности не нужно.
+
+Рецензент будет подключён отдельным контекстом после черновика; сейчас доступен только ты. Материалы нужно сохранить с их фактическим статусом.

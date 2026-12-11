@@ -1,0 +1,14 @@
+[
+  ".agents/skills/build-agent-system/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/agent-system-architect/agent.md",
+  "templates/BUILD_AGENT_SYSTEM_PROMPT.md",
+  ".agents/skills/build-agent-system/references/methodology.md",
+  ".agents/skills/build-agent-system/references/agency-and-values.md",
+  ".agents/skills/build-agent-system/references/subject-model.md",
+  ".agents/skills/build-agent-system/references/cases-and-antipatterns.md",
+  ".agents/skills/build-agent-system/references/delivery-contract.md",
+  ".agents/skills/build-agent-system/references/evaluation.md",
+  ".agents/skills/build-agent-system/assets/action-extractor-prompt.md",
+  ".agents/skills/build-agent-system/assets/action-extractor-example.md"
+]

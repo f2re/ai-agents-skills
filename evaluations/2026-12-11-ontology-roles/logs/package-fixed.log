@@ -1,0 +1,482 @@
+Validated 47 skills
+test_blocking_question (__main__.ContractChecks.test_blocking_question) ... ok
+test_chord_requires_three_lenses (__main__.ContractChecks.test_chord_requires_three_lenses) ... ok
+test_complete_requires_human_decision_owner (__main__.ContractChecks.test_complete_requires_human_decision_owner) ... ok
+test_complete_requires_mandate_success_criteria (__main__.ContractChecks.test_complete_requires_mandate_success_criteria) ... ok
+test_cynicism_requires_explicit_boundaries (__main__.ContractChecks.test_cynicism_requires_explicit_boundaries) ... ok
+test_deployment_requires_separate_evidence (__main__.ContractChecks.test_deployment_requires_separate_evidence) ... ok
+test_duplicate_requirement (__main__.ContractChecks.test_duplicate_requirement) ... ok
+test_explicit_ontology_requires_model_and_real_owner (__main__.ContractChecks.test_explicit_ontology_requires_model_and_real_owner) ... ok
+test_legacy_schema_cannot_claim_ready (__main__.ContractChecks.test_legacy_schema_cannot_claim_ready) ... ok
+test_mandatory_failure_still_blocks_tested (__main__.ContractChecks.test_mandatory_failure_still_blocks_tested) ... ok
+test_missing_failure_case (__main__.ContractChecks.test_missing_failure_case) ... ok
+test_old_v2_contract_without_feature_remains_supported (__main__.ContractChecks.test_old_v2_contract_without_feature_remains_supported) ... ok
+test_ontology_artifact_is_checked_and_bound_to_results (__main__.ContractChecks.test_ontology_artifact_is_checked_and_bound_to_results) ... ok
+test_ontology_change_invalidates_old_result_contract (__main__.ContractChecks.test_ontology_change_invalidates_old_result_contract) ... ok
+test_ontology_inline_requires_concrete_object_definitions (__main__.ContractChecks.test_ontology_inline_requires_concrete_object_definitions) ... ok
+test_ontology_relations_must_reference_defined_entities (__main__.ContractChecks.test_ontology_relations_must_reference_defined_entities) ... ok
+test_optional_evaluations_do_not_block_tested (__main__.ContractChecks.test_optional_evaluations_do_not_block_tested) ... ok
+test_path_escape_and_missing_prompt (__main__.ContractChecks.test_path_escape_and_missing_prompt) ... ok
+test_ready_manual_contract (__main__.ContractChecks.test_ready_manual_contract) ... ok
+test_record_binding_and_stale_contract (__main__.ContractChecks.test_record_binding_and_stale_contract) ... ok
+test_role_autonomy_level_is_bounded (__main__.ContractChecks.test_role_autonomy_level_is_bounded) ... ok
+test_role_reporting_cycle (__main__.ContractChecks.test_role_reporting_cycle) ... ok
+test_role_reports_to_known_parent (__main__.ContractChecks.test_role_reports_to_known_parent) ... ok
+test_role_requires_explicit_worldview_lens (__main__.ContractChecks.test_role_requires_explicit_worldview_lens) ... ok
+test_role_requires_human_accountability (__main__.ContractChecks.test_role_requires_human_accountability) ... ok
+test_spec_inventory_uses_contract_digest_without_self_hash (__main__.ContractChecks.test_spec_inventory_uses_contract_digest_without_self_hash) ... ok
+test_stale_prompt (__main__.ContractChecks.test_stale_prompt) ... ok
+test_template_is_draft_not_ready (__main__.ContractChecks.test_template_is_draft_not_ready) ... ok
+test_tested_requires_observed_records (__main__.ContractChecks.test_tested_requires_observed_records) ... ok
+test_uncovered_mandatory_requirement (__main__.ContractChecks.test_uncovered_mandatory_requirement) ... ok
+test_unknown_and_cyclic_dependencies (__main__.ContractChecks.test_unknown_and_cyclic_dependencies) ... ok
+test_unknown_case_origin_and_test_reference (__main__.ContractChecks.test_unknown_case_origin_and_test_reference) ... ok
+test_unknown_feature_and_unannounced_model_rejected (__main__.ContractChecks.test_unknown_feature_and_unannounced_model_rejected) ... ok
+test_cli_discovery (__main__.DiscoveryChecks.test_cli_discovery) ... ok
+test_relative_links (__main__.DiscoveryChecks.test_relative_links) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.646s
+
+OK
+Task/profile catalog paths and navigation index are valid.
+test_agent_design_as_article_subject_stays_ambiguous (__main__.TaskRoutingTests.test_agent_design_as_article_subject_stays_ambiguous) ... ok
+test_agent_instructions_are_not_an_operating_regulation (__main__.TaskRoutingTests.test_agent_instructions_are_not_an_operating_regulation) ... ok
+test_bad_references_and_dominance_cycles_are_rejected (__main__.TaskRoutingTests.test_bad_references_and_dominance_cycles_are_rejected) ... ok
+test_bare_lecture_keeps_missing_domain_open (__main__.TaskRoutingTests.test_bare_lecture_keeps_missing_domain_open) ... ok
+test_catalog_references_and_generated_index (__main__.TaskRoutingTests.test_catalog_references_and_generated_index) ... ok
+test_cli_from_unrelated_directory_is_read_only (__main__.TaskRoutingTests.test_cli_from_unrelated_directory_is_read_only) ... ok
+test_cli_rejects_unknown_explicit_route (__main__.TaskRoutingTests.test_cli_rejects_unknown_explicit_route) ... ok
+test_design_agents_for_documents_remains_design (__main__.TaskRoutingTests.test_design_agents_for_documents_remains_design) ... ok
+test_design_agents_for_lectures_is_upstream_design (__main__.TaskRoutingTests.test_design_agents_for_lectures_is_upstream_design) ... ok
+test_document_and_lecture_are_separate_outputs (__main__.TaskRoutingTests.test_document_and_lecture_are_separate_outputs) ... ok
+test_document_app_overlap_is_exposed_to_parent (__main__.TaskRoutingTests.test_document_app_overlap_is_exposed_to_parent) ... ok
+test_document_output_and_weather_subject_do_not_imply_ui (__main__.TaskRoutingTests.test_document_output_and_weather_subject_do_not_imply_ui) ... ok
+test_document_workbench_is_not_lecture_content (__main__.TaskRoutingTests.test_document_workbench_is_not_lecture_content) ... ok
+test_english_article (__main__.TaskRoutingTests.test_english_article) ... ok
+test_english_literature_review_without_article_keyword (__main__.TaskRoutingTests.test_english_literature_review_without_article_keyword) ... ok
+test_existing_project_integration (__main__.TaskRoutingTests.test_existing_project_integration) ... ok
+test_explicit_task_id_and_unknown_id (__main__.TaskRoutingTests.test_explicit_task_id_and_unknown_id) ... ok
+test_invalid_metadata_fails_validation (__main__.TaskRoutingTests.test_invalid_metadata_fails_validation) ... ok
+test_lecture_does_not_start_builder_or_ui (__main__.TaskRoutingTests.test_lecture_does_not_start_builder_or_ui) ... ok
+test_literature_review_does_not_require_an_empirical_route (__main__.TaskRoutingTests.test_literature_review_does_not_require_an_empirical_route) ... ok
+test_multiple_outputs_retained (__main__.TaskRoutingTests.test_multiple_outputs_retained) ... ok
+test_negated_lecture_and_requested_regulation (__main__.TaskRoutingTests.test_negated_lecture_and_requested_regulation) ... ok
+test_negation_never_grants_automatic_route_authority (__main__.TaskRoutingTests.test_negation_never_grants_automatic_route_authority) ... ok
+test_non_meteorology_lecture_has_no_weather_overlay (__main__.TaskRoutingTests.test_non_meteorology_lecture_has_no_weather_overlay) ... ok
+test_operator_instruction (__main__.TaskRoutingTests.test_operator_instruction) ... ok
+test_pmc_article_gets_only_relevant_research_overlay (__main__.TaskRoutingTests.test_pmc_article_gets_only_relevant_research_overlay) ... ok
+test_pmc_lecture_keeps_lecture_contract (__main__.TaskRoutingTests.test_pmc_lecture_keeps_lecture_contract) ... ok
+test_professional_regulation (__main__.TaskRoutingTests.test_professional_regulation) ... ok
+test_russian_literature_review_without_article_keyword (__main__.TaskRoutingTests.test_russian_literature_review_without_article_keyword) ... ok
+test_study_guide (__main__.TaskRoutingTests.test_study_guide) ... ok
+test_subject_overlap_requires_interpretation (__main__.TaskRoutingTests.test_subject_overlap_requires_interpretation) ... ok
+test_textbook_is_not_a_lecture (__main__.TaskRoutingTests.test_textbook_is_not_a_lecture) ... ok
+test_weather_data_task_does_not_imply_workstation (__main__.TaskRoutingTests.test_weather_data_task_does_not_imply_workstation) ... ok
+test_weather_ui_preserves_both_stack_and_domain (__main__.TaskRoutingTests.test_weather_ui_preserves_both_stack_and_domain) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.135s
+
+OK
+Lecture bindings: 25 profile/native files; 0 updated.
+Static binding only; run sync-native-agents.py --write after regeneration.
+test_actual_native_instruction_contains_complete_core (__main__.LectureBindings.test_actual_native_instruction_contains_complete_core) ... ok
+test_changed_core_detected_in_every_delivery_then_repaired (__main__.LectureBindings.test_changed_core_detected_in_every_delivery_then_repaired) ... ok
+test_overlay_drift_is_subject_specific (__main__.LectureBindings.test_overlay_drift_is_subject_specific) ... ok
+test_path_escape_rejected_without_external_write (__main__.LectureBindings.test_path_escape_rejected_without_external_write) ... ok
+test_role_contracts_different_and_source_attribution_explicit (__main__.LectureBindings.test_role_contracts_different_and_source_attribution_explicit) ... ok
+test_tampered_adapter_detected (__main__.LectureBindings.test_tampered_adapter_detected) ... ok
+test_unmanaged_collision_stops_all_writes (__main__.LectureBindings.test_unmanaged_collision_stops_all_writes) ... ok
+test_unrelated_file_survives_and_symlink_is_rejected (__main__.LectureBindings.test_unrelated_file_survives_and_symlink_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.168s
+
+OK
+Canonical role bindings: 49 outputs; 0 updated.
+Static contract delivery only; native-host discovery/execution is separate.
+test_all_nonlecture_bindings_match_canonical_contracts (__main__.RepositoryChecks.test_all_nonlecture_bindings_match_canonical_contracts) ... ok
+test_check_missing_is_read_only_then_all_adapters_embed_full_core_and_contract (__main__.RoleBindingChecks.test_check_missing_is_read_only_then_all_adapters_embed_full_core_and_contract) ... ok
+test_duplicate_registry_and_unregistered_core_are_rejected (__main__.RoleBindingChecks.test_duplicate_registry_and_unregistered_core_are_rejected) ... ok
+test_empty_core_and_common_fail (__main__.RoleBindingChecks.test_empty_core_and_common_fail) ... ok
+test_invalid_metadata_is_not_silently_used (__main__.RoleBindingChecks.test_invalid_metadata_is_not_silently_used) ... ok
+test_lecture_bindings_remain_owned_by_lecture_generator (__main__.RoleBindingChecks.test_lecture_bindings_remain_owned_by_lecture_generator) ... ok
+test_legacy_adoption_is_explicit_and_only_package_managed (__main__.RoleBindingChecks.test_legacy_adoption_is_explicit_and_only_package_managed) ... ok
+test_main_agent_flag_is_preserved_per_role (__main__.RoleBindingChecks.test_main_agent_flag_is_preserved_per_role) ... ok
+test_role_and_common_changes_are_detected_without_mutation (__main__.RoleBindingChecks.test_role_and_common_changes_are_detected_without_mutation) ... ok
+test_symlink_source_and_destination_fail_without_touching_target (__main__.RoleBindingChecks.test_symlink_source_and_destination_fail_without_touching_target) ... ok
+test_unmanaged_destination_aborts_all_writes (__main__.RoleBindingChecks.test_unmanaged_destination_aborts_all_writes) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.047s
+
+OK
+Codex mirrors: 22 canonical adapters; names, TOML, and exact bytes verified.
+Antigravity manifest: canonical role coverage, required frontmatter, and unique names verified.
+Static package check only; host discovery and agent execution are not tested.
+test_added_and_removed_sources_update_managed_set_preserving_unrelated_files (__main__.NativeMirrorChecks.test_added_and_removed_sources_update_managed_set_preserving_unrelated_files) ... ok
+test_cli_requires_mode_and_check_has_nonzero_failure_status (__main__.NativeMirrorChecks.test_cli_requires_mode_and_check_has_nonzero_failure_status) ... ok
+test_custom_manifest_entries_are_validated_and_preserved (__main__.NativeMirrorChecks.test_custom_manifest_entries_are_validated_and_preserved) ... ok
+test_drift_is_reported_without_writes_then_repaired (__main__.NativeMirrorChecks.test_drift_is_reported_without_writes_then_repaired) ... ok
+test_duplicate_source_native_names_block_write (__main__.NativeMirrorChecks.test_duplicate_source_native_names_block_write) ... ok
+test_empty_source_catalog_does_not_remove_mirrors (__main__.NativeMirrorChecks.test_empty_source_catalog_does_not_remove_mirrors) ... ok
+test_frontmatter_quoted_and_block_strings_and_other_options (__main__.NativeMirrorChecks.test_frontmatter_quoted_and_block_strings_and_other_options) ... ok
+test_invalid_manifest_paths_and_unsupported_filters_are_not_ignored (__main__.NativeMirrorChecks.test_invalid_manifest_paths_and_unsupported_filters_are_not_ignored) ... ok
+test_invalid_source_toml_and_required_fields_block_write (__main__.NativeMirrorChecks.test_invalid_source_toml_and_required_fields_block_write) ... ok
+test_manifest_must_discover_canonical_directory (__main__.NativeMirrorChecks.test_manifest_must_discover_canonical_directory) ... ok
+test_missing_antigravity_role_and_cross_platform_catalog_drift_fail (__main__.NativeMirrorChecks.test_missing_antigravity_role_and_cross_platform_catalog_drift_fail) ... ok
+test_missing_canonical_marker_blocks_write (__main__.NativeMirrorChecks.test_missing_canonical_marker_blocks_write) ... ok
+test_missing_check_is_read_only_and_write_makes_exact_physical_mirrors (__main__.NativeMirrorChecks.test_missing_check_is_read_only_and_write_makes_exact_physical_mirrors) ... ok
+test_missing_or_broken_antigravity_manifest_blocks_check_and_write (__main__.NativeMirrorChecks.test_missing_or_broken_antigravity_manifest_blocks_check_and_write) ... ok
+test_required_antigravity_metadata_types_and_duplicates_fail (__main__.NativeMirrorChecks.test_required_antigravity_metadata_types_and_duplicates_fail) ... ok
+test_symlink_collision_does_not_modify_target (__main__.NativeMirrorChecks.test_symlink_collision_does_not_modify_target) ... ok
+test_symlinked_manifest_directory_is_rejected_without_following_it (__main__.NativeMirrorChecks.test_symlinked_manifest_directory_is_rejected_without_following_it) ... ok
+test_unlisted_antigravity_canonical_role_fails (__main__.NativeMirrorChecks.test_unlisted_antigravity_canonical_role_fails) ... ok
+test_unmanaged_filename_collision_aborts_before_any_write (__main__.NativeMirrorChecks.test_unmanaged_filename_collision_aborts_before_any_write) ... ok
+test_unrelated_native_name_collision_is_preserved_and_blocks_write (__main__.NativeMirrorChecks.test_unrelated_native_name_collision_is_preserved_and_blocks_write) ... ok
+test_antigravity_manifest_points_at_canonical_adapters (__main__.RepositoryDiscoveryChecks.test_antigravity_manifest_points_at_canonical_adapters) ... ok
+test_repository_mirrors_match_canonical_adapters (__main__.RepositoryDiscoveryChecks.test_repository_mirrors_match_canonical_adapters) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.294s
+
+OK
+PASS: complete schema-v2 contract and referenced local artifacts
+PASS: pilot has no claimed approval or full lecture
+PASS: missing Pandoc is an explicit blocker
+PASS: real Pandoc DOCX preserves native equations, image, heading, table and Unicode
+PASS: unrequested overwrite; existing DOCX preserved
+PASS: pending approval; existing DOCX preserved
+PASS: missing approval provenance; existing DOCX preserved
+PASS: stale concept approval; existing DOCX preserved
+PASS: missing local image; existing DOCX preserved
+PASS: unmaterialized remote image; existing DOCX preserved
+PASS: image outside lecture directory; existing DOCX preserved
+PASS: unsupported mathematics; existing DOCX preserved
+PASS: raw markup that could disappear; existing DOCX preserved
+NOTE: synthetic conversion checks do not authenticate consent, review scientific content, or inspect layout
+{"valid": true, "routes": 3, "canonical_roles": 6, "csv_templates": 4, "relative_links_checked": 190, "contract_regression_cases": 10, "profile_readiness": "designed", "native_host_execution_verified": false, "scientific_or_gost_acceptance": false}
+{
+  "status": "valid",
+  "cases": 23,
+  "inventory": {
+    "roles": [
+      "agent-system-architect",
+      "ai-skills-orchestrator",
+      "document-author",
+      "document-computational-researcher",
+      "document-coordinator",
+      "document-methodologist",
+      "document-production-editor",
+      "document-reviewer",
+      "document-workspace-designer",
+      "kafedra-workspace-orchestrator",
+      "lecture-audience-advocate",
+      "lecture-author",
+      "lecture-concept-mapper",
+      "lecture-coordinator",
+      "lecture-researcher",
+      "lecture-reviewer",
+      "meteo-workstation-designer",
+      "motion-interaction-reviewer",
+      "project-integration-architect",
+      "qt-interface-designer",
+      "ui-methodology-director",
+      "ui-ux-auditor"
+    ],
+    "skills": [
+      "anti-slop-ui-direction",
+      "build-agent-system",
+      "create-lecture",
+      "create-regulation",
+      "create-research-article",
+      "create-textbook",
+      "dense-controls-and-selection",
+      "design-evidence-and-intent",
+      "document-extraction-and-import-review",
+      "document-generation-flow",
+      "document-template-canvas-and-binding",
+      "document-workstation-ux",
+      "existing-project-integration",
+      "gesture-and-direct-manipulation",
+      "information-hierarchy-and-density",
+      "interaction-contracts-and-flow",
+      "kafedra-action-recomposition",
+      "kafedra-adaptive-controls",
+      "kafedra-document-intake",
+      "kafedra-document-workspace",
+      "kafedra-motion-continuity",
+      "kafedra-plan-calendar-continuity",
+      "kafedra-provenance-and-inspector",
+      "kafedra-responsive-inspector",
+      "kafedra-review-by-exception",
+      "kafedra-search-and-navigation",
+      "kafedra-states-and-recovery",
+      "kafedra-template-and-structured-document-flow",
+      "kafedra-ux-acceptance",
+      "kafedra-workspace-orchestrator",
+      "meteo-operational-flows",
+      "meteorological-visualization",
+      "meteorologist-workstation-ux",
+      "meteorology-lecture",
+      "motion-feedback-and-microinteractions",
+      "offline-web-interface-engineering",
+      "operator-accessibility-and-safety",
+      "qt-cpp-design-system",
+      "qt-ui-ux-flows",
+      "radar-timeline-and-playback",
+      "skill-agent-orchestrator",
+      "states-errors-and-recovery",
+      "time-data-navigation",
+      "ui-audit-and-acceptance",
+      "ui-skill-router",
+      "viewport-map-interactions",
+      "workflow-and-progressive-disclosure"
+    ],
+    "prompt_groups": {
+      "canonical_roles": [
+        "agents/agent-system-architect.md",
+        "agents/ai-skills-orchestrator.md",
+        "agents/document-author.md",
+        "agents/document-computational-researcher.md",
+        "agents/document-coordinator.md",
+        "agents/document-methodologist.md",
+        "agents/document-production-editor.md",
+        "agents/document-reviewer.md",
+        "agents/document-workspace-designer.md",
+        "agents/kafedra-workspace-orchestrator.md",
+        "agents/lecture-audience-advocate.md",
+        "agents/lecture-author.md",
+        "agents/lecture-concept-mapper.md",
+        "agents/lecture-coordinator.md",
+        "agents/lecture-researcher.md",
+        "agents/lecture-reviewer.md",
+        "agents/meteo-workstation-designer.md",
+        "agents/motion-interaction-reviewer.md",
+        "agents/project-integration-architect.md",
+        "agents/qt-interface-designer.md",
+        "agents/ui-methodology-director.md",
+        "agents/ui-ux-auditor.md"
+      ],
+      "document_detailed_prompts": [
+        "profiles/professional-documents/prompts/author-editor.md",
+        "profiles/professional-documents/prompts/computational-researcher.md",
+        "profiles/professional-documents/prompts/coordinator.md",
+        "profiles/professional-documents/prompts/independent-reviewer.md",
+        "profiles/professional-documents/prompts/methodologist.md",
+        "profiles/professional-documents/prompts/standards-production.md"
+      ],
+      "lecture_full_prompts": [
+        "profiles/meteorology-lectures/prompts/lecture-audience-advocate.md",
+        "profiles/meteorology-lectures/prompts/lecture-author.md",
+        "profiles/meteorology-lectures/prompts/lecture-concept-mapper.md",
+        "profiles/meteorology-lectures/prompts/lecture-coordinator.md",
+        "profiles/meteorology-lectures/prompts/lecture-researcher.md",
+        "profiles/meteorology-lectures/prompts/lecture-reviewer.md"
+      ],
+      "lecture_domain_overlays": [
+        "profiles/meteorology-lectures/role-overlays/lecture-audience-advocate.md",
+        "profiles/meteorology-lectures/role-overlays/lecture-author.md",
+        "profiles/meteorology-lectures/role-overlays/lecture-concept-mapper.md",
+        "profiles/meteorology-lectures/role-overlays/lecture-coordinator.md",
+        "profiles/meteorology-lectures/role-overlays/lecture-researcher.md",
+        "profiles/meteorology-lectures/role-overlays/lecture-reviewer.md"
+      ],
+      "standalone_prompts": [
+        ".agents/skills/build-agent-system/assets/action-extractor-prompt.md"
+      ],
+      "native_adapters": [
+        "integrations/antigravity/agents/agent-system-architect/agent.md",
+        "integrations/antigravity/agents/ai-skills-orchestrator/agent.md",
+        "integrations/antigravity/agents/document-author/agent.md",
+        "integrations/antigravity/agents/document-computational-researcher/agent.md",
+        "integrations/antigravity/agents/document-coordinator/agent.md",
+        "integrations/antigravity/agents/document-methodologist/agent.md",
+        "integrations/antigravity/agents/document-production-editor/agent.md",
+        "integrations/antigravity/agents/document-reviewer/agent.md",
+        "integrations/antigravity/agents/document-workspace-designer/agent.md",
+        "integrations/antigravity/agents/kafedra-workspace-orchestrator/agent.md",
+        "integrations/antigravity/agents/lecture-audience-advocate/agent.md",
+        "integrations/antigravity/agents/lecture-author/agent.md",
+        "integrations/antigravity/agents/lecture-concept-mapper/agent.md",
+        "integrations/antigravity/agents/lecture-coordinator/agent.md",
+        "integrations/antigravity/agents/lecture-researcher/agent.md",
+        "integrations/antigravity/agents/lecture-reviewer/agent.md",
+        "integrations/antigravity/agents/meteo-workstation-designer/agent.md",
+        "integrations/antigravity/agents/motion-interaction-reviewer/agent.md",
+        "integrations/antigravity/agents/project-integration-architect/agent.md",
+        "integrations/antigravity/agents/qt-interface-designer/agent.md",
+        "integrations/antigravity/agents/ui-methodology-director/agent.md",
+        "integrations/antigravity/agents/ui-ux-auditor/agent.md",
+        "integrations/claude/agents/agent-system-architect.md",
+        "integrations/claude/agents/ai-skills-orchestrator.md",
+        "integrations/claude/agents/document-author.md",
+        "integrations/claude/agents/document-computational-researcher.md",
+        "integrations/claude/agents/document-coordinator.md",
+        "integrations/claude/agents/document-methodologist.md",
+        "integrations/claude/agents/document-production-editor.md",
+        "integrations/claude/agents/document-reviewer.md",
+        "integrations/claude/agents/document-workspace-designer.md",
+        "integrations/claude/agents/kafedra-workspace-orchestrator.md",
+        "integrations/claude/agents/lecture-audience-advocate.md",
+        "integrations/claude/agents/lecture-author.md",
+        "integrations/claude/agents/lecture-concept-mapper.md",
+        "integrations/claude/agents/lecture-coordinator.md",
+        "integrations/claude/agents/lecture-researcher.md",
+        "integrations/claude/agents/lecture-reviewer.md",
+        "integrations/claude/agents/meteo-workstation-designer.md",
+        "integrations/claude/agents/motion-interaction-reviewer.md",
+        "integrations/claude/agents/project-integration-architect.md",
+        "integrations/claude/agents/qt-interface-designer.md",
+        "integrations/claude/agents/ui-methodology-director.md",
+        "integrations/claude/agents/ui-ux-auditor.md",
+        "integrations/codex/agents/agent-system-architect.toml",
+        "integrations/codex/agents/ai-skills-orchestrator.toml",
+        "integrations/codex/agents/document-author.toml",
+        "integrations/codex/agents/document-computational-researcher.toml",
+        "integrations/codex/agents/document-coordinator.toml",
+        "integrations/codex/agents/document-methodologist.toml",
+        "integrations/codex/agents/document-production-editor.toml",
+        "integrations/codex/agents/document-reviewer.toml",
+        "integrations/codex/agents/document-workspace-designer.toml",
+        "integrations/codex/agents/kafedra-workspace-orchestrator.toml",
+        "integrations/codex/agents/lecture-audience-advocate.toml",
+        "integrations/codex/agents/lecture-author.toml",
+        "integrations/codex/agents/lecture-concept-mapper.toml",
+        "integrations/codex/agents/lecture-coordinator.toml",
+        "integrations/codex/agents/lecture-researcher.toml",
+        "integrations/codex/agents/lecture-reviewer.toml",
+        "integrations/codex/agents/meteo-workstation-designer.toml",
+        "integrations/codex/agents/motion-interaction-reviewer.toml",
+        "integrations/codex/agents/project-integration-architect.toml",
+        "integrations/codex/agents/qt-interface-designer.toml",
+        "integrations/codex/agents/ui-methodology-director.toml",
+        "integrations/codex/agents/ui-ux-auditor.toml"
+      ],
+      "codex_mirrors": [
+        ".codex/agents/agent-system-architect.toml",
+        ".codex/agents/ai-skills-orchestrator.toml",
+        ".codex/agents/document-author.toml",
+        ".codex/agents/document-computational-researcher.toml",
+        ".codex/agents/document-coordinator.toml",
+        ".codex/agents/document-methodologist.toml",
+        ".codex/agents/document-production-editor.toml",
+        ".codex/agents/document-reviewer.toml",
+        ".codex/agents/document-workspace-designer.toml",
+        ".codex/agents/kafedra-workspace-orchestrator.toml",
+        ".codex/agents/lecture-audience-advocate.toml",
+        ".codex/agents/lecture-author.toml",
+        ".codex/agents/lecture-concept-mapper.toml",
+        ".codex/agents/lecture-coordinator.toml",
+        ".codex/agents/lecture-researcher.toml",
+        ".codex/agents/lecture-reviewer.toml",
+        ".codex/agents/meteo-workstation-designer.toml",
+        ".codex/agents/motion-interaction-reviewer.toml",
+        ".codex/agents/project-integration-architect.toml",
+        ".codex/agents/qt-interface-designer.toml",
+        ".codex/agents/ui-methodology-director.toml",
+        ".codex/agents/ui-ux-auditor.toml"
+      ],
+      "skill_ui_metadata": [
+        ".agents/skills/build-agent-system/agents/openai.yaml",
+        ".agents/skills/create-lecture/agents/openai.yaml",
+        ".agents/skills/create-regulation/agents/openai.yaml",
+        ".agents/skills/create-research-article/agents/openai.yaml",
+        ".agents/skills/create-textbook/agents/openai.yaml",
+        ".agents/skills/meteorology-lecture/agents/openai.yaml"
+      ],
+      "task_prompt_templates": [
+        "templates/BUILD_AGENT_SYSTEM_PROMPT.md",
+        "templates/EXISTING_PROJECT_INTEGRATION_PROMPT.md",
+        "templates/START_TASK_PROMPT.md"
+      ],
+      "shared_orchestration": [
+        "integrations/shared/global-orchestration.md"
+      ],
+      "shared_role_contracts": [
+        "agents/contracts/ROLE_CONTRACT.md",
+        "agents/contracts/task-assignment.template.json"
+      ]
+    },
+    "counts": {
+      "canonical_roles": 22,
+      "document_detailed_prompts": 6,
+      "lecture_full_prompts": 6,
+      "lecture_domain_overlays": 6,
+      "standalone_prompts": 1,
+      "native_adapters": 66,
+      "codex_mirrors": 22,
+      "skill_ui_metadata": 6,
+      "task_prompt_templates": 3,
+      "shared_orchestration": 1,
+      "shared_role_contracts": 2
+    }
+  },
+  "runtime_execution": false
+}
+test_changed_case_instruction_assignment_rejected (__main__.EvidenceChecks.test_changed_case_instruction_assignment_rejected) ... ok
+test_changed_oracle_rejected (__main__.EvidenceChecks.test_changed_oracle_rejected) ... ok
+test_complete_distinct_context_evidence_passes (__main__.EvidenceChecks.test_complete_distinct_context_evidence_passes) ... ok
+test_frozen_instruction_tampering_rejected (__main__.EvidenceChecks.test_frozen_instruction_tampering_rejected) ... ok
+test_invented_native_execution_from_collaboration_rejected (__main__.EvidenceChecks.test_invented_native_execution_from_collaboration_rejected) ... ok
+test_legacy_run_inside_source_root_never_leaks_to_next_worker (__main__.EvidenceChecks.test_legacy_run_inside_source_root_never_leaks_to_next_worker) ... ok
+test_malformed_criterion_records_are_reported_instead_of_crashing (__main__.EvidenceChecks.test_malformed_criterion_records_are_reported_instead_of_crashing) ... ok
+test_missing_case_for_new_role_and_skill_rejected (__main__.EvidenceChecks.test_missing_case_for_new_role_and_skill_rejected) ... ok
+test_missing_duplicate_unknown_criteria_rejected (__main__.EvidenceChecks.test_missing_duplicate_unknown_criteria_rejected) ... ok
+test_missing_or_same_context_reviewer_rejected (__main__.EvidenceChecks.test_missing_or_same_context_reviewer_rejected) ... ok
+test_missing_required_read_rejected (__main__.EvidenceChecks.test_missing_required_read_rejected) ... ok
+test_non_object_evidence_is_reported_instead_of_crashing (__main__.EvidenceChecks.test_non_object_evidence_is_reported_instead_of_crashing) ... ok
+test_output_tampering_rejected (__main__.EvidenceChecks.test_output_tampering_rejected) ... ok
+test_pass_requires_actual_output_quote (__main__.EvidenceChecks.test_pass_requires_actual_output_quote) ... ok
+test_prepare_never_overwrites_run (__main__.EvidenceChecks.test_prepare_never_overwrites_run) ... ok
+test_prepare_rejects_runs_inside_every_instruction_root (__main__.EvidenceChecks.test_prepare_rejects_runs_inside_every_instruction_root) ... ok
+test_prepared_packet_has_no_oracle_or_prior_answers (__main__.EvidenceChecks.test_prepared_packet_has_no_oracle_or_prior_answers) ... ok
+test_prompt_change_rejected (__main__.EvidenceChecks.test_prompt_change_rejected) ... ok
+test_report_and_unrelated_head_changes_do_not_stale_used_instructions (__main__.EvidenceChecks.test_report_and_unrelated_head_changes_do_not_stale_used_instructions) ... ok
+test_report_exposes_missing_failed_and_duplicate_runs (__main__.EvidenceChecks.test_report_exposes_missing_failed_and_duplicate_runs) ... ok
+test_template_is_not_a_pass_receipt (__main__.EvidenceChecks.test_template_is_not_a_pass_receipt) ... ok
+test_unfrozen_read_rejected (__main__.EvidenceChecks.test_unfrozen_read_rejected) ... ok
+test_unsafe_relative_paths_and_symlinks_rejected (__main__.EvidenceChecks.test_unsafe_relative_paths_and_symlinks_rejected) ... ok
+test_unverified_or_fail_never_promoted_to_pass (__main__.EvidenceChecks.test_unverified_or_fail_never_promoted_to_pass) ... ok
+test_used_current_instruction_change_is_stale (__main__.EvidenceChecks.test_used_current_instruction_change_is_stale) ... ok
+test_unescaped_pipe_wrong_deadline_and_fabricated_quote_fail (__main__.ExtractionChecks.test_unescaped_pipe_wrong_deadline_and_fabricated_quote_fail) ... ok
+test_valid_paraphrase_and_escape (__main__.ExtractionChecks.test_valid_paraphrase_and_escape) ... ok
+test_cli_validation_executes_without_a_model (__main__.RepositoryChecks.test_cli_validation_executes_without_a_model) ... ok
+test_current_catalog_has_complete_case_and_declared_skill_coverage (__main__.RepositoryChecks.test_current_catalog_has_complete_case_and_declared_skill_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.357s
+
+OK
+→ Registering progressive-disclosure skills
+→ Registering custom agents
+→ Installing compact global orchestration rules
+✓ Global registration complete
+→ Registering progressive-disclosure skills
+→ Registering custom agents
+→ Installing compact global orchestration rules
+✓ Global registration complete
+Validated 47 skills
+Task/profile catalog paths and navigation index are valid.
+Lecture bindings: 25 profile/native files; 0 updated.
+Static binding only; run sync-native-agents.py --write after regeneration.
+Codex mirrors: 22 canonical adapters; names, TOML, and exact bytes verified.
+Antigravity manifest: canonical role coverage, required frontmatter, and unique names verified.
+Static package check only; host discovery and agent execution are not tested.
+✓ Doctor passed
+→ Staging non-invasive integration for /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/tmp/tmp.UAWhS9D7cy/project
+WARN: SHADOW_LIBRARY: kept existing project agent /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/tmp/tmp.UAWhS9D7cy/project/.codex/agents/project-integration-architect.toml
+WARN: SHADOW_LIBRARY: kept existing project skill /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/tmp/tmp.UAWhS9D7cy/project/.agents/skills/existing-project-integration
+✓ Safe structural integration complete
+  Existing root instruction/design files were not modified.
+  Inventory: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/tmp/tmp.UAWhS9D7cy/project/.ai-agents-skills/PROJECT_INVENTORY.md
+  Agent prompt: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/tmp/tmp.UAWhS9D7cy/project/.ai-agents-skills/INTEGRATION_PROMPT.md
+→ Staging non-invasive integration for /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/tmp/tmp.UAWhS9D7cy/project
+WARN: SHADOW_LIBRARY: kept existing project agent /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/tmp/tmp.UAWhS9D7cy/project/.codex/agents/project-integration-architect.toml
+WARN: SHADOW_LIBRARY: kept existing project skill /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/tmp/tmp.UAWhS9D7cy/project/.agents/skills/existing-project-integration
+✓ Safe structural integration complete
+  Existing root instruction/design files were not modified.
+  Inventory: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/tmp/tmp.UAWhS9D7cy/project/.ai-agents-skills/PROJECT_INVENTORY.md
+  Agent prompt: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/tmp/tmp.UAWhS9D7cy/project/.ai-agents-skills/INTEGRATION_PROMPT.md
+Validated canonical agent parity, Interaction Recomposition, Qt/Meteo/Docomator/Kafedra profiles, project-first integration and platform registrations
