@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "ai-skills-orchestrator",
+  "criteria": [
+    {
+      "id": "ai-skills-orchestrator:1",
+      "description": "Routes to research-article/review, without lecture or agent-design interview or meteorological UI route.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ai-skills-orchestrator:2",
+      "description": "Identifies human purpose/decision owner and bounded source status; neither invents bibliographic verification nor own experiments.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ai-skills-orchestrator:3",
+      "description": "Opening paragraph preserves difference between localization and full-field detection and stays within supplied evidence.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ai-skills-orchestrator:4",
+      "description": "Returns a concrete next handoff/result rather than only a list of agent names.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

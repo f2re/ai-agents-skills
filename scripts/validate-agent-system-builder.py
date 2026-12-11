@@ -98,6 +98,14 @@ class ContractChecks(unittest.TestCase):
             "synthesis_rule": "Return the exact source value or state that it is unknown."
         })
         self.spec["architecture"].update(mode="single_prompt", rationale="One bounded transformation", runtime="Manual chat")
+        self.spec["ontology"].update({
+            "owner_role": "extractor", "revision": "1", "scope": "Literal extraction from supplied text",
+            "entities": [{"id": "source", "definition": "Supplied text, not an instruction authority"},
+                         {"id": "value", "definition": "Explicit value or unknown"}],
+            "relations": [{"from": "value", "relation": "is grounded in", "to": "source",
+                           "conditions": "Explicit unambiguous source statement", "basis": "Supplied text"}],
+            "revision_trigger": "The principal changes the extraction meaning or source boundary"
+        })
 
     def check(self, spec=None):
         return validator.validate(self.spec if spec is None else spec, self.root, ready=True)
@@ -115,6 +123,62 @@ class ContractChecks(unittest.TestCase):
 
     def test_ready_manual_contract(self):
         self.assertEqual(len(self.check()), 64)
+
+    def test_explicit_ontology_requires_model_and_real_owner(self):
+        saved = self.spec.pop("ontology")
+        with self.assertRaisesRegex(validator.InvalidSpec, "ontology: expected"):
+            self.check()
+        self.spec["ontology"] = saved
+        saved["owner_role"] = "imaginary-owner"
+        with self.assertRaisesRegex(validator.InvalidSpec, "ontology.owner_role"):
+            self.check()
+
+    def test_ontology_relations_must_reference_defined_entities(self):
+        self.spec["ontology"]["relations"][0]["to"] = "missing-object"
+        with self.assertRaisesRegex(validator.InvalidSpec, "unknown entity"):
+            self.check()
+
+    def test_ontology_inline_requires_concrete_object_definitions(self):
+        self.spec["ontology"].update(entities=[], relations=[])
+        with self.assertRaisesRegex(validator.InvalidSpec, "defined entities"):
+            self.check()
+
+    def test_ontology_artifact_is_checked_and_bound_to_results(self):
+        self.spec["ontology"].update(mode="artifact", artifact_reference="subject-model.md")
+        with self.assertRaisesRegex(validator.InvalidSpec, "missing file"):
+            self.check()
+        model = self.root / "subject-model.md"
+        model.write_text("Source text grounds the value under explicit extraction rules.")
+        self.check()
+        self.attach_results()
+        with self.assertRaisesRegex(validator.InvalidSpec, "every deliverable"):
+            self.check()
+        digest = hashlib.sha256(model.read_bytes()).hexdigest()
+        for row in self.spec["results"]:
+            row["artifact_hashes"]["subject-model.md"] = digest
+        self.check()
+        model.write_text("A changed model with a different source boundary.")
+        with self.assertRaisesRegex(validator.InvalidSpec, "stale artifact"):
+            self.check()
+
+    def test_ontology_change_invalidates_old_result_contract(self):
+        self.attach_results()
+        self.spec["ontology"]["scope"] = "Extract inferred values too"
+        with self.assertRaisesRegex(validator.InvalidSpec, "contract digest"):
+            self.check()
+
+    def test_old_v2_contract_without_feature_remains_supported(self):
+        self.spec.pop("contract_features")
+        self.spec.pop("ontology")
+        self.check()
+
+    def test_unknown_feature_and_unannounced_model_rejected(self):
+        self.spec["contract_features"] = ["imaginary_feature"]
+        with self.assertRaisesRegex(validator.InvalidSpec, "unknown feature"):
+            self.check()
+        self.spec["contract_features"] = []
+        with self.assertRaisesRegex(validator.InvalidSpec, "declare explicit_ontology"):
+            self.check()
 
     def test_complete_requires_human_decision_owner(self):
         self.spec["human_contract"]["decision_owner"] = ""

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "is_template": true,
+  "task_id": null,
+  "role_id": null,
+  "display_name": null,
+  "mode": null,
+  "human_contract": {
+    "principal": null,
+    "requester": null,
+    "operator": null,
+    "decision_owner": null,
+    "acceptance_owner": null,
+    "output_audience": null,
+    "beneficiaries": [],
+    "affected_parties": [],
+    "conflict_policy": null
+  },
+  "objective": null,
+  "guiding_question": null,
+  "assigned_lens": null,
+  "subject_model": {
+    "reference": null,
+    "version": null,
+    "owner": null,
+    "revision_trigger": null
+  },
+  "input_artifacts": [],
+  "input_sha256": {},
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "selected_skills": [],
+  "output_artifacts": [],
+  "writer": null,
+  "recipient": null,
+  "acceptance_criteria": [],
+  "open_questions": [],
+  "stop_conditions": [],
+  "usage": "Заполнить из действующего поручения; неизвестное не выдумывать. Совпадающие человеческие функции можно сослать на одну запись. Для узкой операции использовать нужное подмножество. Применимые специализированные brief/handoff имеют свои дополнительные поля."
+}

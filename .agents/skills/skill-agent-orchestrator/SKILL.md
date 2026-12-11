@@ -7,6 +7,8 @@ description: Routes requests across this multi-task catalog by their intended re
 
 The job is **task routing, bounded delegation and synthesis**. The requested result selects the workflow; subject matter then selects the domain profile.
 
+Use the canonical role's [human and assignment contract](../../../agents/contracts/ROLE_CONTRACT.md). Carry the actual principal, decision/acceptance owner, output audience, versions and permitted scope into each material assignment. Reuse known answers. For a complex task identify the subject model and its owner; a small operation needs only its relevant inputs. The [role registry](../../../catalog/roles.json) names functions and unique outputs without requiring every role to run.
+
 ## Progressive disclosure
 
 1. Read the whole request, retained user decisions and local instructions. Consult [TASKS.md](../../../TASKS.md) / [catalog/tasks.json](../../../catalog/tasks.json) and skill/agent metadata. Resolve these paths relative to this package, not an unrelated caller's project.
@@ -123,6 +125,8 @@ After delegated work:
 6. for document work, preserve source/template/result identity and deterministic mutation boundaries;
 7. synthesize one implementation/plan rather than concatenating specialist reports;
 8. run `ui-audit-and-acceptance` or the domain-specific acceptance skill after material UI changes.
+
+Resolve a substantive disagreement by checking object identity, version, conditions, definitions, evidence and criteria. Different scopes may reconcile apparently conflicting answers. Separate a factual/interpretive disagreement from a value or mandate conflict; refer only decisions outside delegated authority to the actual decision owner with options. Update the affected model or conclusion when new evidence changes it. Report recommendations separately from the owner's acceptance.
 
 ## Project design context
 

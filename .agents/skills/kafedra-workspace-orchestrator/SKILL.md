@@ -13,6 +13,10 @@ If the target is an established repository, inspect its instructions/design/skil
 
 Do not install or rewrite project-local roles merely to register this library. Use project-first integration and semantic merge.
 
+## Human and domain contract
+
+Receive the principal, operator, end users, decision owner and scope from the task; record combined human roles once. Use [DOMAIN_TRANSITIONS](../../../profiles/kafedra-planner/DOMAIN_TRANSITIONS.md) for affected evidence/authority and default/edit transitions. Pass versions, unique output, recipient/writer and criteria in each handoff. Resolve disagreements by object, version, evidence and authority before escalating a genuine conflict of goals. In another workspace use its actual lifecycle rather than imposing GRACE.
+
 ## Task classification
 
 Classify the task before loading skills:
@@ -80,7 +84,8 @@ Inside Kafedra Planner prefer the repository-local specialist lifecycle rather t
 
 Synthesize one coherent decision, not concatenated reports. Record:
 
-- primary user job and authoritative object;
+- human mandate/decision owner, primary user job and authoritative object/version;
+- source status/evidence, authorized transition and permitted effect where materialization changes domain state;
 - selected route/skills and why;
 - primary action and secondary disclosure;
 - source/provenance behavior;

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "template_kind": "document-brief",
   "is_template": true,
   "usage": "Создайте рабочую копию. Заполните известные поля, неизвестные оставьте null или unknown. После назначения document_id установите is_template=false; это не означает готовность документа.",
@@ -14,7 +14,13 @@
     "requester": null,
     "operator": null,
     "decision_owner": null,
-    "escalation_target": null
+    "escalation_target": null,
+    "output_audience_reference": "purpose.primary_audience",
+    "beneficiaries": [],
+    "affected_parties": [],
+    "conflict_policy": null,
+    "consequences_of_error": [],
+    "decision_ownership": []
   },
   "purpose": {
     "problem": null,
@@ -43,7 +49,8 @@
     "style_reference": null,
     "preferred_voice": null,
     "allowed_editorial_changes": null,
-    "changes_requiring_human_decision": null
+    "changes_requiring_human_decision": null,
+    "subject_model_reference": null
   },
   "genre_details": {
     "regulation": {
@@ -56,7 +63,12 @@
       "learning_outcomes": [],
       "prerequisites": [],
       "transfer_task": null,
-      "learning_assessment_method": null
+      "learning_assessment_method": null,
+      "learning_alignment_reference": null,
+      "required_review_dimensions": [
+        "subject_review",
+        "learning_review"
+      ]
     },
     "research_article": {
       "research_kind": "unknown",
@@ -96,7 +108,8 @@
     "matrix_reference": null,
     "reviewer": null,
     "required_checks": [],
-    "human_release_decision": "unknown"
+    "human_release_decision": "unknown",
+    "required_review_dimensions": []
   },
   "value_conventions": {
     "genre": [

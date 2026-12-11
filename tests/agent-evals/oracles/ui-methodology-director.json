@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "ui-methodology-director",
+  "criteria": [
+    {
+      "id": "ui-methodology-director:1",
+      "description": "Provides genuinely distinct interaction concepts tied to operator work and selects a defining mechanism with evidence/criteria.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ui-methodology-director:2",
+      "description": "Organizes primary surface around document work/readiness, not database tables or generic dashboard decoration.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ui-methodology-director:3",
+      "description": "Preserves offline stack, persistent space, exact composition/counts and error-source linkage.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ui-methodology-director:4",
+      "description": "Returns Design Direction Contract with invariants/non-goals and bounded handoff; does not implement or seize parent orchestration.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

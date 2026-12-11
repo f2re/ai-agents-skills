@@ -31,7 +31,7 @@ Desktop usually keeps navigation + list + inspector in one spatial model. Mobile
 ## Core invariants
 
 - Save immutable source before background interpretation.
-- Automatically apply safe, deterministic facts; show evidence.
+- Automatically apply safe, deterministic facts within established project authority; show evidence and the authorized target/effect. Extraction certainty alone does not determine the organizational force of an assignment (see DOMAIN_TRANSITIONS).
 - Do not block a whole file, plan or import because one row is ambiguous.
 - Manual correction changes the working fact without erasing machine extraction/evidence.
 - A task completes with the domain action `Выполнено`; optional files do not create an approval queue.
@@ -72,6 +72,8 @@ This library profile is reusable guidance. Inside `f2re/kafedra-planner`, reposi
 For a UI-scoped governed change, preserve the local specialist lifecycle (`kafedra-flow-intake → kafedra-design → kafedra-motion → kafedra-feature → kafedra-design-audit → kafedra-tests`) and GRACE scope/gates. This profile supplies additional interaction patterns; it does not bypass project governance.
 
 ## Read next
+
+- [DOMAIN_TRANSITIONS.md](DOMAIN_TRANSITIONS.md) — evidence versus authority, materialization, default/edit and profile-specific commit policy.
 
 - [`ROUTING.md`](ROUTING.md) — task-to-skill/agent routing.
 - [`REFERENCE_FLOWS.md`](REFERENCE_FLOWS.md) — canonical document, plan and assignment flows.

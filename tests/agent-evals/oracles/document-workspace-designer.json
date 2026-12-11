@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "document-workspace-designer",
+  "criteria": [
+    {
+      "id": "document-workspace-designer:1",
+      "description": "Differentiates source persisted, optional preview failure, materialized object and upload failure with local recovery.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-workspace-designer:2",
+      "description": "Automates explicitly permitted exact match, keeps ambiguous match unresolved and reviews exceptions without blanket approvals.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-workspace-designer:3",
+      "description": "Preserves immutable source/version/locator, correction history and authority while simplifying actions.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-workspace-designer:4",
+      "description": "Search/mobile are projections/navigation, not new editable truth or omission of essential source/recovery/ACL.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-workspace-designer:5",
+      "description": "Returns concrete interaction contract and acceptance criteria for engineer within given role scope.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

@@ -65,6 +65,10 @@ Frequent changes such as `Факт/Прогноз`, product mode or archive/curr
 
 Hazard colors belong to meteorological meaning. Avoid using the same red/yellow palette for routine UI decoration. A warning must identify phenomenon, area/time and data basis; not just show a generic red banner.
 
+## Decision contract
+
+For the assigned flow name the forecaster's actual decision, the necessary evidence and the limit of interpretation. A visible metadata header alone does not establish that the data support the conclusion. Use [PRODUCT_CONTRACT](../../../profiles/meteo-workstation/PRODUCT_CONTRACT.md) when identity, comparison or displayed-state meaning changes; hand the applicable contract to implementation and acceptance.
+
 ## Patterns
 
 - Map/plot/product canvas dominates the viewport; controls stay compact and contextual.

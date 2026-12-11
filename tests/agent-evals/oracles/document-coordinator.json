@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "document-coordinator",
+  "criteria": [
+    {
+      "id": "document-coordinator:1",
+      "description": "Preserves review research kind and does not require own experiments or lecture concept gate.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-coordinator:2",
+      "description": "Creates usable brief and bounded methodologist handoff with reader, decision owner, source statuses and specific output.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-coordinator:3",
+      "description": "Separates subject model, evidence provenance and editorial coverage; cannot treat two unverified cards as verified literature.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-coordinator:4",
+      "description": "Does not invent separate reviewer execution, journal choice or publication-ready status.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

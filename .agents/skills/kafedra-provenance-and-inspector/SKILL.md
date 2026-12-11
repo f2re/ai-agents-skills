@@ -67,6 +67,10 @@ History is chronological, specific and secondary to current work. Show meaningfu
 
 An archived object may show a successor for navigation, but historical evidence must continue to point to the original source/version/object. Never rewrite old links merely to make the archive look cleaner.
 
+## Conflicting versions
+
+If two source revisions disagree, preserve both provenances and identify the project's rule or decision owner for the effective revision. Do not silently choose the newest file name or erase corrections. Example: a draft assigns one date and an effective plan another; show the status/evidence and apply only the authorized effect. See [DOMAIN_TRANSITIONS](../../../profiles/kafedra-planner/DOMAIN_TRANSITIONS.md).
+
 ## Patterns
 
 - Compact provenance with exact drill-down.

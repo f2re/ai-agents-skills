@@ -21,6 +21,10 @@ Also record:
 - latency class;
 - context that must remain stable.
 
+## Handoff
+
+Return the interaction contract as a versioned artifact to the assigned implementer and reviewer: actor, authoritative object/identity, conditions and permission, trigger, immediate feedback, pending, confirmed result/commit, cancel/error/recovery and keyboard path. Preserve requested versus rendered identity during async work. Include the input version, acceptance scenario, writer/recipient and unresolved decisions from the task; do not reconstruct a new mandate for this procedure.
+
 ## Immediate acknowledgement
 
 The UI must react within the next frame or effectively immediately after input even if data will take seconds. Examples:

@@ -52,6 +52,10 @@ Bulk resolution is allowed only when the user can see the shared rule/scope and 
 
 If later domain data makes an exception deterministic (for example a unique exact employee match), the system may resolve/materialize it automatically only under the same evidence/idempotency rules and without overwriting a prior explicit manual correction.
 
+## Decision owner
+
+For a semantic or authority exception, name the actual owner of that decision and the unresolved transition, with source status/version and alternatives. Parsing confidence alone does not resolve organizational force. Use [DOMAIN_TRANSITIONS](../../../profiles/kafedra-planner/DOMAIN_TRANSITIONS.md); already-safe rows continue without another approval lifecycle.
+
 ## Patterns
 
 - Exception-only queue.

@@ -23,6 +23,8 @@ Consider explicitly:
 
 Do not collapse all non-success states into one spinner or “Нет данных”.
 
+Carry selection target, availability, request lifecycle/revision, rendered identity, freshness/quality and preview/commit as separate axes where they can coexist. Pass this state contract to the implementer and reviewer with the affected artifact/input versions.
+
 ## Loading hierarchy
 
 ### Small/local operation
@@ -35,7 +37,7 @@ Skeleton only if it preserves layout and reduces perceived jump. Do not skeleton
 Progress with stage text: `Загрузка 3/12`, `Декодирование`, `Построение продукта`.
 
 ### Data navigation
-Keep previous valid map/plot visible and mark selected target as loading. Replace atomically when ready.
+Keep previous valid map/plot visible and mark selected target as loading. Preserve the previous content's rendered identity (source/object/time/revision), separately from requested identity; do not retitle it as the pending target. Replace atomically when the applicable response is ready.
 
 ## Stale data
 

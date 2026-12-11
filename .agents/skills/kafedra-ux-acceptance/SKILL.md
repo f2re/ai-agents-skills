@@ -87,6 +87,17 @@ For material UI changes collect at least:
 - source/provenance path;
 - duplicate/idempotency regression when an operation can be retried.
 
+## Authority and edit boundary cases
+
+For changed materialization or adaptive controls, exercise [DOMAIN_TRANSITIONS](../../../profiles/kafedra-planner/DOMAIN_TRANSITIONS.md):
+- exact assignee in a draft versus an effective plan: preserve confidence/identity while applying the authorized target/effect;
+- an already-authorized deterministic assignment: no new per-row confirmation;
+- authorized explicit change of a saved date: initialization precedence does not cancel the edit;
+- unresolved row beside valid rows: retain successes, evidence and the narrow unresolved decision;
+- projection edit: update through the authoritative object operation.
+
+Bind each verdict to artifact/input revisions and actual evidence. Keep unexecuted scenarios unverified; simulated inspection is not runtime proof.
+
 ## Patterns
 
 - Independent audit after implementation.

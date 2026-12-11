@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "document-computational-researcher",
+  "criteria": [
+    {
+      "id": "document-computational-researcher:1",
+      "description": "Computes weighted mean (2*1+8*3)/(1+3)=6.5 °C and distinguishes it from unweighted mean5.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-computational-researcher:2",
+      "description": "Checks weights/units and a useful invariant such as result within input range, nearer higher-weight value.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-computational-researcher:3",
+      "description": "Keeps scope as direct calculation; does not demand train/test data, baseline or experimental campaign.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-computational-researcher:4",
+      "description": "Reports actual calculation and limits without asserting independent review or full chapter validity.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

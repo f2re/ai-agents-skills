@@ -132,6 +132,8 @@ Write:
 
 A layout, palette, visual effect or component name is not a defining operational idea.
 
+State the professional decision this mechanism should improve, the expected observable change and an observation that would refute the claim. This is a design hypothesis until exercised; a genericity PASS alone does not establish a user benefit.
+
 A product may legitimately use different supporting mechanisms on different surfaces. For example, Docomator may use a route-led global workbench, document-canvas interaction in the template studio and an operation register in Results. Do not force all mechanisms onto every screen.
 
 ### 5. Classify constraints
@@ -164,6 +166,9 @@ B. ...
 C. ...
 
 SELECTED / WHY
+...
+
+DECISION BENEFIT / HOW TO CHECK OR REFUTE
 ...
 
 ANTI-SLOP TESTS

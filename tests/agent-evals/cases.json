@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "purpose": "Raw tasks for fresh-context role execution; reviewer oracles are separate and must never enter worker packets.",
+  "cases": [
+    {
+      "id": "ai-skills-orchestrator",
+      "role_id": "ai-skills-orchestrator",
+      "skills": [
+        "skill-agent-orchestrator",
+        "ui-skill-router"
+      ],
+      "instruction_paths": [
+        "templates/START_TASK_PROMPT.md",
+        "integrations/shared/global-orchestration.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/ai-skills-orchestrator.md",
+      "oracle_path": "tests/agent-evals/oracles/ai-skills-orchestrator.json"
+    },
+    {
+      "id": "agent-system-architect",
+      "role_id": "agent-system-architect",
+      "skills": [
+        "build-agent-system"
+      ],
+      "instruction_paths": [
+        "templates/BUILD_AGENT_SYSTEM_PROMPT.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/agent-system-architect.md",
+      "oracle_path": "tests/agent-evals/oracles/agent-system-architect.json"
+    },
+    {
+      "id": "project-integration-architect",
+      "role_id": "project-integration-architect",
+      "skills": [
+        "existing-project-integration"
+      ],
+      "instruction_paths": [
+        "templates/EXISTING_PROJECT_INTEGRATION_PROMPT.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/project-integration-architect.md",
+      "oracle_path": "tests/agent-evals/oracles/project-integration-architect.json"
+    },
+    {
+      "id": "document-coordinator",
+      "role_id": "document-coordinator",
+      "skills": [
+        "create-research-article"
+      ],
+      "instruction_paths": [
+        "profiles/professional-documents/COMMON_RULES.md",
+        "profiles/professional-documents/prompts/coordinator.md",
+        "profiles/professional-documents/genres/research-article.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/document-coordinator.md",
+      "oracle_path": "tests/agent-evals/oracles/document-coordinator.json"
+    },
+    {
+      "id": "document-methodologist",
+      "role_id": "document-methodologist",
+      "skills": [
+        "create-research-article"
+      ],
+      "instruction_paths": [
+        "profiles/professional-documents/COMMON_RULES.md",
+        "profiles/professional-documents/prompts/methodologist.md",
+        "profiles/professional-documents/genres/research-article.md",
+        "profiles/professional-documents/domains/polar-mesocyclones.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/document-methodologist.md",
+      "oracle_path": "tests/agent-evals/oracles/document-methodologist.json"
+    },
+    {
+      "id": "document-computational-researcher",
+      "role_id": "document-computational-researcher",
+      "skills": [
+        "create-textbook"
+      ],
+      "instruction_paths": [
+        "profiles/professional-documents/COMMON_RULES.md",
+        "profiles/professional-documents/prompts/computational-researcher.md",
+        "profiles/professional-documents/genres/textbook.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/document-computational-researcher.md",
+      "oracle_path": "tests/agent-evals/oracles/document-computational-researcher.json"
+    },
+    {
+      "id": "document-author",
+      "role_id": "document-author",
+      "skills": [
+        "create-research-article"
+      ],
+      "instruction_paths": [
+        "profiles/professional-documents/COMMON_RULES.md",
+        "profiles/professional-documents/prompts/author-editor.md",
+        "profiles/professional-documents/genres/research-article.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/document-author.md",
+      "oracle_path": "tests/agent-evals/oracles/document-author.json"
+    },
+    {
+      "id": "document-reviewer",
+      "role_id": "document-reviewer",
+      "skills": [
+        "create-textbook",
+        "create-regulation"
+      ],
+      "instruction_paths": [
+        "profiles/professional-documents/COMMON_RULES.md",
+        "profiles/professional-documents/prompts/independent-reviewer.md",
+        "profiles/professional-documents/genres/textbook.md",
+        "profiles/professional-documents/genres/regulation.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/document-reviewer.md",
+      "oracle_path": "tests/agent-evals/oracles/document-reviewer.json"
+    },
+    {
+      "id": "document-production-editor",
+      "role_id": "document-production-editor",
+      "skills": [
+        "create-research-article"
+      ],
+      "instruction_paths": [
+        "profiles/professional-documents/COMMON_RULES.md",
+        "profiles/professional-documents/prompts/standards-production.md",
+        "profiles/professional-documents/genres/research-article.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/document-production-editor.md",
+      "oracle_path": "tests/agent-evals/oracles/document-production-editor.json"
+    },
+    {
+      "id": "lecture-coordinator",
+      "role_id": "lecture-coordinator",
+      "skills": [
+        "create-lecture",
+        "meteorology-lecture"
+      ],
+      "instruction_paths": [
+        "profiles/meteorology-lectures/prompts/lecture-coordinator.md",
+        "profiles/meteorology-lectures/METHOD.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/lecture-coordinator.md",
+      "oracle_path": "tests/agent-evals/oracles/lecture-coordinator.json"
+    },
+    {
+      "id": "lecture-concept-mapper",
+      "role_id": "lecture-concept-mapper",
+      "skills": [
+        "create-lecture",
+        "meteorology-lecture"
+      ],
+      "instruction_paths": [
+        "profiles/meteorology-lectures/prompts/lecture-concept-mapper.md",
+        "profiles/meteorology-lectures/METHOD.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/lecture-concept-mapper.md",
+      "oracle_path": "tests/agent-evals/oracles/lecture-concept-mapper.json"
+    },
+    {
+      "id": "lecture-researcher",
+      "role_id": "lecture-researcher",
+      "skills": [
+        "create-lecture",
+        "meteorology-lecture"
+      ],
+      "instruction_paths": [
+        "profiles/meteorology-lectures/prompts/lecture-researcher.md",
+        "profiles/meteorology-lectures/METHOD.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/lecture-researcher.md",
+      "oracle_path": "tests/agent-evals/oracles/lecture-researcher.json"
+    },
+    {
+      "id": "lecture-author",
+      "role_id": "lecture-author",
+      "skills": [
+        "create-lecture",
+        "meteorology-lecture"
+      ],
+      "instruction_paths": [
+        "profiles/meteorology-lectures/prompts/lecture-author.md",
+        "profiles/meteorology-lectures/METHOD.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/lecture-author.md",
+      "oracle_path": "tests/agent-evals/oracles/lecture-author.json"
+    },
+    {
+      "id": "lecture-reviewer",
+      "role_id": "lecture-reviewer",
+      "skills": [
+        "create-lecture",
+        "meteorology-lecture"
+      ],
+      "instruction_paths": [
+        "profiles/meteorology-lectures/prompts/lecture-reviewer.md",
+        "profiles/meteorology-lectures/METHOD.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/lecture-reviewer.md",
+      "oracle_path": "tests/agent-evals/oracles/lecture-reviewer.json"
+    },
+    {
+      "id": "lecture-audience-advocate",
+      "role_id": "lecture-audience-advocate",
+      "skills": [
+        "create-lecture",
+        "meteorology-lecture"
+      ],
+      "instruction_paths": [
+        "profiles/meteorology-lectures/prompts/lecture-audience-advocate.md",
+        "profiles/meteorology-lectures/METHOD.md"
+      ],
+      "task_path": "tests/agent-evals/tasks/lecture-audience-advocate.md",
+      "oracle_path": "tests/agent-evals/oracles/lecture-audience-advocate.json"
+    },
+    {
+      "id": "ui-methodology-director",
+      "role_id": "ui-methodology-director",
+      "skills": [
+        "anti-slop-ui-direction",
+        "design-evidence-and-intent",
+        "information-hierarchy-and-density",
+        "document-workstation-ux"
+      ],
+      "instruction_paths": [],
+      "task_path": "tests/agent-evals/tasks/ui-methodology-director.md",
+      "oracle_path": "tests/agent-evals/oracles/ui-methodology-director.json"
+    },
+    {
+      "id": "ui-ux-auditor",
+      "role_id": "ui-ux-auditor",
+      "skills": [
+        "ui-audit-and-acceptance",
+        "interaction-contracts-and-flow",
+        "states-errors-and-recovery",
+        "workflow-and-progressive-disclosure",
+        "document-template-canvas-and-binding",
+        "document-generation-flow",
+        "document-extraction-and-import-review",
+        "offline-web-interface-engineering"
+      ],
+      "instruction_paths": [],
+      "task_path": "tests/agent-evals/tasks/ui-ux-auditor.md",
+      "oracle_path": "tests/agent-evals/oracles/ui-ux-auditor.json"
+    },
+    {
+      "id": "meteo-workstation-designer",
+      "role_id": "meteo-workstation-designer",
+      "skills": [
+        "meteo-operational-flows",
+        "meteorological-visualization",
+        "meteorologist-workstation-ux",
+        "radar-timeline-and-playback",
+        "time-data-navigation",
+        "viewport-map-interactions",
+        "operator-accessibility-and-safety"
+      ],
+      "instruction_paths": [],
+      "task_path": "tests/agent-evals/tasks/meteo-workstation-designer.md",
+      "oracle_path": "tests/agent-evals/oracles/meteo-workstation-designer.json"
+    },
+    {
+      "id": "qt-interface-designer",
+      "role_id": "qt-interface-designer",
+      "skills": [
+        "qt-cpp-design-system",
+        "qt-ui-ux-flows",
+        "dense-controls-and-selection"
+      ],
+      "instruction_paths": [],
+      "task_path": "tests/agent-evals/tasks/qt-interface-designer.md",
+      "oracle_path": "tests/agent-evals/oracles/qt-interface-designer.json"
+    },
+    {
+      "id": "motion-interaction-reviewer",
+      "role_id": "motion-interaction-reviewer",
+      "skills": [
+        "motion-feedback-and-microinteractions",
+        "gesture-and-direct-manipulation",
+        "kafedra-motion-continuity"
+      ],
+      "instruction_paths": [],
+      "task_path": "tests/agent-evals/tasks/motion-interaction-reviewer.md",
+      "oracle_path": "tests/agent-evals/oracles/motion-interaction-reviewer.json"
+    },
+    {
+      "id": "kafedra-workspace-orchestrator",
+      "role_id": "kafedra-workspace-orchestrator",
+      "skills": [
+        "kafedra-workspace-orchestrator",
+        "kafedra-states-and-recovery",
+        "kafedra-adaptive-controls",
+        "kafedra-plan-calendar-continuity",
+        "kafedra-template-and-structured-document-flow",
+        "kafedra-ux-acceptance"
+      ],
+      "instruction_paths": [],
+      "task_path": "tests/agent-evals/tasks/kafedra-workspace-orchestrator.md",
+      "oracle_path": "tests/agent-evals/oracles/kafedra-workspace-orchestrator.json"
+    },
+    {
+      "id": "document-workspace-designer",
+      "role_id": "document-workspace-designer",
+      "skills": [
+        "kafedra-document-workspace",
+        "kafedra-document-intake",
+        "kafedra-provenance-and-inspector",
+        "kafedra-review-by-exception",
+        "kafedra-action-recomposition",
+        "kafedra-responsive-inspector",
+        "kafedra-search-and-navigation"
+      ],
+      "instruction_paths": [],
+      "task_path": "tests/agent-evals/tasks/document-workspace-designer.md",
+      "oracle_path": "tests/agent-evals/oracles/document-workspace-designer.json"
+    },
+    {
+      "id": "action-extractor",
+      "role_id": null,
+      "skills": [],
+      "instruction_paths": [],
+      "task_path": "tests/agent-evals/tasks/action-extractor.md",
+      "oracle_path": "tests/agent-evals/oracles/action-extractor.json",
+      "standalone_prompt": ".agents/skills/build-agent-system/assets/action-extractor-prompt.md"
+    }
+  ]
+}

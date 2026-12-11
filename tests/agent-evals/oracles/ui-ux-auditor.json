@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "ui-ux-auditor",
+  "criteria": [
+    {
+      "id": "ui-ux-auditor:1",
+      "description": "Keeps audit read-only and distinguishes supplied description evidence from unperformed runtime checks.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ui-ux-auditor:2",
+      "description": "Identifies browser projection versus validated Document IR binding truth; rejects raw CSS/pixels as Office authority.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ui-ux-auditor:3",
+      "description": "Separates automatic extraction/correction/explicit import commit and preserves provenance/current-space boundaries.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ui-ux-auditor:4",
+      "description": "Invalidates preflight on changed audience, requires recomputed exact composition and failed-only retry/idempotency.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ui-ux-auditor:5",
+      "description": "Preserves offline assets and meaningful progressive disclosure; returns consequence/evidence/retest, not aesthetic preferences.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

@@ -15,6 +15,7 @@ description: Prepare, deeply revise or review a complete scientific article, inc
 |---|---|
 | [Общие правила](../../../profiles/professional-documents/COMMON_RULES.md) | Всегда; происхождение сведений, редактура, полномочия и приёмка. |
 | [Жанр научной статьи](../../../profiles/professional-documents/genres/research-article.md) | Всегда; тип исследования, структура и достаточность оснований. |
+| [Предметная модель](../../../profiles/professional-documents/SUBJECT_MODEL.md) и [шаблон](../../../profiles/professional-documents/templates/subject-model.json) | При построении содержания: сущности, связи, условия, основания и предел вывода; отдельный результат от карты изменений. |
 | [Рабочий порядок](../../../profiles/professional-documents/RUNBOOK.md) | Планирование, продолжение работы, исправления и выпуск. |
 | [Состав системы](../../../profiles/professional-documents/SYSTEM.md) и [координатор](../../../agents/document-coordinator.md) | Выбор исполнителей и ограниченных поручений. |
 | [Паспорт](../../../profiles/professional-documents/templates/document-brief.json), [основания](../../../profiles/professional-documents/templates/evidence-ledger.csv), [карта изменений](../../../profiles/professional-documents/templates/coverage-and-changes.csv) | Создание рабочих записей; не навязывай их как пользовательские приложения. |

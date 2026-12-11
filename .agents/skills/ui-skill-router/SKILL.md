@@ -9,6 +9,8 @@ This is the canonical router for **focused UI work**. Do not load every UI skill
 
 `skill-agent-orchestrator` handles multi-area delegation and synthesis; it should defer focused UI skill selection here instead of duplicating this routing table.
 
+Inherit the actual user/operator, decision owner, allowed edit scope and target artifact from the caller's assignment; do not infer authority from a screenshot. Return the selected contract and its recipient along with the minimal skill route. An audit produces recommendations unless edits are already part of the assignment. A local control change does not require a new macro-concept interview.
+
 ## Routing
 
 ### Substantial primary-surface concept change

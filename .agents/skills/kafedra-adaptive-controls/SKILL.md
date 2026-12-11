@@ -27,7 +27,7 @@ Never learn frequency-based defaults for security/ACL/role, PIN/password/token, 
 
 ## Priority order
 
-Always preserve this precedence:
+For initialization/default resolution, preserve this precedence (not as a rule that cancels a later authorized edit):
 
 ```text
 saved domain fact
@@ -56,6 +56,8 @@ Do not learn stale absolute dates. If a project permits date preference learning
 ## Existing objects
 
 Editing always begins with the object's saved values. Never replace them with learned defaults.
+
+A subsequent authorized explicit edit creates a draft. Validate domain constraints, permissions and object/source revision, then commit; the confirmed new value becomes the saved fact. Preserve the draft after error/stale-version conflict and show recovery. Saved-value precedence during initialization never restores the old value over an authorized edit. See [DOMAIN_TRANSITIONS](../../../profiles/kafedra-planner/DOMAIN_TRANSITIONS.md).
 
 ## Failure behavior
 

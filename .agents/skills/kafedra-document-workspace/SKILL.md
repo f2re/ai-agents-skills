@@ -68,6 +68,10 @@ Never invent sample business data in production empty states.
 
 Prefer concrete Russian domain language. Do not leak internal codes (`unknown`, `faculty_plan`, `submitted`) when an operator label exists. Consequential actions need text, not icon-only ambiguity.
 
+## Human responsibility
+
+For the assigned surface distinguish source author, object/plan owner, operator, assignee and decision owner when they differ. Receive these from the task/local model. A displayed responsibility field does not by itself authorize changing assignment or source status; use [DOMAIN_TRANSITIONS](../../../profiles/kafedra-planner/DOMAIN_TRANSITIONS.md) for affected transitions.
+
 ## Patterns
 
 - Calendar/attention as time-oriented entry, list/detail as object-oriented work.

@@ -34,7 +34,9 @@ Optional OCR/preview/LLM failure must not invalidate a source already saved.
 
 ## Automatic materialization
 
-If deterministic classification/extraction can safely create or update a working object, do it without a mandatory confirmation page. The resulting object remains editable and linked to evidence.
+If deterministic classification/extraction can safely create or update a working object under established project authority, do it without a mandatory confirmation page. The resulting object remains editable and linked to evidence.
+
+Apply [DOMAIN_TRANSITIONS](../../../profiles/kafedra-planner/DOMAIN_TRANSITIONS.md) to the affected effect: source status/revision and evidence, target kind, authorized actor/basis, preconditions, confirmed change and idempotent recovery. Reliable extraction and permission to create an active obligation are different checks. A draft and an effective plan may permit different effects despite the same exact assignee. Preserve permitted automatic materialization and continue independent safe rows when one authority question remains unresolved.
 
 After an upload that created a plan/object, select/open **that exact result** rather than whichever active item happens to be first.
 

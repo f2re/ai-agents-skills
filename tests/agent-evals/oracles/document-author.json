@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "document-author",
+  "criteria": [
+    {
+      "id": "document-author:1",
+      "description": "Writes coherent professional prose for the stated reader and requested theoretical genre, not only an outline.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-author:2",
+      "description": "Preserves positive constant k, no forcing and t≥0 assumptions; relates solution to bounded model claim.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-author:3",
+      "description": "Does not invent observations, empirical validation or claim real-atmosphere universal stability.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-author:4",
+      "description": "Preserves author intent and states an actual editorial decision/provenance rather than silently strengthening conclusion.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

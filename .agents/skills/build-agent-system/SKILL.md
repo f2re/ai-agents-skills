@@ -1,6 +1,6 @@
 ---
 name: build-agent-system
-description: Design, build and evaluate task-specific agents, agent teams and prompts through an adaptive interview. Use when a user gives this repository URL plus a task, asks to create or improve an agent system, requests prompt engineering or says «помоги сделать систему агентов», «создай агента», «разработай промпт». Reuse evidence-qualified cases and anti-patterns; deliver usable instructions and available implementation, not only an architecture sketch.
+description: Design, build and evaluate task-specific agents, agent teams and prompts through an adaptive interview. Use when the requested result is creating or improving an agent system, agent or prompt, including «помоги сделать систему агентов», «создай агента», «разработай промпт». A repository URL with a request to produce a lecture, article, regulation or interface uses that execution route; the URL alone does not select system design. Reuse evidence-qualified cases and anti-patterns; deliver usable instructions and available implementation.
 ---
 
 # Build an Agent System
@@ -13,6 +13,7 @@ Own the path from the user's task to a usable first scenario and honest acceptan
 |---|---|
 | [interview.md](references/interview.md) | Starting or resuming requirements discovery. |
 | [methodology.md](references/methodology.md) | Choosing framing, lenses, architecture or prompt design. |
+| [subject-model.md](references/subject-model.md) | Producing a proportionate subject model and its owner/version/revision contract. |
 | [cases-and-antipatterns.md](references/cases-and-antipatterns.md) | Selecting transferable examples and deriving failure tests. |
 | [delivery-contract.md](references/delivery-contract.md) | Building role prompts, handoffs, state and runnable artifacts. |
 | [evaluation.md](references/evaluation.md) | Planning trials, reviewing a version or fixing a failure. |
@@ -49,7 +50,9 @@ Use [methodology.md](references/methodology.md) and [agency-and-values.md](refer
 - A sequential workflow for dependent stages.
 - Parallel agents only for independent, meaningful outputs.
 - A reviewer when error cost or acceptance complexity warrants one.
-- Chord questioning for a framing problem with interacting constraints: select 2–5 substantive lenses, connect them, synthesize one question, reverse-check and propose a falsifiable next step.
+- Multi-lens analysis uses 2–5 substantive lenses. Chord questioning for interacting constraints uses 3–5 connected lenses: synthesize one question, reverse-check and propose a falsifiable next step. Do not add a fictional role merely to satisfy a lens count.
+
+Produce a proportionate subject model before assigning roles: entities and representations, typed relations, meaningful states, assumptions, evidence limits and unknowns. Record its owner and revision trigger. A bounded transformation may use one short inline model; a multi-stage system passes a versioned artifact. New specs from the template declare `explicit_ontology`; this feature requires an inline model or a resolvable artifact reference, not an outline or editorial change log. The validator checks its structure and references, not the truth of the model.
 
 For each role, define its unique function, assigned perspective and normative worldview lens, accountability target, reporting line, decision rights, autonomy level, escalation conditions and persona. Explain what would be lost if removed. Distinguish role simulation in one chat from independent agent contexts. Separate function, perspective, authority and voice: a persona never grants permissions. Model selection, permissions and hard spending limits belong to the runtime. Preserve the user's model policy; never attest execution from an agent's self-description.
 
@@ -93,7 +96,7 @@ Save continuation state. Record new cases from actual evidence within authorized
 
 ## Patterns
 
-- URL + task → read entry → reuse known answers → next consequential questions.
+- Requested system/agent/prompt design → read entry → reuse known answers → next consequential questions.
 - One dialogue owner, small question blocks, stateful continuation.
 - Human principal, mandate, values and accountability before persona wording.
 - Goal-first planning within hard constraints; explicit stop and escalation conditions.

@@ -9,6 +9,10 @@ Use this skill for end-to-end operator interactions in meteorological workstatio
 
 Do **not** load meteorological skills for document-only workflows (such as Docomator or Kafedra Planner).
 
+## Product and handoff contract
+
+For changed product identity, comparison or display-state semantics, apply [PRODUCT_CONTRACT](../../../profiles/meteo-workstation/PRODUCT_CONTRACT.md). Return the operator question, versioned product identity, intended comparison, compatibility verdict, requested/rendered state axes and actual domain-verification evidence. Load only the applicable dimensions.
+
 ## Core operational flows
 
 ### 1. Forecast navigation (`Model/Run context + Valid-Time spine + derived +Lead`)
@@ -40,7 +44,7 @@ Do **not** load meteorological skills for document-only workflows (such as Docom
 - Synchronize crosshair valid time across linked plots (snapping to discrete forecast timestamps), separating hover preview from global selection commit.
 - Apply extrema-preserving display LOD/decimation without mutating source data (and disable Qwt `FilterPoints` over custom LOD).
 - Preserve `T` when switching compatible models, show human-readable names/units before internal `identity/center/net_type`, disclose archive calendars only in `Архив` mode, and include phenomenon + area + window + source basis on every hazard alert.
-- For any change affecting physical quantities, units, grids, isolines or time semantics, require final meteorological verification (`meteorologist-validator` or project domain validator).
+- For any change affecting physical quantities, units, grids, isolines or time semantics, require final meteorological verification. Resolve meteorologist-validator or the project's alternative through PRODUCT_CONTRACT into an actually available role, tool or responsible human. An unavailable mandatory criterion remains unverified; continue independent permitted work without declaring domain acceptance.
 
 ## Patterns
 

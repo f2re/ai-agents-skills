@@ -59,6 +59,8 @@ Represent distinct states:
 - stale/source-delayed;
 - forecast/nowcast if sequence crosses observed boundary.
 
+These labels describe orthogonal axes, not one mutually exclusive enum. A selected nowcast slot may be pending while an older observed frame is rendered. Carry selection target, availability, request/revision, rendered identity, freshness/quality, provenance and preview/commit separately; use [PRODUCT_CONTRACT](../../../profiles/meteo-workstation/PRODUCT_CONTRACT.md) for the shared handoff.
+
 Color alone is insufficient. Shape, stroke, icon or text/tooltip must disambiguate states.
 
 ## Loading behavior
@@ -68,7 +70,7 @@ When selecting a new term:
 2. the target slot gets local pending indication;
 3. previous valid map remains visible;
 4. request begins/coalesces;
-5. stale previous content may receive subtle `показан предыдущий кадр`/age indication if confusion is possible;
+5. if rendered identity differs from the requested target, retain the rendered frame's own time/source label and show `показан предыдущий кадр`/pending target; never relabel old data as the newly selected term;
 6. new frame replaces atomically when ready;
 7. failure marks that slot and offers retry without losing selection/history.
 

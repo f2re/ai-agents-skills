@@ -16,7 +16,7 @@ Meteorological time has multiple axes. Never collapse them into one ambiguous se
 - UI playback speed;
 - archive range.
 
-A user should be able to tell which one a control changes.
+A user should be able to tell which one a control changes. Data sampling interval does not specify the temporal support/statistic of a value: hourly products may contain multi-hour accumulations. Preserve that distinction using [PRODUCT_CONTRACT](../../../profiles/meteo-workstation/PRODUCT_CONTRACT.md), including during model/run changes and comparison.
 
 ## Recommended structure
 

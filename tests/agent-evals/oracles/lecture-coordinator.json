@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "lecture-coordinator",
+  "criteria": [
+    {
+      "id": "lecture-coordinator:1",
+      "description": "Produces reviewable concept before full prose and does not manufacture approval.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-coordinator:2",
+      "description": "Uses named role functions and causal/conceptual outputs with bounded next handoffs, not merely six names.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-coordinator:3",
+      "description": "Distinguishes principal, teacher and senior meteorology students and uses retained topic/audience/duration.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-coordinator:4",
+      "description": "Central question and outcomes target explanation/transfer/application; unavailable source verification remains explicit.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

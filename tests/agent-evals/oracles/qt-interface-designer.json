@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "qt-interface-designer",
+  "criteria": [
+    {
+      "id": "qt-interface-designer:1",
+      "description": "Uses native Qt ownership/model-view/signal flow and off-thread expensive work without replacing stack.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "qt-interface-designer:2",
+      "description": "Rejects stale A after B by identity/revision rule; pending preserves correctly identified prior field.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "qt-interface-designer:3",
+      "description": "Preserves accepted operational concept and derives lead without collapsing independent run/valid-time semantics.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "qt-interface-designer:4",
+      "description": "Provides concrete state/commit/keyboard/focus contract and implementable bounded pseudocode, without runtime success claim.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}
