@@ -1,6 +1,6 @@
 # Platform integrations
 
-The canonical skills live once under `.agents/skills/`, role contracts under `agents/`, and task metadata in [`catalog/tasks.json`](../catalog/tasks.json). This directory contains thin platform-specific agent definitions and compact global registration text. Select the task through [`TASKS.md`](../TASKS.md), then load focused instructions.
+The canonical skills live once under `.agents/skills/`, role contracts under `agents/`, and task metadata in [`catalog/tasks.json`](../catalog/tasks.json). This directory contains platform-specific agent definitions and compact global registration text. Lecture adapters embed their complete canonical role core through deterministic generation; domain layers remain focused and shared. Select the task through [`TASKS.md`](../TASKS.md), then load focused instructions.
 
 - [`codex/agents`](codex/agents/) — custom Codex TOML agents.
 - [`claude/agents`](claude/agents/) — Claude Code Markdown subagents; skills are discovered at runtime rather than preloaded wholesale.
@@ -9,13 +9,14 @@ The canonical skills live once under `.agents/skills/`, role contracts under `ag
 
 ## Checkout discovery
 
-Codex project definitions under `.codex/agents/` are generated from `codex/agents/`. Antigravity's `.agents/agents.json` manifest points to `antigravity/agents/`. Both discover shared skills under `.agents/skills/`. The lecture team has the four canonical roles `lecture-coordinator`, `lecture-researcher`, `lecture-author` and `lecture-reviewer`, with adapters for all three platforms; native identifiers follow each platform's adapter format.
+Codex project definitions under `.codex/agents/` are generated from `codex/agents/`. Antigravity's `.agents/agents.json` manifest points to `antigravity/agents/`. Both discover shared skills under `.agents/skills/`. The lecture team has six canonical roles: `lecture-coordinator` (Командир), `lecture-concept-mapper` (Картографиня), `lecture-researcher` (Нестор), `lecture-author` (Серафим), `lecture-reviewer` (Фома) and `lecture-audience-advocate` (Ерёма). Adapters exist for all three platforms and contain each role's full core instructions; native identifiers follow each platform's adapter format.
 
 Professional documents add six canonical functions: `document-coordinator`, `document-methodologist`, `document-computational-researcher`, `document-author`, `document-reviewer` and `document-production-editor`. All three platforms route them to the shared profile; the coordinator activates only functions needed by the task. Existing lecture and UI roles retain their scope.
 
 Use Python 3.11 or newer and regenerate Codex mirrors after adapter changes:
 
 ```bash
+python3 scripts/sync-lecture-agents.py --write
 python3 scripts/sync-native-agents.py --write
 ```
 
@@ -27,4 +28,4 @@ Opening a repository URL only exposes readable instructions. It does not install
 
 Existing-project onboarding is handled by `existing-project-integration` + `project-integration-architect`. The deterministic CLI stages only that integration role and adapter metadata, then lets repository-aware semantic analysis decide whether any other role/rule should be added or mapped into an existing project role.
 
-Do not fork the skill content into each platform integration. Platform templates should route to the shared skill catalog and remain small. Do not use platform templates as a reason to replace project-local roles with library roles.
+Do not fork the skill content into each platform integration. Platform templates should route to the shared skill catalog. Generated lecture adapters embed the canonical role contract so identity and method reach the launched agent; edit the source and regenerate rather than fork platform-specific copies. Do not use platform templates as a reason to replace project-local roles with library roles.

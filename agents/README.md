@@ -7,10 +7,12 @@ Platform-neutral role descriptions. Start from the requested result in [`TASKS.m
 | [`agent-system-architect`](agent-system-architect.md) | Adaptive interview, task-specific agents/prompts, evidence-qualified cases, implementation and evaluation. |
 | [`ai-skills-orchestrator`](ai-skills-orchestrator.md) | Multi-area routing, delegation and synthesis; focused UI details are delegated to `ui-skill-router`. |
 | [`project-integration-architect`](project-integration-architect.md) | Safe onboarding into an established repository while preserving local authority. |
-| [`lecture-coordinator`](lecture-coordinator.md) | Lecture concept, user dialogue, bounded handoffs, version state and synthesis. |
-| [`lecture-researcher`](lecture-researcher.md) | Source-backed claims, source suitability, scientific disagreements and limitations. |
-| [`lecture-author`](lecture-author.md) | Full lecture text and DOCX preparation within the agreed concept and audience. |
-| [`lecture-reviewer`](lecture-reviewer.md) | Scientific and educational review, actionable defects and checks of the corrected version. |
+| [`lecture-coordinator`](lecture-coordinator.md) | **Командир** — Стратег учебной задачи: C→B→A, аккордный синтез, человеческий мандат и согласованный путь объяснения. |
+| [`lecture-concept-mapper`](lecture-concept-mapper.md) | **Картографиня** — Построить онтологию, причинную карту, необходимые различения и зависимости предварительных знаний. |
+| [`lecture-researcher`](lecture-researcher.md) | **Нестор** — Проверить происхождение, поддержку, условия и конфликты существенных утверждений лекции. |
+| [`lecture-audience-advocate`](lecture-audience-advocate.md) | **Ерёма** — Проанализировать интересы, стимулы и издержки участников; проверить учебную выполнимость и профессиональный перенос. |
+| [`lecture-author`](lecture-author.md) | **Серафим** — Спроектировать путь изменения понимания и написать связную лекцию с основным и углублённым математическими слоями. |
+| [`lecture-reviewer`](lecture-reviewer.md) | **Фома** — Восстановить сильнейшую версию объяснения и испытать факты, причинность, перенос и границы опровергающим случаем. |
 | [`document-coordinator`](document-coordinator.md) | Document brief, genre route, bounded delegation and final synthesis |
 | [`document-methodologist`](document-methodologist.md) | Definitions, sources, content model and testable methodology |
 | [`document-computational-researcher`](document-computational-researcher.md) | Actual reproducible calculations, code, parameters and run evidence |
@@ -27,6 +29,6 @@ Platform-neutral role descriptions. Start from the requested result in [`TASKS.m
 
 Do not invoke all roles for every task. The parent owns dialogue and synthesis. Use real subagents when available and their independent outputs justify delegation; otherwise disclose sequential execution. Simulating the reviewer in the author's context is self-review, not independent review. The runtime controls models, tools and permissions.
 
-For the [meteorology lecture profile](../profiles/meteorology-lectures/README.md), the user agrees the concept before full drafting and personally accepts the final lecture. The coordinator cannot approve it on the user's behalf. Scientific and educational review can be split into separate contexts when complexity warrants it; four role descriptions do not mandate four concurrent processes.
+For the [meteorology lecture profile](../profiles/meteorology-lectures/README.md), the user agrees the concept before full drafting and personally accepts the final lecture. The coordinator cannot approve it on the user's behalf. Scientific and educational review can be split into separate contexts when complexity warrants it; six named functions do not mandate six concurrent processes. Use the profile's [ROLE_MAP](../profiles/meteorology-lectures/ROLE_MAP.md) to load the complete prompt and distinct domain layer.
 
 The integration architect is onboarding-only; the methodology director is macro-concept-only. Kafedra roles are domain-specific and must not override repository-local Kafedra authority. Local control simplification normally stays with UI/UX Auditor + focused skills. [Native discovery and setup](../integrations/README.md) are separate from these canonical role descriptions.

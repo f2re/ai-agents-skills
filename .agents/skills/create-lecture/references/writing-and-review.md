@@ -10,13 +10,25 @@ Use connected prose. Define symbols, units, sign and coordinate conventions befo
 
 Estimate duration from actual content, derivations, discussion and pauses; a word count alone does not establish teaching time. Disclose an estimate. Extra material belongs to an optional layer unless the approved duration increases.
 
+## Reconstructable reasoning
+
+For each central goal, Серафим writes a working chain in teaching-design.md:
+
+goal → mechanism and necessary distinction → learner action → sufficient response criterion → plausible error → corrective explanation → estimated time.
+
+The criterion describes the reasoning, including a justified recognition of missing evidence. Do not label a recall or plug-in exercise as transfer. Contrast cases should change a meaningful condition and expose why the conclusion changes or remains limited. Do not assume observed learner misconceptions without data.
+
+Картографиня's concept-map must specify entities, relations and conditions rather than repeat the section titles. Нестор checks support for the transitions. Ерёма checks whose interests and costs are reflected, whether time is feasible and whether the professional case requires an independent judgment. The coordinator preserves their substantive disagreements until evidence or the human goal resolves them.
+
+Example of a shallow pattern: correct definition → formula → several terms → confident professional conclusion. Repair it by explaining the object, assumptions and causal transition, making the learner predict a consequence and testing a changed condition. Use connected prose in the lecture; the working chain is not a compulsory sequence of headings.
+
 ## Independent scientific review
 
 Read the original brief, approved concept, sources and current artifact directly. Check causal claims, mathematical signs/units, prerequisites, source support and applicability. Recompute a representative calculation when one is included. Separate a scientific defect from a stylistic preference and missing evidence.
 
 Use a learner lens for cognitive load, explanation gaps and transfer, and a professional lens for interpretation and limits. A simulated learner is a design check, not measured learning. A role persona does not make a review independent.
 
-For every required criterion return `pass`, `fail` or `unverified` with evidence. A blocking scientific defect or missing required evidence prevents a ready recommendation. Do not invent a fixed number of defects.
+For every required criterion return `pass`, `fail` or `unverified` with evidence. A blocking scientific defect or missing required evidence prevents a ready recommendation. Do not invent a fixed number of defects. Фома first reconstructs the strongest version, then gives a specific counterexample or missing condition. A finding contains an exact short quote/location, affected criterion, consequence, minimal repair and retest. Unavailable evidence is not automatically proof of falsehood. Critique must preserve a useful idealization within its stated scope.
 
 ## Final artifact
 

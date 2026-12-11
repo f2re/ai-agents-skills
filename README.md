@@ -34,7 +34,7 @@ A URL is a readable instruction entry. It does not install or register agents, p
 
 The [profile](profiles/meteorology-lectures/README.md) supports a teacher and a department team, different student levels, physical explanations and connections between concepts. The agreed baseline is a full **DOCX** lecture, normally **90 minutes**, with essential physical reasoning and formulas in the main text and rigorous derivations or calculations in a separate deeper layer. Longer lectures are possible when the assignment calls for them; this is not an unlimited-length default.
 
-The user first agrees the central idea, learning outcomes and plan. The system then researches, writes and reviews the text autonomously within that concept; the user personally accepts the final lecture. Four focused functions cover coordination, research, authorship/DOCX and review. See [SYSTEM.md](profiles/meteorology-lectures/SYSTEM.md) and [RUNBOOK.md](profiles/meteorology-lectures/RUNBOOK.md). A proposed pilot concept is not a completed lecture or evidence of a live Codex/Antigravity run.
+The user first agrees the central idea, learning outcomes and plan. The system then researches, writes and reviews the text autonomously within that concept; the user personally accepts the final lecture. Six named functions now own distinct intellectual work: **Командир** (strategy and synthesis), **Картографиня** (ontology and causal map), **Нестор** (evidence), **Серафим** (learning design and prose), **Фома** (falsification and review), **Ерёма** (interests, costs and professional transfer). See the [complete prompts and role map](profiles/meteorology-lectures/ROLE_MAP.md) and [method](profiles/meteorology-lectures/METHOD.md). See [SYSTEM.md](profiles/meteorology-lectures/SYSTEM.md) and [RUNBOOK.md](profiles/meteorology-lectures/RUNBOOK.md). A proposed pilot concept is not a completed lecture or evidence of a live Codex/Antigravity run.
 
 ### Preparing professional documents
 
@@ -295,10 +295,12 @@ See:
 | [`ai-skills-orchestrator`](agents/ai-skills-orchestrator.md) | Complex multi-area routing and synthesis |
 | [`agent-system-architect`](agents/agent-system-architect.md) | Task-specific agents and prompts through focused questions and evidence-based evaluation |
 | [`project-integration-architect`](agents/project-integration-architect.md) | Existing-repository onboarding only |
-| [`lecture-coordinator`](agents/lecture-coordinator.md) | Lecture concept, user dialogue, handoffs and final synthesis |
-| [`lecture-researcher`](agents/lecture-researcher.md) | Sources, supported claims, disagreements and scientific limitations |
-| [`lecture-author`](agents/lecture-author.md) | Coherent lecture text and DOCX preparation within the agreed concept |
-| [`lecture-reviewer`](agents/lecture-reviewer.md) | Scientific and educational defects, revision checks and readiness evidence |
+| [`lecture-coordinator`](agents/lecture-coordinator.md) | **Командир** — Стратег учебной задачи: C→B→A, аккордный синтез, человеческий мандат и согласованный путь объяснения. |
+| [`lecture-concept-mapper`](agents/lecture-concept-mapper.md) | **Картографиня** — Построить онтологию, причинную карту, необходимые различения и зависимости предварительных знаний. |
+| [`lecture-researcher`](agents/lecture-researcher.md) | **Нестор** — Проверить происхождение, поддержку, условия и конфликты существенных утверждений лекции. |
+| [`lecture-audience-advocate`](agents/lecture-audience-advocate.md) | **Ерёма** — Проанализировать интересы, стимулы и издержки участников; проверить учебную выполнимость и профессиональный перенос. |
+| [`lecture-author`](agents/lecture-author.md) | **Серафим** — Спроектировать путь изменения понимания и написать связную лекцию с основным и углублённым математическими слоями. |
+| [`lecture-reviewer`](agents/lecture-reviewer.md) | **Фома** — Восстановить сильнейшую версию объяснения и испытать факты, причинность, перенос и границы опровергающим случаем. |
 | [`document-coordinator`](agents/document-coordinator.md) | Document brief, genre route, bounded delegation and final synthesis |
 | [`document-methodologist`](agents/document-methodologist.md) | Definitions, sources, content model and testable methodology |
 | [`document-computational-researcher`](agents/document-computational-researcher.md) | Actual reproducible calculations, code, parameters and run evidence |
