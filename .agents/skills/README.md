@@ -26,6 +26,8 @@ These share [professional-document contracts](../../profiles/professional-docume
 - [`create-lecture`](create-lecture/SKILL.md) — prepare or revise lecture content: use the brief, agree the concept where required, research, write, review and deliver.
 - [`meteorology-lecture`](meteorology-lecture/SKILL.md) — meteorological education overlay: physical mechanisms, scientific evidence, mathematical depth and the [lecture profile](../../profiles/meteorology-lectures/README.md).
 
+The six named lecture functions and complete prompts are indexed in [ROLE_MAP](../../profiles/meteorology-lectures/ROLE_MAP.md): Командир, Картографиня, Нестор, Серафим, Фома and Ерёма. The coordinator selects only the outputs needed; causal mapping, teaching design and interests/application analysis have explicit owners.
+
 Producing a lecture selects this workflow; designing the agents that will produce lectures selects `build-agent-system`. A weather article or a DOCX file alone does not select lecture or UI skills. The meteorology profile requires user agreement on the concept before full drafting and personal final acceptance; its baseline is a 90-minute DOCX lecture with main and deeper mathematical layers.
 
 ## Document automation / Docomator

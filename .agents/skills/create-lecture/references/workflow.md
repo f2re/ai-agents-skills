@@ -7,7 +7,12 @@ Use a lecture workspace in the target project, for example `lectures/<slug>/`; p
 | brief.json | User choices, defaults, scope, decision owner |
 | CONCEPT.md | Concrete concept, goals and plan for approval |
 | concept-approval.json | Actual approval reference and concept SHA256 |
-| sources.json | Source access and claim support |
+| concept-map.md | Картографиня: entities, causal links, conditions, prerequisite distinctions |
+| synthesis.md | Командир: C → B → A, perspective conflict, stronger question, reverse check |
+| sources.json | Нестор: source access and claim support |
+| research-note.md | Нестор: supported mechanism, contradictions and unknowns |
+| application-audit.md | Ерёма: interests, costs, feasibility, contrast case and response rubric |
+| teaching-design.md | Серафим: goal, mechanism, learner action, criterion, repair and time |
 | lecture.md | Editable full prose after approval |
 | lecture.docx | Requested Word deliverable |
 | review.json | Findings, criteria and exact artifact hashes |
@@ -23,9 +28,19 @@ A source or tool dependency can produce `blocked`. A concrete review defect prod
 
 Concept approval is an observed human decision. Record the decision owner, actual evidence reference, time when known, and SHA256 of the exact approved concept. If the concept changes, obtain the relevant new decision. A receipt is a local provenance record, not identity verification. Reviewer acceptance is a recommendation, not human acceptance.
 
+## Intellectual dependencies and ownership
+
+Командир first fixes brief, desired learner action and research questions. Картографиня, Нестор and Ерёма can prepare bounded initial outputs in parallel from these inputs; they label open assumptions and exchange corrections through the coordinator. The coordinator synthesizes the concept and obtains the applicable human decision. Серафим then receives stable versions and builds teaching-design plus prose. Фома reviews the actual stage/artifact; Ерёма revisits the completed text for feasibility, interests and application.
+
+The spec's depends_on graph represents the first pass. Later exchanges and repair cycles are explicit workflow transitions, not circular static dependencies. A partial concept review does not require a final DOCX. State each criterion's applicability to the current stage; missing final-only evidence does not invalidate a preliminary concept.
+
+One owner per output. The coordinator alone integrates concept and state. Researcher does not edit the author's text, author does not edit the critic's verdict. For a small task functions may be combined, with actual execution mode recorded. Six roles do not require six concurrent processes.
+
 ## Handoff contract
 
 A delegated task contains: task_id; role; requirement IDs; input paths and SHA256 values; scope; permitted tools and writes; outputs; decision owner; real approval reference when required; expected status; unresolved questions. Fill every field from actual inputs rather than copying example placeholders.
+
+Include the intellectual payload, not only hashes: the claim/mechanism, necessary distinction, conditions, evidence, open question and the downstream learning action affected. For authoring, give the causal map and application rubric as well as sources.
 
 The receiver verifies that the referenced versions exist and meet dependencies. It reports `submitted` or `blocked`, artifact paths/hashes, evidence, tests actually performed and open questions. It does not approve its own output.
 
