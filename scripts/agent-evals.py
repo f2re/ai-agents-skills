@@ -95,8 +95,8 @@ def load_suite(root):
     require(len(ids) == len(set(ids)) and all(isinstance(i, str) and i for i in ids), "Duplicate or invalid case IDs")
     found = inventory(root)
     counted = Counter(c.get("role_id") for c in cases if c.get("role_id"))
-    require(set(counted) == set(found["roles"]) and all(n == 1 for n in counted.values()),
-            "Every canonical role needs exactly one fresh-context case: " + str(sorted(set(found["roles"]) ^ set(counted))))
+    require(set(counted) == set(found["roles"]),
+            "Every canonical role needs at least one fresh-context case: " + str(sorted(set(found["roles"]) ^ set(counted))))
     covered_skills = set()
     for case in cases:
         task = relative_file(root, case["task_path"])

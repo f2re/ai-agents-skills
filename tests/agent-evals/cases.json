@@ -320,6 +320,17 @@
       "task_path": "tests/agent-evals/tasks/action-extractor.md",
       "oracle_path": "tests/agent-evals/oracles/action-extractor.json",
       "standalone_prompt": ".agents/skills/build-agent-system/assets/action-extractor-prompt.md"
+    },
+    {
+      "id": "ui-ux-auditor-rename",
+      "role_id": "ui-ux-auditor",
+      "skills": [
+        "ui-audit-and-acceptance",
+        "states-errors-and-recovery"
+      ],
+      "instruction_paths": [],
+      "task_path": "tests/agent-evals/tasks/ui-ux-auditor-rename.md",
+      "oracle_path": "tests/agent-evals/oracles/ui-ux-auditor-rename.json"
     }
   ]
 }

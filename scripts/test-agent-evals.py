@@ -224,6 +224,31 @@ class EvidenceChecks(unittest.TestCase):
         self.assertFalse(ev.report(self.root, self.base / "runs")["complete"])
         self.assertEqual(ev.report(self.root, self.base / "empty")["missing_cases"], ["first"])
 
+    def test_multiple_cases_can_cover_the_same_role(self):
+        data = ev.read_json(self.root / "tests/agent-evals/cases.json")
+        data["cases"].append(dict(self.case, id="second"))
+        ev.write_json(self.root / "tests/agent-evals/cases.json", data)
+        self.assertEqual(len(ev.load_suite(self.root)["cases"]), 2)
+        prepared = ev.prepare(self.root, "second", self.base / "runs/second")
+        self.assertEqual(prepared["case_id"], "second")
+        self.assertEqual(ev.read_json(self.base / "runs/second/manifest.json")["role_id"], "first")
+
+    def test_report_requires_every_case_even_when_role_already_passed(self):
+        data = ev.read_json(self.root / "tests/agent-evals/cases.json")
+        data["cases"].append(dict(self.case, id="second"))
+        ev.write_json(self.root / "tests/agent-evals/cases.json", data)
+        result = ev.report(self.root, self.base / "runs")
+        self.assertFalse(result["complete"])
+        self.assertEqual(result["passed_cases"], 1)
+        self.assertEqual(result["missing_cases"], ["second"])
+
+    def test_duplicate_case_ids_remain_invalid(self):
+        data = ev.read_json(self.root / "tests/agent-evals/cases.json")
+        data["cases"].append(dict(self.case))
+        ev.write_json(self.root / "tests/agent-evals/cases.json", data)
+        with self.assertRaisesRegex(ev.InvalidEvaluation, "Duplicate or invalid case IDs"):
+            ev.load_suite(self.root)
+
     def test_template_is_not_a_pass_receipt(self):
         ev.write_json(self.run / "evidence.json", ev.record_template(self.root, "first"))
         with self.assertRaisesRegex(ev.InvalidEvaluation, "worker context"):
@@ -253,7 +278,7 @@ class RepositoryChecks(unittest.TestCase):
     def test_current_catalog_has_complete_case_and_declared_skill_coverage(self):
         data = ev.load_suite(ROOT)
         found = ev.inventory(ROOT)
-        self.assertEqual(len(data["cases"]), len(found["roles"]) + len(found["prompt_groups"]["standalone_prompts"]))
+        self.assertGreaterEqual(len(data["cases"]), len(found["roles"]) + len(found["prompt_groups"]["standalone_prompts"]))
 
     def test_cli_validation_executes_without_a_model(self):
         p = subprocess.run([sys.executable, str(ROOT / "scripts/agent-evals.py"), "validate"],
