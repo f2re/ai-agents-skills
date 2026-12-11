@@ -29,13 +29,18 @@ class ContractChecks(unittest.TestCase):
         self.root = Path(self.temp.name)
         for name, body in {"prompt.md": "Extract the supplied value; never invent it.",
                            "SYSTEM.md": "A manual extraction workflow.",
-                           "RUNBOOK.md": "Paste the prompt and input into a chat."}.items():
+                           "RUNBOOK.md": "Paste the prompt and input into a chat.",
+                           "SUBJECT_MODEL.md": "The source contains a value or conflicting representations. Extraction preserves the value; absent evidence yields unknown, not a guessed value."}.items():
             (self.root / name).write_text(body, encoding="utf-8")
         self.spec = json.loads((SKILL / "assets/system-spec.template.json").read_text())
         self.spec.update({
             "system_id": "extract-value", "readiness": "designed",
             "objective": "Extract a supplied value", "audience": "Analyst",
             "inputs": ["User-provided text"], "outputs": ["One value or explicit unknown"],
+            "ontology": {"artifact": "SUBJECT_MODEL.md", "owner_role": "extractor",
+                         "version_policy": "Version with source and extraction rules",
+                         "acceptance_criteria": ["Distinguish source values, absent values and contradictory representations"],
+                         "revision_triggers": ["A new representation changes the meaning of the extracted value"]},
             "requirements": [{"id": "R1", "description": "Do not invent absent data", "required": True}],
             "roles": [{"id": "extractor", "function": "Extract", "inputs": ["text"],
                        "outputs": ["value"], "tools": [], "permissions": ["read supplied text"],
@@ -106,7 +111,7 @@ class ContractChecks(unittest.TestCase):
         self.spec["implementation_files"] = ["RUNBOOK.md"]
         digest = validator.contract_digest(self.spec)
         hashes = {name: hashlib.sha256((self.root / name).read_bytes()).hexdigest()
-                  for name in ("prompt.md", "SYSTEM.md", "RUNBOOK.md")}
+                  for name in ("prompt.md", "SYSTEM.md", "RUNBOOK.md", "SUBJECT_MODEL.md")}
         (self.root / "evidence.txt").write_text("Synthetic test fixture; not a model execution.")
         self.spec["results"] = [{"evaluation_id": case["id"], "status": "pass",
                                   "evidence_file": "evidence.txt", "spec_version": self.spec["spec_version"],
@@ -114,6 +119,43 @@ class ContractChecks(unittest.TestCase):
                                  for case in self.spec["evaluations"]]
 
     def test_ready_manual_contract(self):
+        self.assertEqual(len(self.check()), 64)
+
+    def test_ontology_requires_known_owner_and_revision_rules(self):
+        for key, value, message in (("owner_role", "missing", "unknown role"),
+                                    ("revision_triggers", [], "revision_triggers"),
+                                    ("acceptance_criteria", [], "acceptance_criteria")):
+            with self.subTest(key=key):
+                candidate = copy.deepcopy(self.spec)
+                candidate["ontology"][key] = value
+                with self.assertRaisesRegex(validator.InvalidSpec, message):
+                    self.check(candidate)
+
+    def test_ontology_requires_separate_nonempty_artifact(self):
+        for value, message in (("absent.md", "missing file"),
+                               ("../outside.md", "stay inside"),
+                               ("system-spec.json", "separate subject model")):
+            with self.subTest(value=value):
+                (self.root / "system-spec.json").write_text("{}")
+                candidate = copy.deepcopy(self.spec)
+                candidate["ontology"]["artifact"] = value
+                with self.assertRaisesRegex(validator.InvalidSpec, message):
+                    self.check(candidate)
+        (self.root / "SUBJECT_MODEL.md").write_text("  \n")
+        with self.assertRaisesRegex(validator.InvalidSpec, "subject model is empty"):
+            self.check()
+
+    def test_ontology_change_invalidates_recorded_evidence(self):
+        self.attach_results()
+        (self.root / "SUBJECT_MODEL.md").write_text("Changed object boundary")
+        with self.assertRaisesRegex(validator.InvalidSpec, "stale artifact hash: SUBJECT_MODEL"):
+            self.check()
+
+    def test_two_lenses_are_valid_multi_lens(self):
+        self.spec["analysis_frame"]["mode"] = "multi_lens"
+        self.spec["analysis_frame"]["lenses"].append({"id": "representation",
+            "standpoint": "source format", "question": "Are the two values the same object?",
+            "expected_output": "Representation distinction"})
         self.assertEqual(len(self.check()), 64)
 
     def test_complete_requires_human_decision_owner(self):
@@ -166,8 +208,16 @@ class ContractChecks(unittest.TestCase):
 
     def test_legacy_schema_cannot_claim_ready(self):
         self.spec["schema_version"] = 1
-        with self.assertRaisesRegex(validator.InvalidSpec, "complete contracts require schema_version 2"):
+        with self.assertRaisesRegex(validator.InvalidSpec, "complete contracts require schema_version 3"):
             self.check()
+
+    def test_v2_requires_ontology_migration_before_ready(self):
+        self.spec["schema_version"] = 2
+        self.spec.pop("ontology")
+        with self.assertRaisesRegex(validator.InvalidSpec, "complete contracts require schema_version 3"):
+            self.check()
+        self.spec["readiness"] = "draft"
+        validator.validate(self.spec, self.root)
 
     def test_template_is_draft_not_ready(self):
         template = json.loads((SKILL / "assets/system-spec.template.json").read_text())

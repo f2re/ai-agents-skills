@@ -7,6 +7,8 @@ description: Reconstruct the real design and interaction contract of an existing
 
 Use before auditing or changing an existing product surface.
 
+Receive the human principal, output audience, decision owner and audit/edit scope from the assignment or existing mandate. Do not infer these people or permissions from a screenshot. Carry them into the intent ledger only as needed for the decision; an unknown that matters remains explicit.
+
 ## Evidence order
 
 Inspect in this order:

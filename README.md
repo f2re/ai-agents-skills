@@ -385,8 +385,11 @@ Run locally:
 
 ```bash
 python3 scripts/task_catalog.py validate --check-index
+python3 scripts/sync-lecture-agents.py --check
+python3 scripts/sync-role-agents.py --check
 python3 scripts/sync-native-agents.py --check
 python3 scripts/test-task-routing.py
+python3 scripts/test-role-agents.py
 python3 scripts/test-native-agents.py
 bash scripts/validate-skills.sh
 python3 scripts/validate-agent-system-builder.py
@@ -396,6 +399,8 @@ bash scripts/validate-package.sh
 ```
 
 Task catalog and adapter checks establish structural consistency; they do not establish live IDE execution, scientific correctness or learning outcomes. See [how to extend the task catalog](docs/task-routing.md#adding-a-task-family).
+
+The [assignment contract](agents/contracts/task-assignment.md) binds each selected named role to actual people, object versions, authority and a unique result. Non-lecture adapters embed their full canonical role through `sync-role-agents.py`; lecture adapters retain their own generator. Subject models in schema v3, [meteorological product identity](profiles/meteo-workstation/PRODUCT_CONTRACT.md) and [Kafedra authority transitions](profiles/kafedra-planner/AUTHORITY_TRANSITIONS.md) keep the subject meaning explicit across those handoffs.
 
 ## Research
 

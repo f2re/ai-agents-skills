@@ -7,6 +7,8 @@ description: Perform evidence-based UI/UX acceptance across hierarchy, flow, con
 
 This is the final quality gate for substantial UI work and a standalone read-only audit skill.
 
+In audit-only mode return evidence and recommendations without edits. Apply corrections only inside the already assigned edit scope; do not ask again for permissions already granted. Bind findings and acceptance to the exact artifact/implementation version. Changed semantics invalidate the affected prior review.
+
 ## Audit sequence
 
 ### 1. Evidence and tasks
@@ -113,7 +115,7 @@ Verify as applicable:
 
 #### Meteorology
 
-When relevant, verify valid time, run/cycle/lead, observed/forecast boundary (`Факт | Прогноз`), source/model provenance, unit, freshness, uncertainty, missing-data gaps, extrema-preserving plot LOD and compatible grid boundaries (see `profiles/meteo-workstation/ANTI_PATTERN_FLOW.md`).
+When relevant, verify valid time, run/cycle/lead, observed/forecast boundary (`Факт | Прогноз`), source/model provenance, unit, freshness, uncertainty, missing-data gaps, extrema-preserving plot LOD and compatible grid boundaries (see `profiles/meteo-workstation/ANTI_PATTERN_FLOW.md`). Apply [PRODUCT_CONTRACT.md](../../../profiles/meteo-workstation/PRODUCT_CONTRACT.md) to temporal/statistical/vertical/spatial support and separate requested/rendered identity. Resolve actual domain review; missing required physical evidence stays `unverified`.
 
 ### 9. Stack and offline reality
 
@@ -195,7 +197,7 @@ Report one row per root cause:
 For a control-fragmentation root cause, include a compact before/after interaction summary: visible controls, user decisions/clicks, semantic axes preserved, controls eliminated/derived/disclosed.
 
 Then provide:
-- top 3 improvements by leverage;
+- up to three evidence-backed improvements by impact; zero findings is a valid result;
 - control-recomposition status for affected primary flows;
 - document/domain invariant status when applicable;
 - anti-slop regression status when applicable;
@@ -205,6 +207,8 @@ Then provide:
 ## Approval rule
 
 Do not approve because screenshots look polished. Primary flows, control decomposition, async states, keyboard/reflow behavior, domain boundaries and applicable Design Direction invariants must be exercised or explicitly marked unverified.
+
+Numeric durations, identification times, dimensions and other defaults are targets until measured on the named version/scenario. Keep severity (`P0`–`P3`, or an explicit project mapping) separate from evidence confidence (`HIGH`/`MEDIUM`/`LOW`). Never invent defects or measured performance to fill a report format.
 
 ## Patterns
 

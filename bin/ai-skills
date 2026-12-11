@@ -465,6 +465,7 @@ cmd_doctor(){
   bash -n "$ROOT/install.sh" "$ROOT/bin/ai-skills"
   python3 "$ROOT/scripts/task_catalog.py" validate --check-index
   python3 "$ROOT/scripts/sync-lecture-agents.py" --check
+  python3 "$ROOT/scripts/sync-role-agents.py" --check
   python3 "$ROOT/scripts/sync-native-agents.py" --check
   local failed=0 skill agent path
   for skill in \

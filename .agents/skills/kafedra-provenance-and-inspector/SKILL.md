@@ -43,6 +43,8 @@ A manual correction creates/updates the working fact. Preserve:
 
 Do not overwrite the only stored extracted value with corrected text.
 
+When two source versions conflict, preserve both assertions and their status. Identify the project rule or human decision owner that determines which is effective; upload order or extraction confidence alone cannot resolve authority. Use [AUTHORITY_TRANSITIONS.md](../../../profiles/kafedra-planner/AUTHORITY_TRANSITIONS.md), and keep the affected working correction and its reason distinct from immutable evidence.
+
 ## Projection links
 
 Calendar, search, report, plan/fact and review representations link to the authoritative object. If the user edits from a projection context, the operation must still update the authoritative object first and then refresh projections.

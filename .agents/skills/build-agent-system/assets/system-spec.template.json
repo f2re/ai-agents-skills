@@ -1,7 +1,7 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "system_id": "",
-  "spec_version": "0.2",
+  "spec_version": "0.3",
   "readiness": "draft",
   "objective": "",
   "audience": "",
@@ -51,6 +51,13 @@
     "second_order_effects": false,
     "synthesis_rule": ""
   },
+  "ontology": {
+    "artifact": "",
+    "owner_role": "",
+    "version_policy": "",
+    "acceptance_criteria": [],
+    "revision_triggers": []
+  },
   "inputs": [],
   "outputs": [],
   "invariants": [],
@@ -77,5 +84,5 @@
   "evaluations": [],
   "results": [],
   "deployment_evidence": "",
-  "next_action": "Fill the human contract, mandate, worldview, analysis frame and role charters from real answers."
+  "next_action": "Fill the human contract, mandate, ontology, analysis frame and role charters from real answers."
 }

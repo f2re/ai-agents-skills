@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "template_kind": "document-brief",
   "is_template": true,
   "usage": "Создайте рабочую копию. Заполните известные поля, неизвестные оставьте null или unknown. После назначения document_id установите is_template=false; это не означает готовность документа.",
@@ -14,7 +14,14 @@
     "requester": null,
     "operator": null,
     "decision_owner": null,
-    "escalation_target": null
+    "escalation_target": null,
+    "output_audience": null,
+    "acceptance_owner": null,
+    "beneficiaries": [],
+    "affected_parties": [],
+    "conflicts_of_interest_or_goals": [],
+    "consequences_of_error": null,
+    "decision_mandate_reference": null
   },
   "purpose": {
     "problem": null,
@@ -50,13 +57,29 @@
       "applicability": null,
       "process_owner": null,
       "mandatory_basis": null,
-      "exception_and_recovery_policy": null
+      "exception_and_recovery_policy": null,
+      "terminal_decision_owner": null,
+      "authority_transfer_reference": null
     },
     "textbook": {
       "learning_outcomes": [],
       "prerequisites": [],
       "transfer_task": null,
-      "learning_assessment_method": null
+      "learning_assessment_method": null,
+      "outcome_record_fields": [
+        "outcome_id",
+        "observable_action",
+        "prerequisites",
+        "concepts_and_relations",
+        "misconception",
+        "explanation",
+        "worked_example",
+        "independent_task",
+        "changed_substantive_condition",
+        "understanding_criterion"
+      ],
+      "subject_review_status": "unverified",
+      "learning_review_status": "unverified"
     },
     "research_article": {
       "research_kind": "unknown",
@@ -96,7 +119,10 @@
     "matrix_reference": null,
     "reviewer": null,
     "required_checks": [],
-    "human_release_decision": "unknown"
+    "human_release_decision": "unknown",
+    "review_reference": null,
+    "subject_review_reference": null,
+    "learning_review_reference": null
   },
   "value_conventions": {
     "genre": [
@@ -134,6 +160,16 @@
       "methods",
       "unknown"
     ],
-    "profile_selection": "Предметные и журнальные профили выбираются явно по задаче; отсутствие выбора не включает профиль по умолчанию."
+    "profile_selection": "Предметные и журнальные профили выбираются явно по задаче; отсутствие выбора не включает профиль по умолчанию.",
+    "human_roles": "Один человек может совмещать функции. Известный мандат сохраняется; имена, мотивы и полномочия не выдумываются. Дополнительное согласование требуется только за пределами поручения.",
+    "review_tracks": "Для textbook subject_review и learning_review оцениваются раздельно. Для других жанров learning_review допускает not_applicable с основанием; пустые записи не означают pass."
+  },
+  "subject_model": {
+    "artifact_reference": null,
+    "model_id": null,
+    "revision": null,
+    "sha256": null,
+    "owner_role": "document-methodologist",
+    "review_status": "unverified"
   }
 }

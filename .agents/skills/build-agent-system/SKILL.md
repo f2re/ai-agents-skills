@@ -1,6 +1,6 @@
 ---
 name: build-agent-system
-description: Design, build and evaluate task-specific agents, agent teams and prompts through an adaptive interview. Use when a user gives this repository URL plus a task, asks to create or improve an agent system, requests prompt engineering or says «помоги сделать систему агентов», «создай агента», «разработай промпт». Reuse evidence-qualified cases and anti-patterns; deliver usable instructions and available implementation, not only an architecture sketch.
+description: Design, build and evaluate task-specific agents, agent teams and prompts through an adaptive interview. Use when the requested result is creating or improving an agent system, an agent or a prompt, including «помоги сделать систему агентов», «создай агента», «разработай промпт». A repository URL supplies instructions but does not select this workflow; route requests for a lecture, article or other product through TASKS.md. Reuse evidence-qualified cases and anti-patterns; deliver usable instructions and available implementation.
 ---
 
 # Build an Agent System
@@ -18,6 +18,7 @@ Own the path from the user's task to a usable first scenario and honest acceptan
 | [evaluation.md](references/evaluation.md) | Planning trials, reviewing a version or fixing a failure. |
 | [sources.md](references/sources.md) | Checking provenance or explaining limitations. |
 | [system-spec.template.json](assets/system-spec.template.json) | Creating the machine-readable system contract. |
+| [subject-model.template.md](assets/subject-model.template.md) | Recording the task's objects, relations, evidence and revision conditions before role design. |
 | [action-extractor-prompt.md](assets/action-extractor-prompt.md) and [its demonstration](assets/action-extractor-example.md) | A concrete single-prompt case, with observed construction and explicit evaluation limits. |
 | [validate_spec.py](scripts/validate_spec.py) | Checking contract consistency and local artifact references. |
 
@@ -49,7 +50,10 @@ Use [methodology.md](references/methodology.md) and [agency-and-values.md](refer
 - A sequential workflow for dependent stages.
 - Parallel agents only for independent, meaningful outputs.
 - A reviewer when error cost or acceptance complexity warrants one.
-- Chord questioning for a framing problem with interacting constraints: select 2–5 substantive lenses, connect them, synthesize one question, reverse-check and propose a falsifiable next step.
+- `multi_lens` or `adversarial_review` for 2–5 useful perspectives; two real perspectives do not need a fictitious third role.
+- Chord questioning for a framing problem with interacting constraints: select 3–5 substantive lenses, connect them, synthesize one question, reverse-check and propose a falsifiable next step.
+
+Record a separate subject model using [subject-model.template.md](assets/subject-model.template.md): objects and representations, relations, important states, sources of truth, unknowns and a counterexample that changes a decision. In schema v3, `ontology` binds its artifact, owning role, version policy, acceptance criteria and revision triggers. A bounded operation may use one paragraph; a list of terms without relations is insufficient. The model is a handoff to role design and review, separate from the task checklist or editorial change log.
 
 For each role, define its unique function, assigned perspective and normative worldview lens, accountability target, reporting line, decision rights, autonomy level, escalation conditions and persona. Explain what would be lost if removed. Distinguish role simulation in one chat from independent agent contexts. Separate function, perspective, authority and voice: a persona never grants permissions. Model selection, permissions and hard spending limits belong to the runtime. Preserve the user's model policy; never attest execution from an agent's self-description.
 
@@ -93,7 +97,7 @@ Save continuation state. Record new cases from actual evidence within authorized
 
 ## Patterns
 
-- URL + task → read entry → reuse known answers → next consequential questions.
+- Requested agent/prompt design → read entry → reuse known answers → next consequential questions; URL alone does not select the builder.
 - One dialogue owner, small question blocks, stateful continuation.
 - Human principal, mandate, values and accountability before persona wording.
 - Goal-first planning within hard constraints; explicit stop and escalation conditions.

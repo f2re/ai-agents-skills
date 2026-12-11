@@ -21,6 +21,8 @@ Also record:
 - latency class;
 - context that must remain stable.
 
+Pass this as a versioned interaction/state contract to the implementer and reviewer: name the authoritative object, state owner, exact commit event, request/applicability revision and rollback/recovery result. A visual acknowledgement or successful animation is not the domain commit. Keep existing project permissions and one-writer ownership attached to the handoff.
+
 ## Immediate acknowledgement
 
 The UI must react within the next frame or effectively immediately after input even if data will take seconds. Examples:

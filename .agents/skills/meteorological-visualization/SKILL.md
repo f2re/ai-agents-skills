@@ -9,6 +9,8 @@ Scientific correctness and quick interpretation outrank decoration.
 
 ## Data identity
 
+Use [the product contract](../../../profiles/meteo-workstation/PRODUCT_CONTRACT.md) when identity or comparisons change. Record temporal support/statistical operator, vertical reference, spatial support, transformations and quality masks as applicable. Return `compatible`, `transformation_required`, `incompatible` or `unknown` for the named operation; matching units, grid and end time alone do not establish comparability.
+
 Every plot makes clear:
 - parameter name;
 - unit;

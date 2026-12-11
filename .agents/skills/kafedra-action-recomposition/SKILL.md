@@ -72,6 +72,8 @@ Put source excerpt + candidate + correction action together. Do not require navi
 
 Archive, restore, completion, return-to-work, ACL/role and destructive-like operations are not adaptive shortcuts. Their placement is stable and consequences are explicit. Confirmation is justified when consequence is non-obvious or difficult to reverse, not as a universal ritual.
 
+Bind each authority-sensitive control to the actual actor, object state/version and permitted effect in [AUTHORITY_TRANSITIONS.md](../../../profiles/kafedra-planner/AUTHORITY_TRANSITIONS.md). Removing redundant controls must preserve this domain operation and its commit boundary.
+
 ## Bulk actions
 
 Bulk mode appears only after explicit selection. Keep selection count and scope visible. Do not replace the normal row interaction with permanently visible bulk controls.

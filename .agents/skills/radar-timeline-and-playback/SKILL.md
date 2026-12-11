@@ -49,7 +49,7 @@ Never display anonymous dots whose times cannot be determined.
 
 ## Frame states
 
-Represent distinct states:
+Represent the following combinations without treating them as mutually exclusive:
 - loaded/cached;
 - selected-loaded;
 - requested/loading;
@@ -60,6 +60,8 @@ Represent distinct states:
 - forecast/nowcast if sequence crosses observed boundary.
 
 Color alone is insufficient. Shape, stroke, icon or text/tooltip must disambiguate states.
+
+Keep selection/preview, availability, request, rendered identity, freshness and provenance as independent axes under [PRODUCT_CONTRACT.md](../../../profiles/meteo-workstation/PRODUCT_CONTRACT.md). For example a selected nowcast can be pending while an old observation remains rendered. The old frame retains its own exact label; it never acquires the requested timestamp before replacement.
 
 ## Loading behavior
 

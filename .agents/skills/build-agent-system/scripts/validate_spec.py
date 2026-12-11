@@ -141,8 +141,8 @@ def contract_digest(spec):
 def validate(spec, root, ready=False, spec_path=None):
     spec_path = (spec_path or root / "system-spec.json").resolve()
     require(isinstance(spec, dict), "spec: expected an object")
-    require(type(spec.get("schema_version")) is int and spec["schema_version"] in (1, 2),
-            "schema_version: expected integer 1 or 2")
+    require(type(spec.get("schema_version")) is int and spec["schema_version"] in (1, 2, 3),
+            "schema_version: expected integer 1, 2 or 3")
     states = ("draft", "designed", "implemented", "tested", "deployed")
     readiness = spec.get("readiness")
     require(readiness in states, "readiness: unknown state")
@@ -150,8 +150,8 @@ def validate(spec, root, ready=False, spec_path=None):
         require(readiness != "draft", "--ready: draft is not a ready contract")
     complete = ready or readiness != "draft"
     if complete:
-        require(spec["schema_version"] == 2, "complete contracts require schema_version 2; migrate the human contract and role charters")
-    if spec["schema_version"] == 2:
+        require(spec["schema_version"] == 3, "complete contracts require schema_version 3; migrate the human contract, role charters and ontology artifact")
+    if spec["schema_version"] >= 2:
         validate_v2_contract(spec, complete)
     text(spec.get("spec_version"), "spec_version")
     text(spec.get("next_action"), "next_action")
@@ -208,15 +208,31 @@ def validate(spec, root, ready=False, spec_path=None):
     roles = records(spec, "roles")
     role_ids = identifiers(roles, "roles")
     analysis_lens_ids = ({lens["id"] for lens in spec["analysis_frame"]["lenses"]}
-                         if spec["schema_version"] == 2 else set())
+                         if spec["schema_version"] >= 2 else set())
     dependencies = {}
     checked_paths = set()
+    if spec["schema_version"] >= 3:
+        ontology = spec.get("ontology")
+        require(isinstance(ontology, dict), "ontology: expected an object")
+        for key in ("artifact", "owner_role", "version_policy"):
+            require(isinstance(ontology.get(key), str), f"ontology.{key}: expected a string")
+            if complete:
+                text(ontology[key], f"ontology.{key}")
+        for key in ("acceptance_criteria", "revision_triggers"):
+            strings(ontology.get(key), f"ontology.{key}", nonempty=complete)
+        if ontology["owner_role"]:
+            require(ontology["owner_role"] in role_ids, "ontology.owner_role: unknown role")
+        if ontology["artifact"]:
+            model = local_file(root, ontology["artifact"])
+            require(model.resolve() != spec_path, "ontology.artifact: use a separate subject model, not the system spec")
+            require(bool(model.read_bytes().strip()), "ontology.artifact: subject model is empty")
+            checked_paths.add(ontology["artifact"])
     for role in roles:
         for key in ("function", "done_when"):
             text(role.get(key), f"roles.{key}")
         for key in ("inputs", "outputs", "tools", "permissions", "depends_on"):
             strings(role.get(key), f"roles.{key}", nonempty=key in ("inputs", "outputs"))
-        if spec["schema_version"] == 2:
+        if spec["schema_version"] >= 2:
             charter = role.get("role_contract")
             require(isinstance(charter, dict), "role.role_contract: expected an object")
             human_targets = ("principal", "decision_owner", "operator", "requester")
@@ -256,7 +272,7 @@ def validate(spec, root, ready=False, spec_path=None):
         dependencies[role["id"]] = role["depends_on"]
         local_file(root, role.get("prompt_file"))
         checked_paths.add(role["prompt_file"])
-    if complete and spec["schema_version"] == 2:
+    if complete and spec["schema_version"] >= 2:
         human_targets = ("principal", "decision_owner", "operator", "requester")
         for role in roles:
             require(role["role_contract"]["reports_to"] in role_ids or role["role_contract"]["reports_to"] in human_targets,

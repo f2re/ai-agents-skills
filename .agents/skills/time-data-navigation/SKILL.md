@@ -18,6 +18,8 @@ Meteorological time has multiple axes. Never collapse them into one ambiguous se
 
 A user should be able to tell which one a control changes.
 
+Distinguish sampling interval from the physical quantity's temporal support and statistical operator. Follow [PRODUCT_CONTRACT.md](../../../profiles/meteo-workstation/PRODUCT_CONTRACT.md): the selected/requested term and the currently rendered field keep separate identities until a matching response is committed. Preserve the old field's own time, source and freshness while the new term is pending.
+
 ## Recommended structure
 
 Use a compact hierarchy:

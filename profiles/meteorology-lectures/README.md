@@ -34,7 +34,7 @@
 ## Документация и состояние
 
 - [SYSTEM](SYSTEM.md): архитектура, человеческие решения и критерии.
-- [system-spec.json](system-spec.json): контракт schema v2, версия 2.0.0.
+- [system-spec.json](system-spec.json): контракт schema v3, версия 2.1.0; [предметная модель системы](SUBJECT_MODEL.md) с владельцем и условиями пересмотра.
 - [RUNBOOK](RUNBOOK.md): исполнение, синхронизация и продолжение.
 - [Пилотная концепция](examples/stability-convection/CONCEPT.md): исходная версия, ожидающая решения пользователя.
 - [Оценка](evaluation/README.md): структурные проверки и содержательные испытания.

@@ -9,6 +9,8 @@ Run after material Kafedra/document-workspace implementation. This is an evidenc
 
 Return `PASS`, `REVISE` or `BLOCK` with concrete evidence and regression requirements.
 
+Read `profiles/kafedra-planner/AUTHORITY_TRANSITIONS.md` for source status, authority to change obligations, and the boundary between defaults and explicit edits. Apply the cases below when the audited flow can create obligations or edit their values; record `not applicable` with the scope reason otherwise.
+
 ## 1. Operational clarity
 
 Verify:
@@ -28,6 +30,8 @@ Verify:
 - archived/successor relationships do not rewrite historical provenance.
 
 Missing provenance access is a blocker for source-derived facts.
+
+For source-derived assignments, compare a draft and an effective source with the same extracted name and confidence. Both may be saved and extracted; only a source whose status and actor permission authorize the transition may create or change a working obligation. Matching text or high extraction confidence must not supply missing authority. Exercise the permitted automatic path as well as the exception path; do not add generic approval to already authorized deterministic work.
 
 ## 3. Intake and async behavior
 
@@ -55,6 +59,8 @@ For assignments, confirm direct completion remains possible when permitted and o
 ## 7. Adaptive UX
 
 For every changed adaptive control, verify its `safe-default / rank-only / domain-derived / never-learn` classification and precedence. Programmatic defaults must not count as user learning. Geometry/nav/action placement must remain stable.
+
+Exercise an authorized explicit edit that differs from the saved or learned default. Defaults may initialize an empty draft; they must not restore an old value over the current edit. Verify permission and version checks, preserve the draft on conflict, and reflect the new saved fact only after an actual successful commit. A projection must not become a second authority.
 
 ## 8. Responsive parity
 

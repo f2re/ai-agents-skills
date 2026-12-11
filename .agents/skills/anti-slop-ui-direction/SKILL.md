@@ -146,6 +146,8 @@ Load `references/professional-desktop-antipatterns.md` only when visual/layout d
 
 ## Design Direction Contract
 
+State a testable mechanism hypothesis: which professional decision/action the chosen surface improves, by what observable change, under which conditions, and what result would refute it. Carry the principal, audience and decision owner from the assignment. This is a hypothesis until the corresponding scenario is observed; a local edit with an established concept does not need a new macro gate.
+
 Before implementation, emit a compact internal handoff with this structure:
 
 ```text

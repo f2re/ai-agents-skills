@@ -36,6 +36,8 @@ Optional OCR/preview/LLM failure must not invalidate a source already saved.
 
 If deterministic classification/extraction can safely create or update a working object, do it without a mandatory confirmation page. The resulting object remains editable and linked to evidence.
 
+Establish the transition with [AUTHORITY_TRANSITIONS.md](../../../profiles/kafedra-planner/AUTHORITY_TRANSITIONS.md): source status/version, target object, actor/permission, allowed effect, history and recovery. Confidence in extraction is separate from authority to create an assignment or obligation. The same exact name in a draft and an effective plan may permit different effects. Preserve already authorized deterministic automation and independent safe facts; send only the unresolved transition to its decision owner.
+
 After an upload that created a plan/object, select/open **that exact result** rather than whichever active item happens to be first.
 
 ## Multi-file and partial success

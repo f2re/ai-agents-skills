@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "template_kind": "experiment-manifest",
   "is_template": true,
   "usage": "Заполните рабочую копию для одного эксперимента. records_templates описывает форму записей и не содержит данных. Переносите нужную форму в соответствующий массив только для реально назначенного объекта.",
@@ -164,6 +164,25 @@
     "unknown_values": "null означает неизвестное значение; оно не равно нулю. estimated_cost=null не означает бесплатный запуск.",
     "execution_rule": "planned не равен executed. Состояние executed требует фактического запуска и подтверждения; exit_code=0 само по себе не доказывает научную корректность.",
     "evidence_rule": "reported — результат сообщён; reproduced — повторный запуск подтверждён; verified — установленные критерии проверены по свидетельствам. Хеш подтверждает идентичность содержимого, а не истинность вывода.",
-    "secret_handling": "Не записывайте токены и пароли в команды или журналы манифеста; используйте имена переменных и безопасные ссылки на среду."
+    "secret_handling": "Не записывайте токены и пароли в команды или журналы манифеста; используйте имена переменных и безопасные ссылки на среду.",
+    "calculation_kind": [
+      "direct_calculation",
+      "implementation_check",
+      "reproduction",
+      "comparative_evaluation",
+      "unknown"
+    ],
+    "applicability": "comparison заполняется для сравнительной оценки или когда эти поля нужны заявленному выводу. Для прямого расчёта достаточно входов, единиц, арифметики, допущений и инвариантов; неприменимые поля оставьте null с основанием."
+  },
+  "calculation_kind": "unknown",
+  "subject_model_reference": null,
+  "subject_model_revision": null,
+  "claim_ids": [],
+  "direct_calculation": {
+    "input_quantities_and_units": [],
+    "formula_and_assumptions": null,
+    "arithmetic_check_reference": null,
+    "invariants": [],
+    "allowed_conclusion": null
   }
 }
