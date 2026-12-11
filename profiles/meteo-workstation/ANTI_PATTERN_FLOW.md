@@ -37,7 +37,7 @@ Does a single gesture change only one axis (cursor-anchored zoom vs time vs prob
   ├─ no → REVISE: isolate gesture axes and debounce hover vs commit
   └─ yes
         ↓
-Run ui-audit-and-acceptance + meteorological domain validation (meteorologist-validator)
+Run ui-audit-and-acceptance + resolved project domain verification (PRODUCT_CONTRACT)
 ```
 
 ## Meteo Truth Test
@@ -47,6 +47,8 @@ Verify every modified view against real meteorological edge cases:
 1. Can a stale field (`shown != requested` or delayed cycle) be mistaken for current?
 2. Does switching models across incompatible grids (`net_type` / axes) silently subtract or misalign values?
 3. Are physical boundaries respected (`dew point <= temperature`, explicit units, exact UTC/date transitions)?
+4. Does the intended comparison respect temporal support/statistic, vertical reference and spatial support, with any transformation traced and checked? Same units, endpoint and grid do not justify subtracting unlike accumulation intervals.
+5. Has the required physical checker actually been resolved and run on these versions? Follow [PRODUCT_CONTRACT](PRODUCT_CONTRACT.md); missing evidence remains unverified.
 
 Any distortion of meteorological meaning is a **BLOCK**.
 
@@ -62,6 +64,7 @@ Target: `Context chip (ECMWF 00Z ▼) + Valid-Time spine (18:00Z, derived +18 h)
 
 ## Acceptance outcome
 
-- **PASS** — provenance, fact/forecast boundary, gaps, extrema-preserving LOD, local pending and physical validity all hold.
+- **PASS** — provenance, fact/forecast boundary, gaps, extrema-preserving LOD, local pending, operation-specific comparability and required physical checks all hold with evidence for the inspected version.
+- **UNVERIFIED** — an applicable mandatory criterion lacks evidence or an available checker; name the criterion and next needed action without blocking independent permitted work.
 - **REVISE** — data is scientifically valid but operator intent is slowed by selector chains, permanent drawers or un-coalesced requests.
 - **BLOCK** — meteorological distortion, hidden missing slots, stale valid-time overwrite, silent model fallback or missing units/freshness.

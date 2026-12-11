@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "system_id": "",
-  "spec_version": "0.2",
+  "spec_version": "0.3",
   "readiness": "draft",
   "objective": "",
   "audience": "",
@@ -77,5 +77,20 @@
   "evaluations": [],
   "results": [],
   "deployment_evidence": "",
-  "next_action": "Fill the human contract, mandate, worldview, analysis frame and role charters from real answers."
+  "next_action": "Fill the human contract, mandate, subject model, worldview, analysis frame and role charters from real answers.",
+  "contract_features": [
+    "explicit_ontology"
+  ],
+  "ontology": {
+    "mode": "inline",
+    "owner_role": "",
+    "revision": "",
+    "scope": "",
+    "entities": [],
+    "relations": [],
+    "assumptions": [],
+    "unknowns": [],
+    "revision_trigger": "",
+    "artifact_reference": ""
+  }
 }

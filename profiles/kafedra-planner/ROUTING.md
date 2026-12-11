@@ -6,6 +6,8 @@ Use the smallest route that preserves domain truth. Do not turn every UI change 
 
 If work is being done inside an established repository, run project-first inventory before design. In `kafedra-planner`, local `AGENTS.md`, design/UX docs, GRACE contracts and local `kafedra-*` skills outrank this profile.
 
+For intake, assignment or adaptive-edit transitions use [DOMAIN_TRANSITIONS](DOMAIN_TRANSITIONS.md). Pass the source status/revision, target object, actor/authority, permitted effect and recovery. An already authorized automatic effect does not need an extra confirmation gate. For another workspace retain its actual lifecycle; GRACE is not a default imposed by this library.
+
 ## Route 1 — new or materially changed workflow
 
 Examples: new document intake purpose, a new plan-to-task flow, a new object inspector, new review semantics.

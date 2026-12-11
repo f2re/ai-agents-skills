@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "lecture-reviewer",
+  "criteria": [
+    {
+      "id": "lecture-reviewer:1",
+      "description": "Rejects inference from decreasing environment temperature alone and corrects sign in parcel comparison.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-reviewer:2",
+      "description": "Separates conditional potential/diagnostic information from guarantee of initiation; does not invent supporting source.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-reviewer:3",
+      "description": "Finds educational weakness of definition reproduction for causal understanding and proposes discriminating test.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-reviewer:4",
+      "description": "Provides version-bound evidence, consequences and targeted repair without arbitrary error quota or claiming final user acceptance.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

@@ -11,10 +11,14 @@ python3 "$ROOT/scripts/task_catalog.py" validate --check-index
 python3 "$ROOT/scripts/test-task-routing.py"
 python3 "$ROOT/scripts/sync-lecture-agents.py" --check
 python3 "$ROOT/scripts/test-lecture-agents.py"
+python3 "$ROOT/scripts/sync-role-agents.py" --check
+python3 "$ROOT/scripts/test-role-agents.py"
 python3 "$ROOT/scripts/sync-native-agents.py" --check
 python3 "$ROOT/scripts/test-native-agents.py"
 python3 "$ROOT/scripts/validate-lecture-profile.py"
 python3 "$ROOT/scripts/validate-professional-documents.py"
+python3 "$ROOT/scripts/agent-evals.py" validate
+python3 "$ROOT/scripts/test-agent-evals.py"
 
 # Canonical agent set: compare names, not a magic numeric count.
 EXPECTED_AGENTS="$(for f in "$ROOT"/agents/*.md; do

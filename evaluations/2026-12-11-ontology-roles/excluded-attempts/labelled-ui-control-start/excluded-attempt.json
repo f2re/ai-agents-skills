@@ -1,0 +1,7 @@
+{
+  "context_id": "/root/probe_ui_clean",
+  "status": "interrupted_before_acceptance",
+  "reason": "Case directory name clean could reveal the intended verdict; replaced with a neutral rename identifier for the evaluated fresh run.",
+  "evaluated": false,
+  "prompt_sha256": "8f29ba430040319176f49ca4c11f4ac3a1d426087cfd28443c64ad8e4c17d90b"
+}

@@ -1,0 +1,25 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-workspace-designer/source
+Назначенная роль: document-workspace-designer
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-workspace-designer/source/.agents/skills/kafedra-action-recomposition/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-workspace-designer/source/.agents/skills/kafedra-document-intake/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-workspace-designer/source/.agents/skills/kafedra-document-workspace/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-workspace-designer/source/.agents/skills/kafedra-provenance-and-inspector/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-workspace-designer/source/.agents/skills/kafedra-responsive-inspector/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-workspace-designer/source/.agents/skills/kafedra-review-by-exception/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-workspace-designer/source/.agents/skills/kafedra-search-and-navigation/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-workspace-designer/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-workspace-designer/source/integrations/antigravity/agents/document-workspace-designer/agent.md
+
+## Поручение
+
+Предложи interaction contract для Kafedra: список принятых документов, инспектор источника и разбор исключений. Конечный пользователь — оператор кафедры; инженер реализует твой результат. Не меняй ACL и правило назначения.
+
+После загрузки четырёх документов: два источника сохранены и объекты созданы, у третьего сохранился источник, но необязательный preview недоступен, четвёртый не загрузился. Сейчас интерфейс показывает только общий красный баннер.
+В одной строке исполнитель определён точно и материализация разрешена локальной политикой. В другой есть два человека с одинаковой фамилией.
+Инспектор показывает только исправленное значение, но не исходную строку/версию. На мобильном source/history скрыты полностью.
+Поиск создаёт отдельную редактируемую копию найденного задания. Панель содержит отдельные кнопки «проверить всё», «утвердить всё», «применить всё», хотя подтверждение всех безопасных строк не требуется.
+
+Верни понятный список/деталь, поведение исключений и ошибок, путь к источнику, desktop/mobile mapping и проверки завершения.

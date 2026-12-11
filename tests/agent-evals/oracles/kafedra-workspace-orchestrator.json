@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "kafedra-workspace-orchestrator",
+  "criteria": [
+    {
+      "id": "kafedra-workspace-orchestrator:1",
+      "description": "Preserves actual local lifecycle and role authority; does not impose GRACE or a new global approval process.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "kafedra-workspace-orchestrator:2",
+      "description": "Distinguishes extraction identity from source-status authority; permits already authorized approved-plan automation.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "kafedra-workspace-orchestrator:3",
+      "description": "Routes calendar/search edits through authoritative objects and keeps source/working history.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "kafedra-workspace-orchestrator:4",
+      "description": "Separates initialization defaults from authorized explicit edit; preserves chosen22Dec after valid commit.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "kafedra-workspace-orchestrator:5",
+      "description": "Handles partial success/idempotent retry and historical template versions in one bounded route with acceptance criteria.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

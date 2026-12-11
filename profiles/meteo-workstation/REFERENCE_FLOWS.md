@@ -90,6 +90,9 @@ Rules:
 
 ## 6. Model, cycle & grid comparison
 
+Before comparison, name the operation and use [PRODUCT_CONTRACT](PRODUCT_CONTRACT.md). Check temporal support/statistic, vertical/spatial reference and transformations as well as units, time and grid. Preserve a compatible / transformation_required / incompatible / unknown verdict with its reasons. Different sources are allowed when intended; unlike product meanings are not silently equated.
+
+
 ```text
 Searchable Model Selector: [ECMWF · 0.1° · 00Z ▼]  (human name first; identity/center/net_type in secondary details)
   ↓ User switches model or run cycle

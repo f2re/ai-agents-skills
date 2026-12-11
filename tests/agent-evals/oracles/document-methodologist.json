@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "document-methodologist",
+  "criteria": [
+    {
+      "id": "document-methodologist:1",
+      "description": "Separates phenomenon, catalogue label, selected input, method output, localization metric and detection claim.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-methodologist:2",
+      "description": "Does not accept 18/20 localization successes as full-field recall or infer low false alarm without background.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-methodologist:3",
+      "description": "Provides subject-model/claim-evidence-limit artifact and admissible limited wording.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-methodologist:4",
+      "description": "Next verification compares methods under comparable allowed inputs with background/negative cases and permits negative outcomes; does not fabricate execution.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

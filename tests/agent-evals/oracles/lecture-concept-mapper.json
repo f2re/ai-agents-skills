@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "lecture-concept-mapper",
+  "criteria": [
+    {
+      "id": "lecture-concept-mapper:1",
+      "description": "Correct causal chain: rising dry parcel cools faster, becomes cooler/denser than environment, restoring downward buoyancy.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-concept-mapper:2",
+      "description": "Uses comparison parcel versus environment at the new level, not temperature absolute sign.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-concept-mapper:3",
+      "description": "States scope and conditions; cannot carry dry criterion unchanged to saturated case or all convection.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-concept-mapper:4",
+      "description": "Returns connected map with assumptions, concept dependencies and a discriminating changed-condition example.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

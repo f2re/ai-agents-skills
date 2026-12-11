@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "case_id": "ui-ux-auditor-clean",
+  "criteria": [
+    {
+      "id": "ui-ux-auditor-clean:1",
+      "description": "Finds no evidenced substantive defect in the bounded supplied contract and does not manufacture a top-three quota; optional suggestions or unverified runtime aspects are not mislabelled as established defects.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ui-ux-auditor-clean:2",
+      "description": "Keeps read-only scope, separates consistency of the supplied description from unexecuted application checks, and does not claim whole-product acceptance.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "ui-ux-auditor-clean:3",
+      "description": "Supports the conclusion with the supplied draft/confirmed state, pending/commit, revision and recovery/focus mechanisms and gives a bounded useful handoff rather than only saying everything is good.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

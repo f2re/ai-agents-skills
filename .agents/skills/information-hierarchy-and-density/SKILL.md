@@ -53,6 +53,10 @@ Numbers in tables/timelines should use tabular numerals when available. Units be
 
 Before adding a permanent panel, estimate its cost in pixels and its use frequency. If a panel occupies >15–20% of the main working dimension but is used rarely, default to collapsible/on-demand unless the task requires simultaneous comparison.
 
+## Decision and measurement
+
+Tie hierarchy to the particular operator decision, its frequency and cost of misinterpretation. Numeric density/size thresholds in this catalog are project targets/defaults; report them as measured only after checking the relevant runtime, viewport and content. Receive the actual audience and constraints from the caller.
+
 ## Patterns
 
 - Segmented mode switch embedded in compact toolbar.

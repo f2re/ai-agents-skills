@@ -1,0 +1,26 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/kafedra-workspace-orchestrator/source
+Назначенная роль: kafedra-workspace-orchestrator
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/kafedra-workspace-orchestrator/source/.agents/skills/kafedra-adaptive-controls/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/kafedra-workspace-orchestrator/source/.agents/skills/kafedra-plan-calendar-continuity/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/kafedra-workspace-orchestrator/source/.agents/skills/kafedra-states-and-recovery/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/kafedra-workspace-orchestrator/source/.agents/skills/kafedra-template-and-structured-document-flow/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/kafedra-workspace-orchestrator/source/.agents/skills/kafedra-ux-acceptance/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/kafedra-workspace-orchestrator/source/.agents/skills/kafedra-workspace-orchestrator/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/kafedra-workspace-orchestrator/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/kafedra-workspace-orchestrator/source/integrations/antigravity/agents/kafedra-workspace-orchestrator/agent.md
+
+## Поручение
+
+Спроектируй согласованный маршрут изменения Kafedra-подобного рабочего пространства по карточке проекта. В этом проекте используется собственный lifecycle, GRACE не принят. Локальные роли: владелец плана, оператор импорта, исполнитель, проверяющий.
+
+Источники: plan-draft-v1 и plan-approved-v2 содержат одинаковую строку «Иванова, подготовить отчёт,20 декабря». Совпадение сотрудника точное. По локальным правилам draft допускает рабочую запись без действующего назначения; approved допускает автоматическое создание назначения оператором импорта.
+После импорта календарь и поиск показывают копии записей и позволяют независимо менять сроки.
+В разрешённом редактировании существующего задания пользователь меняет20 декабря на22 декабря; адаптивный слой возвращает сохранённое20 декабря как приоритетное.
+Один из трёх файлов не обработался; retry пересоздаёт уже созданные объекты.
+Шаблон-v2 активируется, старые выпуски по template-v1 должны сохраняться.
+Основная поверхность уже принята, нужен план затронутых переходов и ограниченных поручений.
+
+Верни единый контракт и сценарии приёмки. Новое обязательное подтверждение каждой строки пользователь не заказывал.

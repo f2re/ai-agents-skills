@@ -1,0 +1,16 @@
+[
+  ".agents/skills/states-errors-and-recovery/SKILL.md",
+  ".agents/skills/ui-audit-and-acceptance/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/ui-ux-auditor/agent.md",
+  "AGENTS.md",
+  ".agents/skills/design-evidence-and-intent/SKILL.md",
+  ".agents/skills/interaction-contracts-and-flow/SKILL.md",
+  ".agents/skills/information-hierarchy-and-density/SKILL.md",
+  "TASKS.md",
+  ".agents/skills/offline-web-interface-engineering/SKILL.md",
+  ".agents/skills/operator-accessibility-and-safety/SKILL.md",
+  "docs/docomator-ui-profile.md",
+  ".agents/skills/document-workstation-ux/SKILL.md",
+  "docs/docomator-ui-review-checklist.md"
+]

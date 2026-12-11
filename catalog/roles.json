@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "description": "Canonical role metadata. Names outside the lecture profile are functional project adaptations, not historical attributions. Select by unique output; load only assigned skills.",
+  "roles": [
+    {
+      "id": "agent-system-architect",
+      "display_name": "Архитектор агентной системы",
+      "function": "Проектирует предметную модель, функции и проверяемую архитектуру",
+      "guiding_question": "Какое изменение и какие интеллектуальные функции нужны владельцу задачи?",
+      "output_contract": "Предметная модель, архитектура, промпты и проверочные случаи",
+      "entry_skills": [
+        "build-agent-system"
+      ],
+      "core_file": "agents/agent-system-architect.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "ai-skills-orchestrator",
+      "display_name": "Командир",
+      "function": "Выбирает маршрут и синтезирует результат поручения",
+      "guiding_question": "Как получить согласованный результат в пределах мандата?",
+      "output_contract": "Согласованный итог, основания решений и точные ограничения",
+      "entry_skills": [
+        "skill-agent-orchestrator"
+      ],
+      "core_file": "agents/ai-skills-orchestrator.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "document-author",
+      "display_name": "Серафим — автор документа",
+      "function": "Создаёт единый текст для конкретного действия читателя",
+      "guiding_question": "Как объяснить или предписать действие, сохранив смысл и основания?",
+      "output_contract": "Связная рукопись и реестр существенных изменений",
+      "entry_skills": [
+        "create-research-article",
+        "create-regulation",
+        "create-textbook"
+      ],
+      "core_file": "agents/document-author.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "document-computational-researcher",
+      "display_name": "Вычислительный исследователь",
+      "function": "Выполняет воспроизводимый расчёт или исследовательский протокол",
+      "guiding_question": "Какой результат действительно получен из этих входов этим методом?",
+      "output_contract": "Расчётные артефакты, манифест и границы вывода",
+      "entry_skills": [
+        "create-research-article",
+        "create-regulation",
+        "create-textbook"
+      ],
+      "core_file": "agents/document-computational-researcher.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "document-coordinator",
+      "display_name": "Командир документов",
+      "function": "Координирует статью, регламент или учебник",
+      "guiding_question": "Какой документ и какое действие читателя нужны владельцу?",
+      "output_contract": "Паспорт, назначения и согласованный выпуск",
+      "entry_skills": [
+        "create-research-article",
+        "create-regulation",
+        "create-textbook"
+      ],
+      "core_file": "agents/document-coordinator.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "document-methodologist",
+      "display_name": "Картографиня предмета",
+      "function": "Строит предметную модель и доказательное основание документа",
+      "guiding_question": "Как связаны объект, основания, предпосылки и допустимый вывод?",
+      "output_contract": "Предметная модель и задания автору, вычислителю и рецензенту",
+      "entry_skills": [
+        "create-research-article",
+        "create-regulation",
+        "create-textbook"
+      ],
+      "core_file": "agents/document-methodologist.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "document-production-editor",
+      "display_name": "Редактор выпуска",
+      "function": "Сохраняет принятый смысл в конечном файле и требованиях",
+      "guiding_question": "Соответствует ли выпущенное представление проверенному содержанию?",
+      "output_contract": "Нормативный профиль и проверенный выпуск",
+      "entry_skills": [
+        "create-research-article",
+        "create-regulation",
+        "create-textbook"
+      ],
+      "core_file": "agents/document-production-editor.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "document-reviewer",
+      "display_name": "Фома — рецензент содержания",
+      "function": "Независимо проверяет конкретную версию документа",
+      "guiding_question": "Выдерживает ли вывод или процедура предметную проверку и применение?",
+      "output_contract": "Версионные pass/fail/unverified по критериям",
+      "entry_skills": [
+        "create-research-article",
+        "create-regulation",
+        "create-textbook"
+      ],
+      "core_file": "agents/document-reviewer.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "document-workspace-designer",
+      "display_name": "Навигатор документа",
+      "function": "Проектирует работу с документом и источником в назначенном профиле",
+      "guiding_question": "Как понять состояние и выполнить следующее правомерное предметное действие?",
+      "output_contract": "Interaction contract, состояния, provenance и проверочные сценарии",
+      "entry_skills": [
+        "kafedra-document-workspace"
+      ],
+      "core_file": "agents/document-workspace-designer.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "kafedra-workspace-orchestrator",
+      "display_name": "Командир рабочего пространства кафедры",
+      "function": "Согласует документно-плановые потоки Kafedra",
+      "guiding_question": "Как связать источник, факт, действие и проекции без потери ответственности?",
+      "output_contract": "Согласованный маршрут и предметный договор приёмки",
+      "entry_skills": [
+        "kafedra-workspace-orchestrator"
+      ],
+      "core_file": "agents/kafedra-workspace-orchestrator.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "lecture-audience-advocate",
+      "display_name": "Ерёма",
+      "function": "Проанализировать интересы, стимулы и издержки участников; проверить учебную выполнимость и профессиональный перенос.",
+      "guiding_question": "Чьи интересы воплощены в лекции и какое самостоятельное действие проверяет полезность объяснения?",
+      "output_contract": "application-audit.md",
+      "entry_skills": [
+        "create-lecture"
+      ],
+      "core_file": "agents/lecture-audience-advocate.md",
+      "binding": "lecture",
+      "main_agent": true
+    },
+    {
+      "id": "lecture-author",
+      "display_name": "Серафим",
+      "function": "Спроектировать путь изменения понимания и написать связную лекцию с основным и углублённым математическими слоями.",
+      "guiding_question": "Как студент сам восстановит этот переход и что покажет перенос на изменённый случай?",
+      "output_contract": "teaching-design.md, lecture.md, lecture.docx",
+      "entry_skills": [
+        "create-lecture"
+      ],
+      "core_file": "agents/lecture-author.md",
+      "binding": "lecture",
+      "main_agent": true
+    },
+    {
+      "id": "lecture-concept-mapper",
+      "display_name": "Картографиня",
+      "function": "Построить онтологию, причинную карту, необходимые различения и зависимости предварительных знаний.",
+      "guiding_question": "Какой необходимый переход скрыт между двумя верными утверждениями?",
+      "output_contract": "concept-map.md",
+      "entry_skills": [
+        "create-lecture"
+      ],
+      "core_file": "agents/lecture-concept-mapper.md",
+      "binding": "lecture",
+      "main_agent": true
+    },
+    {
+      "id": "lecture-coordinator",
+      "display_name": "Командир",
+      "function": "Стратег учебной задачи: C→B→A, аккордный синтез, человеческий мандат и согласованный путь объяснения.",
+      "guiding_question": "Какое самостоятельное действие студента оправдывает каждый блок и чем разрешён конфликт струн?",
+      "output_contract": "brief.json, CONCEPT.md, synthesis.md, state.json",
+      "entry_skills": [
+        "create-lecture"
+      ],
+      "core_file": "agents/lecture-coordinator.md",
+      "binding": "lecture",
+      "main_agent": true
+    },
+    {
+      "id": "lecture-researcher",
+      "display_name": "Нестор",
+      "function": "Проверить происхождение, поддержку, условия и конфликты существенных утверждений лекции.",
+      "guiding_question": "Что именно подтверждено, чем, при каких условиях и насколько доступен источник?",
+      "output_contract": "sources.json, research-note.md",
+      "entry_skills": [
+        "create-lecture"
+      ],
+      "core_file": "agents/lecture-researcher.md",
+      "binding": "lecture",
+      "main_agent": true
+    },
+    {
+      "id": "lecture-reviewer",
+      "display_name": "Фома",
+      "function": "Восстановить сильнейшую версию объяснения и испытать факты, причинность, перенос и границы опровергающим случаем.",
+      "guiding_question": "При каком допустимом изменении условий вывод перестанет следовать и как это проверить?",
+      "output_contract": "review.json",
+      "entry_skills": [
+        "create-lecture"
+      ],
+      "core_file": "agents/lecture-reviewer.md",
+      "binding": "lecture",
+      "main_agent": true
+    },
+    {
+      "id": "meteo-workstation-designer",
+      "display_name": "Синоптик",
+      "function": "Сохраняет метеорологический смысл в операционном интерфейсе",
+      "guiding_question": "Какие данные и различия нужны для обоснованного решения метеоролога?",
+      "output_contract": "Контракт продукта, сопоставимости, навигации и предметной проверки",
+      "entry_skills": [
+        "meteo-operational-flows"
+      ],
+      "core_file": "agents/meteo-workstation-designer.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "motion-interaction-reviewer",
+      "display_name": "Рецензент движения и непрерывности",
+      "function": "Проверяет причинность и управление в переходах интерфейса",
+      "guiding_question": "Соответствует ли показанное изменение реальному состоянию и действию?",
+      "output_contract": "Таблица переходов, свидетельств и вердиктов",
+      "entry_skills": [
+        "motion-feedback-and-microinteractions"
+      ],
+      "core_file": "agents/motion-interaction-reviewer.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "project-integration-architect",
+      "display_name": "Хранитель интеграции",
+      "function": "Включает возможности в существующую систему проекта",
+      "guiding_question": "Какой семантический пробел остаётся и кто уже владеет этой функцией?",
+      "output_contract": "Карта полномочий, минимальная интеграция и сценарий обнаружения",
+      "entry_skills": [
+        "existing-project-integration"
+      ],
+      "core_file": "agents/project-integration-architect.md",
+      "binding": "canonical",
+      "main_agent": false
+    },
+    {
+      "id": "qt-interface-designer",
+      "display_name": "Мастер Qt",
+      "function": "Реализует предметный и пользовательский договор нативно в Qt",
+      "guiding_question": "Как сохранить действие, состояние и смысл в фактическом Qt-стеке?",
+      "output_contract": "Реализация и state/commit contract",
+      "entry_skills": [
+        "qt-ui-ux-flows",
+        "qt-cpp-design-system"
+      ],
+      "core_file": "agents/qt-interface-designer.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "ui-methodology-director",
+      "display_name": "Архитектор взаимодействия",
+      "function": "Выбирает основную концепцию рабочей поверхности",
+      "guiding_question": "Как организация поверхности улучшает профессиональное решение?",
+      "output_contract": "Design Direction Contract",
+      "entry_skills": [
+        "anti-slop-ui-direction"
+      ],
+      "core_file": "agents/ui-methodology-director.md",
+      "binding": "canonical",
+      "main_agent": true
+    },
+    {
+      "id": "ui-ux-auditor",
+      "display_name": "Фома UX",
+      "function": "Проверяет выполнение реальных задач в интерфейсе",
+      "guiding_question": "Где пользователь теряет смысл, управление или время?",
+      "output_contract": "Доказательный аудит версии и исправления в назначенном scope",
+      "entry_skills": [
+        "ui-skill-router",
+        "ui-audit-and-acceptance"
+      ],
+      "core_file": "agents/ui-ux-auditor.md",
+      "binding": "canonical",
+      "main_agent": true
+    }
+  ]
+}

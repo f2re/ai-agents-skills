@@ -1,0 +1,11 @@
+[
+  ".agents/skills/gesture-and-direct-manipulation/SKILL.md",
+  ".agents/skills/kafedra-motion-continuity/SKILL.md",
+  ".agents/skills/motion-feedback-and-microinteractions/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/motion-interaction-reviewer/agent.md",
+  ".agents/skills/interaction-contracts-and-flow/SKILL.md",
+  ".agents/skills/ui-audit-and-acceptance/SKILL.md",
+  ".agents/skills/operator-accessibility-and-safety/SKILL.md",
+  ".agents/skills/design-evidence-and-intent/SKILL.md"
+]

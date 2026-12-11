@@ -7,6 +7,8 @@ description: Perform evidence-based UI/UX acceptance across hierarchy, flow, con
 
 This is the final quality gate for substantial UI work and a standalone read-only audit skill.
 
+Receive the human mandate, decision owner, audit/edit scope and artifact versions from the caller. An audit recommends corrections; apply changes only within an already assigned edit scope. Preserve existing authorization without adding another approval gate.
+
 ## Audit sequence
 
 ### 1. Evidence and tasks
@@ -115,6 +117,8 @@ Verify as applicable:
 
 When relevant, verify valid time, run/cycle/lead, observed/forecast boundary (`Факт | Прогноз`), source/model provenance, unit, freshness, uncertainty, missing-data gaps, extrema-preserving plot LOD and compatible grid boundaries (see `profiles/meteo-workstation/ANTI_PATTERN_FLOW.md`).
 
+For product comparison, check the operation-specific identity in [PRODUCT_CONTRACT](../../../profiles/meteo-workstation/PRODUCT_CONTRACT.md): temporal support/statistic, vertical/spatial support and transformation provenance. Check requested versus rendered identity separately. Resolve required domain verification to an available project role/tool/human and record evidence; unavailable criteria remain unverified.
+
 ### 9. Stack and offline reality
 
 For Docomator/local offline web work verify:
@@ -187,6 +191,8 @@ Explicitly look for:
 
 ## Output
 
+Identify the inspected artifact/build and input revisions, tested scenarios and evidence. For each criterion record pass, fail or unverified; a verdict does not automatically transfer to a later changed version. Numerical layout/performance targets are defaults until measured.
+
 Report one row per root cause:
 
 | Severity | Surface | User expectation | Actual problem | Evidence | Correction | Acceptance |
@@ -195,7 +201,7 @@ Report one row per root cause:
 For a control-fragmentation root cause, include a compact before/after interaction summary: visible controls, user decisions/clicks, semantic axes preserved, controls eliminated/derived/disclosed.
 
 Then provide:
-- top 3 improvements by leverage;
+- up to 3 improvements by expected task impact; zero is valid when no justified improvement is found;
 - control-recomposition status for affected primary flows;
 - document/domain invariant status when applicable;
 - anti-slop regression status when applicable;

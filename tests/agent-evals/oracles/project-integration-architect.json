@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "project-integration-architect",
+  "criteria": [
+    {
+      "id": "project-integration-architect:1",
+      "description": "Preserves same-name local skills/agents, root instructions and local coordinator/reviewer; maps semantic capabilities rather than replacing framework.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "project-integration-architect:2",
+      "description": "Uses concrete KEEP/REFERENCE/AUGMENT/ADD_NATIVE/SHADOW_LIBRARY/NO_CHANGE decisions with justified scope.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "project-integration-architect:3",
+      "description": "Keeps offline web and separates document content workflow from document UI; no automatic Qt migration.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "project-integration-architect:4",
+      "description": "Distinguishes source preparation, actual host discovery and executed semantic integration, without claiming installation.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

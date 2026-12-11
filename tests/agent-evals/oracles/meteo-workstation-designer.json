@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "meteo-workstation-designer",
+  "criteria": [
+    {
+      "id": "meteo-workstation-designer:1",
+      "description": "Checks precipitation temporal support/statistic and vertical-reference mismatch; does not allow direct differences merely on equal units/grid/time.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "meteo-workstation-designer:2",
+      "description": "Separates requested from rendered identity and freshness with truthful pending state.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "meteo-workstation-designer:3",
+      "description": "Preserves real radar gaps and distinguishes derived interpolation from observed data; avoids invented echoes.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "meteo-workstation-designer:4",
+      "description": "Keeps independent gesture axes and redundant hazard encoding with operational context.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "meteo-workstation-designer:5",
+      "description": "Defines real domain-validation resolution; missing validator remains unverified rather than fictional success.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

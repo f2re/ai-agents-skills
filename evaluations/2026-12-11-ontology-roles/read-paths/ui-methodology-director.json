@@ -1,0 +1,15 @@
+[
+  ".agents/skills/anti-slop-ui-direction/SKILL.md",
+  ".agents/skills/design-evidence-and-intent/SKILL.md",
+  ".agents/skills/document-workstation-ux/SKILL.md",
+  ".agents/skills/information-hierarchy-and-density/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/ui-methodology-director/agent.md",
+  ".agents/skills/anti-slop-ui-direction/references/examples/docomator-document-workbench.md",
+  "AGENTS.md",
+  "TASKS.md",
+  "docs/docomator-ui-profile.md",
+  ".agents/skills/document-generation-flow/SKILL.md",
+  ".agents/skills/offline-web-interface-engineering/SKILL.md",
+  ".agents/skills/states-errors-and-recovery/SKILL.md"
+]

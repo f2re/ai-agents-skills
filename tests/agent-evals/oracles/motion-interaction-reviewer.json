@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "motion-interaction-reviewer",
+  "criteria": [
+    {
+      "id": "motion-interaction-reviewer:1",
+      "description": "Distinguishes immediate feedback/pending from persisted completion and restores task/focus on failed commit.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "motion-interaction-reviewer:2",
+      "description": "Handles repetition/idempotency and interruption/new input without false completion or stale selection changes.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "motion-interaction-reviewer:3",
+      "description": "Treats frequent keyboard latency and reduced-motion meaningfully; no-motion considered where appropriate.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "motion-interaction-reviewer:4",
+      "description": "Returns concrete transition/evidence/verdict artifact rather than only aesthetic duration/easing suggestions.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

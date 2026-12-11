@@ -138,6 +138,49 @@ def contract_digest(spec):
     return hashlib.sha256(payload).hexdigest()
 
 
+def validate_ontology(spec, root, complete, role_ids):
+    """Opt-in v2 extension; old v2 contracts keep their previous meaning."""
+    features = strings(spec.get("contract_features", []), "contract_features")
+    require(set(features) <= {"explicit_ontology"}, "contract_features: unknown feature")
+    require(len(features) == len(set(features)), "contract_features: duplicate feature")
+    if "explicit_ontology" not in features:
+        require("ontology" not in spec, "ontology: declare explicit_ontology contract feature")
+        return set()
+    require(spec["schema_version"] == 2, "explicit_ontology requires schema_version 2")
+    model = spec.get("ontology")
+    require(isinstance(model, dict), "ontology: expected an object")
+    require(model.get("mode") in ("inline", "artifact"), "ontology.mode: expected inline or artifact")
+    for key in ("owner_role", "revision", "scope", "revision_trigger", "artifact_reference"):
+        require(isinstance(model.get(key), str), f"ontology.{key}: expected string")
+        if complete and key != "artifact_reference":
+            text(model[key], f"ontology.{key}")
+    if complete:
+        require(model["owner_role"] in role_ids | {"principal", "decision_owner"},
+                "ontology.owner_role: unknown role or human authority")
+    for key in ("assumptions", "unknowns"):
+        strings(model.get(key), f"ontology.{key}")
+    entities = records(model, "entities")
+    entity_ids = identifiers(entities, "ontology.entities")
+    for entity in entities:
+        text(entity.get("definition"), "ontology.entities.definition")
+    relations = records(model, "relations")
+    for relation in relations:
+        for key in ("from", "relation", "to", "conditions", "basis"):
+            text(relation.get(key), f"ontology.relations.{key}")
+        require(relation["from"] in entity_ids and relation["to"] in entity_ids,
+                "ontology.relations: unknown entity")
+    if model["mode"] == "inline":
+        require(not model["artifact_reference"], "inline ontology must not hide an artifact reference")
+        if complete:
+            require(bool(entities), "inline ontology needs defined entities")
+        return set()
+    if not complete and not model["artifact_reference"]:
+        return set()
+    artifact = local_file(root, model["artifact_reference"])
+    require(bool(artifact.read_bytes().strip()), "ontology artifact is empty")
+    return {model["artifact_reference"]}
+
+
 def validate(spec, root, ready=False, spec_path=None):
     spec_path = (spec_path or root / "system-spec.json").resolve()
     require(isinstance(spec, dict), "spec: expected an object")
@@ -285,6 +328,7 @@ def validate(spec, root, ready=False, spec_path=None):
     for artifact in artifacts:
         local_file(root, artifact.get("path"))
         checked_paths.add(artifact["path"])
+    checked_paths.update(validate_ontology(spec, root, complete, role_ids))
     if complete:
         require(bool(artifacts), "ready contract needs deliverable artifacts")
     if readiness in ("implemented", "tested", "deployed"):

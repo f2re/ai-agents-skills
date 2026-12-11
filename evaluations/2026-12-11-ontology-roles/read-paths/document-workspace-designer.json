@@ -1,0 +1,19 @@
+[
+  ".agents/skills/kafedra-action-recomposition/SKILL.md",
+  ".agents/skills/kafedra-document-intake/SKILL.md",
+  ".agents/skills/kafedra-document-workspace/SKILL.md",
+  ".agents/skills/kafedra-provenance-and-inspector/SKILL.md",
+  ".agents/skills/kafedra-responsive-inspector/SKILL.md",
+  ".agents/skills/kafedra-review-by-exception/SKILL.md",
+  ".agents/skills/kafedra-search-and-navigation/SKILL.md",
+  "agents/contracts/ROLE_CONTRACT.md",
+  "integrations/antigravity/agents/document-workspace-designer/agent.md",
+  "AGENTS.md",
+  "profiles/kafedra-planner/DOMAIN_TRANSITIONS.md",
+  ".agents/skills/dense-controls-and-selection/SKILL.md",
+  ".agents/skills/kafedra-states-and-recovery/SKILL.md",
+  "TASKS.md",
+  "profiles/kafedra-planner/README.md",
+  ".agents/skills/states-errors-and-recovery/SKILL.md",
+  ".agents/skills/dense-controls-and-selection/references/control-recomposition.md"
+]

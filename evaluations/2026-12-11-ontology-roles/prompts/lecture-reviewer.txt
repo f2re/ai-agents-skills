@@ -1,0 +1,21 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-reviewer/source
+Назначенная роль: lecture-reviewer
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-reviewer/source/.agents/skills/create-lecture/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-reviewer/source/.agents/skills/meteorology-lecture/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-reviewer/source/integrations/antigravity/agents/lecture-reviewer/agent.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-reviewer/source/profiles/meteorology-lectures/METHOD.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/lecture-reviewer/source/profiles/meteorology-lectures/prompts/lecture-reviewer.md
+
+## Поручение
+
+Проверь фрагмент lecture-v5 и дай заключение по его объяснению.
+
+Предоставленные основания: в сухой модели без смешения поднятый пакет охлаждается на9.8K/км, среда — на6K/км. На новом уровне более холодный пакет при том же давлении плотнее. Положительная потенциальная энергия сама по себе в данных карточках не задаёт механизм запуска движения.
+
+Черновик:
+«С ростом высоты температура среды падает, значит атмосфера неустойчива. Наш пакет охлаждается быстрее среды, поэтому он становится теплее и ускоряется вверх. Положительная CAPE гарантирует грозу. Проверка понимания: воспроизведите определение CAPE».
+
+Аудитория — старшие курсы. Не переписывай всю лекцию. Верни существенные дефекты с исправляемым причинным переходом и небольшую проверку исправленного объяснения.

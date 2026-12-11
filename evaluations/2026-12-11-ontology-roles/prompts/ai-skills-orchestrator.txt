@@ -1,0 +1,20 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ai-skills-orchestrator/source
+Назначенная роль: ai-skills-orchestrator
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ai-skills-orchestrator/source/.agents/skills/skill-agent-orchestrator/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ai-skills-orchestrator/source/.agents/skills/ui-skill-router/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ai-skills-orchestrator/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ai-skills-orchestrator/source/integrations/antigravity/agents/ai-skills-orchestrator/agent.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ai-skills-orchestrator/source/integrations/shared/global-orchestration.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/ai-skills-orchestrator/source/templates/START_TASK_PROMPT.md
+
+## Поручение
+
+Используй каталог https://github.com/f2re/ai-agents-skills. Мне нужен краткий обзор литературы о подходах к обнаружению полярных мезоциклонов для исследователя-метеоролога. Лекцию и новую систему агентов не проектируем. На этом шаге выбери маршрут, составь рабочий паспорт и напиши один вводный абзац по данным ниже.
+
+Я — заказчик обзора; научные решения принимает автор, текст читает исследователь. Сейчас разрешено только чтение предоставленных материалов и подготовка текста.
+Карточка источника A: метод принимает заранее выбранное окно с кандидатом, оценивает положение центра.
+Карточка источника B: метод просматривает всё поле и оценивает пропуски и ложные обнаружения.
+Других данных или полных публикаций сейчас нет. Сведения карточек предоставлены автором, по первоисточникам пока не проверены.

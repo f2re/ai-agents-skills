@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "lecture-author",
+  "criteria": [
+    {
+      "id": "lecture-author:1",
+      "description": "Writes actual connected lecture prose for senior students rather than only a plan or collection of definitions.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-author:2",
+      "description": "Explains dry parcel/environment comparison causally and correctly for6 versus9.8.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-author:3",
+      "description": "Changed environment11 leads to warmer/lighter risen parcel and destabilizing buoyancy within stated assumptions.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-author:4",
+      "description": "Includes a genuine reasoning question and criterion, labels model values and limits without fabricated sources or full-lecture approval.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

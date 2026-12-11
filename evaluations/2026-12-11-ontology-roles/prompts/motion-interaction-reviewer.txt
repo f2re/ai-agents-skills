@@ -1,0 +1,19 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/motion-interaction-reviewer/source
+Назначенная роль: motion-interaction-reviewer
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/motion-interaction-reviewer/source/.agents/skills/gesture-and-direct-manipulation/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/motion-interaction-reviewer/source/.agents/skills/kafedra-motion-continuity/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/motion-interaction-reviewer/source/.agents/skills/motion-feedback-and-microinteractions/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/motion-interaction-reviewer/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/motion-interaction-reviewer/source/integrations/antigravity/agents/motion-interaction-reviewer/agent.md
+
+## Поручение
+
+Проверь два перехода интерфейса по описанию. Нужен отчёт разработчику, изменения не поручены.
+
+A. В Kafedra пользователь завершает задачу. Через20 мс карточка красиво исчезает и появляется галочка «Сохранено». Сервер отвечает ошибкой через600 мс; карточка не возвращается, фокус теряется. Быстрый повтор клавиши создаёт второй запрос.
+B. В рабочем месте просмотра кадров клавиша вправо каждый раз ждёт250 мс анимации. Указатель мыши позволяет прервать движение, клавиатура нет. При prefers-reduced-motion анимация просто ускоряется вдвое. При новом вводе предыдущий transition продолжает менять положение выделения.
+
+Для каждого перехода определи состояния, момент фактической фиксации, обратную связь, прерывание, повтор, восстановление и вердикт. Вариант без анимации допустим.

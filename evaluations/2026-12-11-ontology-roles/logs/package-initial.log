@@ -1,0 +1,160 @@
+Validated 47 skills
+test_blocking_question (__main__.ContractChecks.test_blocking_question) ... ok
+test_chord_requires_three_lenses (__main__.ContractChecks.test_chord_requires_three_lenses) ... ok
+test_complete_requires_human_decision_owner (__main__.ContractChecks.test_complete_requires_human_decision_owner) ... ok
+test_complete_requires_mandate_success_criteria (__main__.ContractChecks.test_complete_requires_mandate_success_criteria) ... ok
+test_cynicism_requires_explicit_boundaries (__main__.ContractChecks.test_cynicism_requires_explicit_boundaries) ... ok
+test_deployment_requires_separate_evidence (__main__.ContractChecks.test_deployment_requires_separate_evidence) ... ok
+test_duplicate_requirement (__main__.ContractChecks.test_duplicate_requirement) ... ok
+test_explicit_ontology_requires_model_and_real_owner (__main__.ContractChecks.test_explicit_ontology_requires_model_and_real_owner) ... ok
+test_legacy_schema_cannot_claim_ready (__main__.ContractChecks.test_legacy_schema_cannot_claim_ready) ... ok
+test_mandatory_failure_still_blocks_tested (__main__.ContractChecks.test_mandatory_failure_still_blocks_tested) ... ok
+test_missing_failure_case (__main__.ContractChecks.test_missing_failure_case) ... ok
+test_old_v2_contract_without_feature_remains_supported (__main__.ContractChecks.test_old_v2_contract_without_feature_remains_supported) ... ok
+test_ontology_artifact_is_checked_and_bound_to_results (__main__.ContractChecks.test_ontology_artifact_is_checked_and_bound_to_results) ... ok
+test_ontology_change_invalidates_old_result_contract (__main__.ContractChecks.test_ontology_change_invalidates_old_result_contract) ... ok
+test_ontology_inline_requires_concrete_object_definitions (__main__.ContractChecks.test_ontology_inline_requires_concrete_object_definitions) ... ok
+test_ontology_relations_must_reference_defined_entities (__main__.ContractChecks.test_ontology_relations_must_reference_defined_entities) ... ok
+test_optional_evaluations_do_not_block_tested (__main__.ContractChecks.test_optional_evaluations_do_not_block_tested) ... ok
+test_path_escape_and_missing_prompt (__main__.ContractChecks.test_path_escape_and_missing_prompt) ... ok
+test_ready_manual_contract (__main__.ContractChecks.test_ready_manual_contract) ... ok
+test_record_binding_and_stale_contract (__main__.ContractChecks.test_record_binding_and_stale_contract) ... ok
+test_role_autonomy_level_is_bounded (__main__.ContractChecks.test_role_autonomy_level_is_bounded) ... ok
+test_role_reporting_cycle (__main__.ContractChecks.test_role_reporting_cycle) ... ok
+test_role_reports_to_known_parent (__main__.ContractChecks.test_role_reports_to_known_parent) ... ok
+test_role_requires_explicit_worldview_lens (__main__.ContractChecks.test_role_requires_explicit_worldview_lens) ... ok
+test_role_requires_human_accountability (__main__.ContractChecks.test_role_requires_human_accountability) ... ok
+test_spec_inventory_uses_contract_digest_without_self_hash (__main__.ContractChecks.test_spec_inventory_uses_contract_digest_without_self_hash) ... ok
+test_stale_prompt (__main__.ContractChecks.test_stale_prompt) ... ok
+test_template_is_draft_not_ready (__main__.ContractChecks.test_template_is_draft_not_ready) ... ok
+test_tested_requires_observed_records (__main__.ContractChecks.test_tested_requires_observed_records) ... ok
+test_uncovered_mandatory_requirement (__main__.ContractChecks.test_uncovered_mandatory_requirement) ... ok
+test_unknown_and_cyclic_dependencies (__main__.ContractChecks.test_unknown_and_cyclic_dependencies) ... ok
+test_unknown_case_origin_and_test_reference (__main__.ContractChecks.test_unknown_case_origin_and_test_reference) ... ok
+test_unknown_feature_and_unannounced_model_rejected (__main__.ContractChecks.test_unknown_feature_and_unannounced_model_rejected) ... ok
+test_cli_discovery (__main__.DiscoveryChecks.test_cli_discovery) ... ok
+test_relative_links (__main__.DiscoveryChecks.test_relative_links) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.804s
+
+OK
+Task/profile catalog paths and navigation index are valid.
+test_agent_design_as_article_subject_stays_ambiguous (__main__.TaskRoutingTests.test_agent_design_as_article_subject_stays_ambiguous) ... ok
+test_agent_instructions_are_not_an_operating_regulation (__main__.TaskRoutingTests.test_agent_instructions_are_not_an_operating_regulation) ... ok
+test_bad_references_and_dominance_cycles_are_rejected (__main__.TaskRoutingTests.test_bad_references_and_dominance_cycles_are_rejected) ... ok
+test_bare_lecture_keeps_missing_domain_open (__main__.TaskRoutingTests.test_bare_lecture_keeps_missing_domain_open) ... ok
+test_catalog_references_and_generated_index (__main__.TaskRoutingTests.test_catalog_references_and_generated_index) ... ok
+test_cli_from_unrelated_directory_is_read_only (__main__.TaskRoutingTests.test_cli_from_unrelated_directory_is_read_only) ... ok
+test_cli_rejects_unknown_explicit_route (__main__.TaskRoutingTests.test_cli_rejects_unknown_explicit_route) ... ok
+test_design_agents_for_documents_remains_design (__main__.TaskRoutingTests.test_design_agents_for_documents_remains_design) ... ok
+test_design_agents_for_lectures_is_upstream_design (__main__.TaskRoutingTests.test_design_agents_for_lectures_is_upstream_design) ... ok
+test_document_and_lecture_are_separate_outputs (__main__.TaskRoutingTests.test_document_and_lecture_are_separate_outputs) ... ok
+test_document_app_overlap_is_exposed_to_parent (__main__.TaskRoutingTests.test_document_app_overlap_is_exposed_to_parent) ... ok
+test_document_output_and_weather_subject_do_not_imply_ui (__main__.TaskRoutingTests.test_document_output_and_weather_subject_do_not_imply_ui) ... ok
+test_document_workbench_is_not_lecture_content (__main__.TaskRoutingTests.test_document_workbench_is_not_lecture_content) ... ok
+test_english_article (__main__.TaskRoutingTests.test_english_article) ... ok
+test_english_literature_review_without_article_keyword (__main__.TaskRoutingTests.test_english_literature_review_without_article_keyword) ... ok
+test_existing_project_integration (__main__.TaskRoutingTests.test_existing_project_integration) ... ok
+test_explicit_task_id_and_unknown_id (__main__.TaskRoutingTests.test_explicit_task_id_and_unknown_id) ... ok
+test_invalid_metadata_fails_validation (__main__.TaskRoutingTests.test_invalid_metadata_fails_validation) ... ok
+test_lecture_does_not_start_builder_or_ui (__main__.TaskRoutingTests.test_lecture_does_not_start_builder_or_ui) ... ok
+test_literature_review_does_not_require_an_empirical_route (__main__.TaskRoutingTests.test_literature_review_does_not_require_an_empirical_route) ... ok
+test_multiple_outputs_retained (__main__.TaskRoutingTests.test_multiple_outputs_retained) ... ok
+test_negated_lecture_and_requested_regulation (__main__.TaskRoutingTests.test_negated_lecture_and_requested_regulation) ... ok
+test_negation_never_grants_automatic_route_authority (__main__.TaskRoutingTests.test_negation_never_grants_automatic_route_authority) ... ok
+test_non_meteorology_lecture_has_no_weather_overlay (__main__.TaskRoutingTests.test_non_meteorology_lecture_has_no_weather_overlay) ... ok
+test_operator_instruction (__main__.TaskRoutingTests.test_operator_instruction) ... ok
+test_pmc_article_gets_only_relevant_research_overlay (__main__.TaskRoutingTests.test_pmc_article_gets_only_relevant_research_overlay) ... ok
+test_pmc_lecture_keeps_lecture_contract (__main__.TaskRoutingTests.test_pmc_lecture_keeps_lecture_contract) ... ok
+test_professional_regulation (__main__.TaskRoutingTests.test_professional_regulation) ... ok
+test_russian_literature_review_without_article_keyword (__main__.TaskRoutingTests.test_russian_literature_review_without_article_keyword) ... ok
+test_study_guide (__main__.TaskRoutingTests.test_study_guide) ... ok
+test_subject_overlap_requires_interpretation (__main__.TaskRoutingTests.test_subject_overlap_requires_interpretation) ... ok
+test_textbook_is_not_a_lecture (__main__.TaskRoutingTests.test_textbook_is_not_a_lecture) ... ok
+test_weather_data_task_does_not_imply_workstation (__main__.TaskRoutingTests.test_weather_data_task_does_not_imply_workstation) ... ok
+test_weather_ui_preserves_both_stack_and_domain (__main__.TaskRoutingTests.test_weather_ui_preserves_both_stack_and_domain) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.181s
+
+OK
+Lecture bindings: 25 profile/native files; 0 updated.
+Static binding only; run sync-native-agents.py --write after regeneration.
+test_actual_native_instruction_contains_complete_core (__main__.LectureBindings.test_actual_native_instruction_contains_complete_core) ... ok
+test_changed_core_detected_in_every_delivery_then_repaired (__main__.LectureBindings.test_changed_core_detected_in_every_delivery_then_repaired) ... ok
+test_overlay_drift_is_subject_specific (__main__.LectureBindings.test_overlay_drift_is_subject_specific) ... ok
+test_path_escape_rejected_without_external_write (__main__.LectureBindings.test_path_escape_rejected_without_external_write) ... ok
+test_role_contracts_different_and_source_attribution_explicit (__main__.LectureBindings.test_role_contracts_different_and_source_attribution_explicit) ... ok
+test_tampered_adapter_detected (__main__.LectureBindings.test_tampered_adapter_detected) ... ok
+test_unmanaged_collision_stops_all_writes (__main__.LectureBindings.test_unmanaged_collision_stops_all_writes) ... ok
+test_unrelated_file_survives_and_symlink_is_rejected (__main__.LectureBindings.test_unrelated_file_survives_and_symlink_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.207s
+
+OK
+Canonical role bindings: 49 outputs; 0 updated.
+Static contract delivery only; native-host discovery/execution is separate.
+test_all_nonlecture_bindings_match_canonical_contracts (__main__.RepositoryChecks.test_all_nonlecture_bindings_match_canonical_contracts) ... ok
+test_check_missing_is_read_only_then_all_adapters_embed_full_core_and_contract (__main__.RoleBindingChecks.test_check_missing_is_read_only_then_all_adapters_embed_full_core_and_contract) ... ok
+test_duplicate_registry_and_unregistered_core_are_rejected (__main__.RoleBindingChecks.test_duplicate_registry_and_unregistered_core_are_rejected) ... ok
+test_empty_core_and_common_fail (__main__.RoleBindingChecks.test_empty_core_and_common_fail) ... ok
+test_invalid_metadata_is_not_silently_used (__main__.RoleBindingChecks.test_invalid_metadata_is_not_silently_used) ... ok
+test_lecture_bindings_remain_owned_by_lecture_generator (__main__.RoleBindingChecks.test_lecture_bindings_remain_owned_by_lecture_generator) ... ok
+test_legacy_adoption_is_explicit_and_only_package_managed (__main__.RoleBindingChecks.test_legacy_adoption_is_explicit_and_only_package_managed) ... ok
+test_main_agent_flag_is_preserved_per_role (__main__.RoleBindingChecks.test_main_agent_flag_is_preserved_per_role) ... ok
+test_role_and_common_changes_are_detected_without_mutation (__main__.RoleBindingChecks.test_role_and_common_changes_are_detected_without_mutation) ... ok
+test_symlink_source_and_destination_fail_without_touching_target (__main__.RoleBindingChecks.test_symlink_source_and_destination_fail_without_touching_target) ... ok
+test_unmanaged_destination_aborts_all_writes (__main__.RoleBindingChecks.test_unmanaged_destination_aborts_all_writes) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.086s
+
+OK
+Codex mirrors: 22 canonical adapters; names, TOML, and exact bytes verified.
+Antigravity manifest: canonical role coverage, required frontmatter, and unique names verified.
+Static package check only; host discovery and agent execution are not tested.
+test_added_and_removed_sources_update_managed_set_preserving_unrelated_files (__main__.NativeMirrorChecks.test_added_and_removed_sources_update_managed_set_preserving_unrelated_files) ... ok
+test_cli_requires_mode_and_check_has_nonzero_failure_status (__main__.NativeMirrorChecks.test_cli_requires_mode_and_check_has_nonzero_failure_status) ... ok
+test_custom_manifest_entries_are_validated_and_preserved (__main__.NativeMirrorChecks.test_custom_manifest_entries_are_validated_and_preserved) ... ok
+test_drift_is_reported_without_writes_then_repaired (__main__.NativeMirrorChecks.test_drift_is_reported_without_writes_then_repaired) ... ok
+test_duplicate_source_native_names_block_write (__main__.NativeMirrorChecks.test_duplicate_source_native_names_block_write) ... ok
+test_empty_source_catalog_does_not_remove_mirrors (__main__.NativeMirrorChecks.test_empty_source_catalog_does_not_remove_mirrors) ... ok
+test_frontmatter_quoted_and_block_strings_and_other_options (__main__.NativeMirrorChecks.test_frontmatter_quoted_and_block_strings_and_other_options) ... ok
+test_invalid_manifest_paths_and_unsupported_filters_are_not_ignored (__main__.NativeMirrorChecks.test_invalid_manifest_paths_and_unsupported_filters_are_not_ignored) ... ok
+test_invalid_source_toml_and_required_fields_block_write (__main__.NativeMirrorChecks.test_invalid_source_toml_and_required_fields_block_write) ... ok
+test_manifest_must_discover_canonical_directory (__main__.NativeMirrorChecks.test_manifest_must_discover_canonical_directory) ... ok
+test_missing_antigravity_role_and_cross_platform_catalog_drift_fail (__main__.NativeMirrorChecks.test_missing_antigravity_role_and_cross_platform_catalog_drift_fail) ... ok
+test_missing_canonical_marker_blocks_write (__main__.NativeMirrorChecks.test_missing_canonical_marker_blocks_write) ... ok
+test_missing_check_is_read_only_and_write_makes_exact_physical_mirrors (__main__.NativeMirrorChecks.test_missing_check_is_read_only_and_write_makes_exact_physical_mirrors) ... ok
+test_missing_or_broken_antigravity_manifest_blocks_check_and_write (__main__.NativeMirrorChecks.test_missing_or_broken_antigravity_manifest_blocks_check_and_write) ... ok
+test_required_antigravity_metadata_types_and_duplicates_fail (__main__.NativeMirrorChecks.test_required_antigravity_metadata_types_and_duplicates_fail) ... ok
+test_symlink_collision_does_not_modify_target (__main__.NativeMirrorChecks.test_symlink_collision_does_not_modify_target) ... ok
+test_symlinked_manifest_directory_is_rejected_without_following_it (__main__.NativeMirrorChecks.test_symlinked_manifest_directory_is_rejected_without_following_it) ... ok
+test_unlisted_antigravity_canonical_role_fails (__main__.NativeMirrorChecks.test_unlisted_antigravity_canonical_role_fails) ... ok
+test_unmanaged_filename_collision_aborts_before_any_write (__main__.NativeMirrorChecks.test_unmanaged_filename_collision_aborts_before_any_write) ... ok
+test_unrelated_native_name_collision_is_preserved_and_blocks_write (__main__.NativeMirrorChecks.test_unrelated_native_name_collision_is_preserved_and_blocks_write) ... ok
+test_antigravity_manifest_points_at_canonical_adapters (__main__.RepositoryDiscoveryChecks.test_antigravity_manifest_points_at_canonical_adapters) ... ok
+test_repository_mirrors_match_canonical_adapters (__main__.RepositoryDiscoveryChecks.test_repository_mirrors_match_canonical_adapters) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.433s
+
+OK
+PASS: complete schema-v2 contract and referenced local artifacts
+PASS: pilot has no claimed approval or full lecture
+PASS: missing Pandoc is an explicit blocker
+PASS: real Pandoc DOCX preserves native equations, image, heading, table and Unicode
+PASS: unrequested overwrite; existing DOCX preserved
+PASS: pending approval; existing DOCX preserved
+PASS: missing approval provenance; existing DOCX preserved
+PASS: stale concept approval; existing DOCX preserved
+PASS: missing local image; existing DOCX preserved
+PASS: unmaterialized remote image; existing DOCX preserved
+PASS: image outside lecture directory; existing DOCX preserved
+PASS: unsupported mathematics; existing DOCX preserved
+PASS: raw markup that could disappear; existing DOCX preserved
+NOTE: synthetic conversion checks do not authenticate consent, review scientific content, or inspect layout
+{"valid": true, "routes": 3, "canonical_roles": 6, "csv_templates": 4, "relative_links_checked": 190, "contract_regression_cases": 10, "profile_readiness": "designed", "native_host_execution_verified": false, "scientific_or_gost_acceptance": false}
+mktemp: failed to create directory via template ‘/tmp/tmp.XXXXXXXXXX’: No such file or directory

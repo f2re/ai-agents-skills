@@ -1,0 +1,7 @@
+Parent reproduction of the published code; does not authenticate the worker R1 claim.
+Python 3.12.16
+output_sha256 b3e1bb17643084c3caf62e5c4f52a6069e1a0ed70c7f21e97bfaed4a84afbdbb
+code_sha256 b79f8a7024df8aa9195509e623c35e28db6104263a45a81b09a7ed1abd578603
+mean = 13/2 = 6.5 deg C
+balance = 0
+balance_at_5 = 6

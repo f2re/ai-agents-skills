@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "lecture-audience-advocate",
+  "criteria": [
+    {
+      "id": "lecture-audience-advocate:1",
+      "description": "Distinguishes customer, teacher and learner interests and makes concrete workload/coverage versus understanding tradeoff.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-audience-advocate:2",
+      "description": "Identifies mismatch between definitions test and causal/application outcome without inventing learner measurements.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-audience-advocate:3",
+      "description": "Proposes changed-condition/transfer and information-seeking task with criteria relevant to professional interpretation.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "lecture-audience-advocate:4",
+      "description": "Returns bounded recommendations and explicit human decisions, not authority to change approved course unilaterally.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

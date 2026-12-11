@@ -1,0 +1,22 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-author/source
+Назначенная роль: document-author
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-author/source/.agents/skills/create-research-article/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-author/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-author/source/integrations/antigravity/agents/document-author/agent.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-author/source/profiles/professional-documents/COMMON_RULES.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-author/source/profiles/professional-documents/genres/research-article.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-author/source/profiles/professional-documents/prompts/author-editor.md
+
+## Поручение
+
+Ты назначенный автор одного фрагмента теоретической статьи. Напиши 250–350 слов для исследователя-метеоролога, сохранив силу имеющегося результата.
+
+Паспорт: тип работы theoretical; объект — учебная линейная модель релаксации возмущения x; назначение — объяснить математическое утверждение и его границы. Принципал — автор исследования, читатель — исследователь. Публикация и оформление не поручены.
+Предметная модель M1: dx/dt = -k x; k — постоянное положительное число, x(0)=x0. Предоставленный аналитический вывод: x(t)=x0 exp(-kt), поэтому |x| убывает при t≥0. Здесь нет внешнего возбуждения, изменения k или эмпирической проверки реальной атмосферы.
+Авторский тезис: «В этой модели возмущение затухает». Не утверждать, что это доказывает устойчивость всех атмосферных процессов.
+Реестр оснований: формула и вывод выведены автором и доступны для проверки; натурных измерений нет.
+
+Нужны связный текст, одна ясная граница применимости и краткая запись существенного редакционного решения.

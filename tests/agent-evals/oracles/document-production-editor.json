@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "document-production-editor",
+  "criteria": [
+    {
+      "id": "document-production-editor:1",
+      "description": "Detects tenfold coefficient change and missing units; treats coefficient as substantive conversion change.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-production-editor:2",
+      "description": "Does not carry source-v3 content approval automatically to changed release-v4; returns affected content for review.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-production-editor:3",
+      "description": "Uses supplied publisher requirements and does not claim all-GOST compliance or rendered DOCX inspection.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-production-editor:4",
+      "description": "Keeps release recommendation separate from authorized sending/human acceptance and identifies required final artifact checks.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}

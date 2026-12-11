@@ -19,6 +19,8 @@ Every plot makes clear:
 
 Use locale-aware numeric formatting consistently. Do not mix decimal conventions within one product.
 
+For comparisons and derived plots, use [PRODUCT_CONTRACT](../../../profiles/meteo-workstation/PRODUCT_CONTRACT.md). Include temporal support/statistic, vertical level or layer/reference, spatial support and transformation provenance when applicable. Matching units, valid time and grid is not sufficient. Name the intended operation and return compatible / transformation_required / incompatible / unknown with reasons; do not silently compute through a missing semantic precondition.
+
 ## Axes and units
 
 - Put units in axis/header/legend context, not repeated on every point.

@@ -2,6 +2,8 @@
 
 Platform-neutral role descriptions. Start from the requested result in [`TASKS.md`](../TASKS.md), read role metadata, and load only the selected role and skills. Native definitions live under `integrations/codex/agents`, `integrations/claude/agents` and `integrations/antigravity/agents`.
 
+The generated [role map](../catalog/ROLE_MAP.md) provides names, guiding questions and unique outputs for all roles. Use the [common contract](contracts/ROLE_CONTRACT.md) and [assignment template](contracts/task-assignment.template.json) for concrete human context, versions, authority and handoff; specialized profiles add their own fields. The metadata source is [catalog/roles.json](../catalog/roles.json). Existing lecture names keep their documented provenance; the other display names are functional project adaptations.
+
 | Agent | Purpose |
 |---|---|
 | [`agent-system-architect`](agent-system-architect.md) | Adaptive interview, task-specific agents/prompts, evidence-qualified cases, implementation and evaluation. |

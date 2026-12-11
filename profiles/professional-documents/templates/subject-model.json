@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "template_kind": "subject-model",
+  "is_template": true,
+  "document_id": null,
+  "revision": null,
+  "owner_role": "document-methodologist",
+  "genre": null,
+  "research_kind": null,
+  "scope": null,
+  "source_references": [],
+  "entities": [],
+  "relations": [],
+  "claims": [],
+  "transitions": [],
+  "learning_outcomes": [],
+  "unknowns": [],
+  "revisit_when": [],
+  "record_fields": {
+    "entities": [
+      "id",
+      "kind",
+      "definition",
+      "identity_rule",
+      "representation"
+    ],
+    "relations": [
+      "id",
+      "from_id",
+      "to_id",
+      "relation_type",
+      "conditions",
+      "evidence_ids",
+      "limits",
+      "counterexample"
+    ],
+    "claims": [
+      "id",
+      "statement",
+      "entity_ids",
+      "relation_ids",
+      "evidence_ids",
+      "evidence_status",
+      "limits",
+      "discriminating_check"
+    ],
+    "transitions": [
+      "id",
+      "object_id",
+      "from_state",
+      "event",
+      "inputs",
+      "actor",
+      "authority_basis",
+      "action",
+      "result",
+      "to_state",
+      "execution_record",
+      "responsibility_recipient",
+      "terminal"
+    ],
+    "learning_outcomes": [
+      "id",
+      "reader_action",
+      "prerequisite_ids",
+      "concept_ids",
+      "misconception",
+      "explanation_reference",
+      "worked_example_reference",
+      "independent_task_reference",
+      "changed_condition",
+      "success_criterion"
+    ]
+  },
+  "usage": "Создайте рабочую копию или эквивалентную таблицу/Markdown. Заполните только применимую жанровую ветвь; неизвестное помечайте null/unknown. ID связывают утверждения и проверку, но не устанавливают достоверность. Не путать subject-model с coverage-and-changes. После назначения document_id установите is_template=false; это не означает готовность."
+}

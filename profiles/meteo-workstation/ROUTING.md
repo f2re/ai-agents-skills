@@ -4,7 +4,9 @@ Route each meteorological task to the affected domain skills and target stack on
 
 ## Route 0 — project authority & scientific validation
 
-Check repository-local `AGENTS.md`, `DESIGN.md`, GRACE contracts (such as 1:1 port contours vs modern workstation surfaces) and meteorological verification rules before altering any layout or data contract. Final outputs affecting observations, forecasts, units, isolines or time semantics require meteorological domain review (for example `meteorologist-validator` when present).
+Check repository-local `AGENTS.md`, `DESIGN.md`, applicable lifecycle contracts (including GRACE when the project uses it) and meteorological verification rules before altering layout or a data contract. Final outputs affecting observations, forecasts, units, isolines or time semantics require meteorological domain review.
+
+Use [PRODUCT_CONTRACT](PRODUCT_CONTRACT.md) to resolve the example meteorologist-validator hook into an actually available project role, tool or human. Pass the changed versions, criteria and evidence. If a mandatory criterion has no available checker, report unverified for that criterion and complete independent permitted work; do not fabricate a role or physical PASS.
 
 ## Route 1 — new primary weather surface or workstation redesign
 
@@ -59,6 +61,8 @@ Never collapse independent meteorological axes (for example `run` and `valid_tim
 - `meteorologist-workstation-ux`
 - `time-data-navigation`
 - `operator-accessibility-and-safety`
+
+For Route 6 comparisons, first state the intended operation and evaluate PRODUCT_CONTRACT identity/support/transformations. Carry the resulting compatible / transformation_required / incompatible / unknown verdict into implementation and acceptance.
 
 ## Agent composition
 

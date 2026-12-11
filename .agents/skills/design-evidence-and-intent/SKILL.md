@@ -7,6 +7,10 @@ description: Reconstruct the real design and interaction contract of an existing
 
 Use before auditing or changing an existing product surface.
 
+## Human context
+
+Receive the principal, end user, decision owner and allowed audit/edit scope from the caller or explicit project task. These may be different people; do not infer them from a screenshot. Reuse known answers, label consequential unknowns and continue independent evidence collection.
+
 ## Evidence order
 
 Inspect in this order:

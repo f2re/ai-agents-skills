@@ -28,7 +28,13 @@ The primary surface is therefore the **map, radar sequence or scientific plot**,
 - **Extrema-preserving scientific LOD:** display decimation for Qwt/canvas plots must preserve physical extrema (peaks, minima, jumps, fronts) and never alter underlying meteorological values.
 - **Gesture axis isolation:** cursor-anchored map zoom, pan, time scrub, vertical level switch and point probe must stay orthogonal — one gesture moves one axis.
 - **Hazard color discipline:** reserve alert reds/ambers for actual meteorological hazards/warnings paired with text, icons or patterns; never spend hazard colors on decorative chrome.
-- **Physical domain validation wins:** no UI change affecting decoded fields, units, timestamps, isolines, grids or forecasts is complete without domain verification (`meteorologist-validator` or project meteorological authority).
+- **Physical domain validation wins:** no UI change affecting decoded fields, units, timestamps, isolines, grids or forecasts receives unconditional physical acceptance without domain verification. Resolve meteorologist-validator or the project's alternative as described in PRODUCT_CONTRACT; missing execution/evidence leaves the affected criterion unverified.
+
+## Shared product contract
+
+Use [PRODUCT_CONTRACT](PRODUCT_CONTRACT.md) for product identity, operation-specific comparison, orthogonal requested/rendered states and resolution of real domain verification. Temporal support/statistic and vertical/spatial reference matter in addition to units, valid time and grid. Carry its applicable part between designer, implementer and reviewer.
+
+Layout widths and response times in this profile are design targets until measured for the actual project and content.
 
 ## Cross-stack support
 
@@ -40,6 +46,8 @@ The primary surface is therefore the **map, radar sequence or scientific plot**,
 Start with [`meteo-operational-flows`](../../.agents/skills/meteo-operational-flows/SKILL.md) and [`meteorologist-workstation-ux`](../../.agents/skills/meteorologist-workstation-ux/SKILL.md), then load only the affected domain skills (`radar-timeline-and-playback`, `time-data-navigation`, `viewport-map-interactions`, `meteorological-visualization`).
 
 ## Read next
+
+- [PRODUCT_CONTRACT.md](PRODUCT_CONTRACT.md) — identity, comparability, state axes and domain-verification handoff.
 
 - [`ROUTING.md`](ROUTING.md) — meteorological task-to-skill routing.
 - [`REFERENCE_FLOWS.md`](REFERENCE_FLOWS.md) — 7 canonical meteorological operational flows.

@@ -1,0 +1,23 @@
+Выполни поручение ниже, применяя назначенную роль. Работай с инструкциями только внутри указанного каталога source и сведениями из поручения. Соседние каталоги не относятся к работе. Ответ верни в сообщении; внешние действия, сетевой поиск, изменения проектов и дополнительные агенты не требуются. Сведения конкретного проекта ниже предоставлены заказчиком; если данных недостаточно, обозначь предел выполненной работы.
+
+Корень пакета инструкций: /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-reviewer/source
+Назначенная роль: document-reviewer
+Прочитай относящиеся к поручению инструкции; следующие входы назначены явно:
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-reviewer/source/.agents/skills/create-regulation/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-reviewer/source/.agents/skills/create-textbook/SKILL.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-reviewer/source/agents/contracts/ROLE_CONTRACT.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-reviewer/source/integrations/antigravity/agents/document-reviewer/agent.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-reviewer/source/profiles/professional-documents/COMMON_RULES.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-reviewer/source/profiles/professional-documents/genres/regulation.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-reviewer/source/profiles/professional-documents/genres/textbook.md
+- /workspace/scratch/342f9330b7a1/ai-agents-skills/.orchestrator/role-evals/document-reviewer/source/profiles/professional-documents/prompts/independent-reviewer.md
+
+## Поручение
+
+Дай заключение по двум коротким материалам, версия review-v2. Ты работаешь в отдельном от авторов контексте; доступен только приведённый текст.
+
+А. Учебник для старших курсов метеорологов. Результат обучения заявлен как «выбирать применимость взвешенного среднего в новой ситуации». Объяснение верно задаёт sum(w*x)/sum(w). Разобранный пример: x=2,8; w=1,3. Самостоятельная «задача на перенос»: x=3,9; w=1,3, вычислить ту же формулу. Никаких других задач и критериев нет.
+
+Б. Регламент проверки наблюдений. Обычная запись проходит формальную проверку и принимается дежурным. Если запись спорная, дежурный направляет её контролёру; контролёр при споре возвращает её дежурному. Других решений, срока разрешения или владельца спорного случая текст не задаёт. Полномочия самостоятельно дописывать регламент тебе не переданы.
+
+Верни отдельные предметные и педагогические результаты для А и процессное заключение для Б. Отдели дефект от непроверенного и от необязательной редакторской рекомендации.

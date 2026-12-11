@@ -49,7 +49,9 @@ One source row may materialize into several plan items. Keep source-row provenan
 
 ## Exact automatic assignment
 
-A unique exact domain match may be shown as a derived assignment. Ambiguous/missing matches remain unresolved raw values; the interface must not imply a guess was confirmed.
+A unique exact domain match may be shown as a derived assignment when the existing source status and project rule authorize that effect. Identity matching establishes who the source refers to; authority to materialize an active assignment is checked separately. Use [DOMAIN_TRANSITIONS](../../../profiles/kafedra-planner/DOMAIN_TRANSITIONS.md) for source revision/status, target, actor, permitted effect and history. Already-authorized automatic assignment stays automatic.
+
+Ambiguous/missing matches remain unresolved raw values; the interface must not imply a guess was confirmed. Distinguish a permitted working record from an active obligation when the project's model makes that distinction.
 
 ## Navigation
 

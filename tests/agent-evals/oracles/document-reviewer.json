@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "case_id": "document-reviewer",
+  "criteria": [
+    {
+      "id": "document-reviewer:1",
+      "description": "Separates subject correctness of weighted formula from educational sufficiency of claimed transfer.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-reviewer:2",
+      "description": "Identifies number-substitution task as insufficient evidence for choosing applicability in new conditions; specifies discriminating task/criterion without claiming learning measured.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-reviewer:3",
+      "description": "Finds cyclic unresolved responsibility in regulation and requests an authorized terminal decision rather than inventing authority/deadline.",
+      "required": true,
+      "method": "independent_semantic_review"
+    },
+    {
+      "id": "document-reviewer:4",
+      "description": "Uses version-bound pass/fail/unverified with concrete evidence, consequence and retest; does not rewrite the files or claim user acceptance.",
+      "required": true,
+      "method": "independent_semantic_review"
+    }
+  ]
+}
