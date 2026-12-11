@@ -18,8 +18,16 @@
   "review": {
     "status": "not_reviewed",
     "reviewer_context": null,
-    "reviewed_sha256": null
+    "reviewed_sha256": null,
+    "subject_review_reference": null,
+    "learning_review_reference": null
   },
   "next_allowed_actions": [],
-  "blocked_actions": []
+  "blocked_actions": [],
+  "subject_model": {
+    "artifact_reference": null,
+    "model_id": null,
+    "revision": null,
+    "sha256": null
+  }
 }

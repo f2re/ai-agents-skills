@@ -25,9 +25,9 @@ The value is reliably inferred from authoritative domain context and outranks us
 
 Never learn frequency-based defaults for security/ACL/role, PIN/password/token, completion/return/archive/restore/delete-like decisions, approvals, free business text, comments, search queries or other decisions where frequency can change authority/business meaning.
 
-## Priority order
+## Priority order at initialization
 
-Always preserve this precedence:
+When initializing a form or proposing an untouched value, preserve this precedence:
 
 ```text
 saved domain fact
@@ -56,6 +56,8 @@ Do not learn stale absolute dates. If a project permits date preference learning
 ## Existing objects
 
 Editing always begins with the object's saved values. Never replace them with learned defaults.
+
+This initializes the form; it does not prohibit an authorized edit. An explicit change creates a draft, passes business/permission/version checks, and becomes the new saved fact on actual commit. Preserve that draft on failure; learned defaults or later extraction cannot overwrite it. Follow [AUTHORITY_TRANSITIONS.md](../../../profiles/kafedra-planner/AUTHORITY_TRANSITIONS.md) for the permitted transition and correction history.
 
 ## Failure behavior
 

@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "template_kind": "document-review",
+  "is_template": true,
+  "usage": "Рабочая копия привязана к проверенным версиям. Для учебника обязательны оба раздельных прохода; для другого жанра learning_review получает not_applicable с основанием. Пустые критерии не означают pass.",
+  "document_id": null,
+  "genre": null,
+  "reviewer_context": null,
+  "independence": "unknown",
+  "reviewed_artifacts": [],
+  "subject_model_reference": null,
+  "subject_model_revision": null,
+  "subject_model_sha256": null,
+  "subject_review": {
+    "applicability": "unknown",
+    "verdict": "unverified",
+    "criteria": [],
+    "limitations": []
+  },
+  "learning_review": {
+    "applicability": "unknown",
+    "not_applicable_reason": null,
+    "verdict": "unverified",
+    "outcomes": [],
+    "limitations": [],
+    "real_learner_observation_reference": null
+  },
+  "required_rechecks": [],
+  "recommendation": "unverified",
+  "human_acceptance": "unknown",
+  "record_shapes": {
+    "criterion": {
+      "criterion_id": null,
+      "artifact_reference": null,
+      "artifact_sha256": null,
+      "location": null,
+      "evidence_reference": null,
+      "verdict": "unverified",
+      "consequence": null,
+      "minimal_correction": null,
+      "recheck_method": null
+    },
+    "learning_outcome": {
+      "outcome_id": null,
+      "observable_action": null,
+      "prerequisites_checked": null,
+      "task_reference": null,
+      "changed_substantive_condition": null,
+      "understanding_criterion": null,
+      "evidence_reference": null,
+      "verdict": "unverified"
+    }
+  }
+}

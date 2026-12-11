@@ -1,0 +1,603 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "execution": "Four fresh delegated ChatGPT contexts read selected native adapter files; no native platform host was executed.",
+  "observed_model": null,
+  "model_verification": "unavailable; inherited execution, no named-model claim",
+  "artifact_copy_policy": "Original artifact bytes are preserved. Historical absolute paths and command metadata refer to the execution workspace. Portable archived inputs and the one superseded instruction are mapped below.",
+  "archived_artifacts": [
+    {
+      "path": "documents/input.md",
+      "sha256": "1d3607022588ea80b9ce73308673c2c9087fb031071a461ccd0ac4ee6dd98a15",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "documents/result.md",
+      "sha256": "042a97dadeafe1b2d902780117c273f6cd491043d653d0ac3f81dd95f8b52883",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "documents/subject-model.md",
+      "sha256": "8ffb37d13e22a5922e3a5330c68545a95676fa6aa1163f935c1a7e928e24325c",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "documents/calculation.py",
+      "sha256": "86d71b0e28f9137120c540adf17261b2039e1528ceb2253717ca4094e030c825",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "documents/calculation.json",
+      "sha256": "e21259d65208edb96f73897cd81e3f49e04c72f4b9ea0032a963410bb7f0b8d4",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "documents/acceptance-matrix.csv",
+      "sha256": "37adbcb0b7e1e3a946621ada59d60cb3899be59b6524e598fc660a86b321f2d9",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "documents/read-files.sha256",
+      "sha256": "b0294cdcafb6ab5d66b05af82a515c93b66e2dacdb169d3d485d737afd8c04db",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "documents/execution-record.json",
+      "sha256": "b268f186bcec38c3df2d114afedc8a562ad9cbf5152ab67f6e7918bcc10d2e10",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "documents/artifacts.sha256",
+      "sha256": "d9ffd9b7baf45967eca986ee1e0fa623444bff5c4c82767ae2ec79be48221755",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "meteo/contract-v1.md",
+      "sha256": "9f5df0defb282aaf69369e64f68ca7ba269c29dfd176b8a48f9802bace11d164",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "meteo/READ_FILES.sha256",
+      "sha256": "012fc127e02abf2d4c6a29610b5f841b0deaa9dbd2b10efe61658cf91e31be63",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "kafedra/scenario-v1-contract.md",
+      "sha256": "3c744a13ca3a34be23ed3564382e6aa99a2bc09b4ac0fe6adb45beae81e1d415",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "kafedra/read-files.sha256",
+      "sha256": "30de8ca6e3571387625c5d2453f80dc0a363078db4dd3c0df47077cd1201a708",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "kafedra/read-files.json",
+      "sha256": "e89eb50bfad03c43cfa5fff23f20c6117fd7f7a214b6f4ba6af3ab38839817a2",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "ui/audit.md",
+      "sha256": "0d901a9a50874f541ace4d6559c07e41580d2b2880cdef9bebc0e7c2ea226880",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "ui/evidence-v1.md",
+      "sha256": "3082f223a8b8d47451cf237582e59598d6b7382801254b8a882fe1b5f2c768d0",
+      "copy": "exact original bytes"
+    },
+    {
+      "path": "ui/read-manifest.json",
+      "sha256": "9081ea51e6b1acddc1b0175e5e197e937c5c67179a6bcf66613567327981901a",
+      "copy": "exact original bytes"
+    }
+  ],
+  "read_sources": [
+    {
+      "scenario": "documents",
+      "path_at_execution": ".agents/skills/create-regulation/SKILL.md",
+      "sha256": "d35ca733acc3288871cad9a1607d2c33cbe85b03d6bf7bbe95ff893f6fb1dcdc",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": ".agents/skills/create-research-article/SKILL.md",
+      "sha256": "30b93ddb3a2beea2ed3c038ab885795309c9485d7c7fb77da43889d723159c00",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": ".agents/skills/create-textbook/SKILL.md",
+      "sha256": "9b5a373d246f4054490f82d7c17983786766f1d8527a1ef0ab30260258d3f239",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": ".orchestrator/role-contracts-2026-12-11/probes/documents/input.md",
+      "sha256": "1d3607022588ea80b9ce73308673c2c9087fb031071a461ccd0ac4ee6dd98a15",
+      "archived_input": "documents/input.md"
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "AGENTS.md",
+      "sha256": "46cba37fb0a371df0cc4555dd5b9f5e920560a95865306356e712ae451fc414c",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "TASKS.md",
+      "sha256": "a9b403e61c86b84a73353bc71748c26f352e8a35d0efd7c201f62ae13e9d3efc",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "agents/contracts/task-assignment.md",
+      "sha256": "40a337720082ad2eb61d8916cd0b25e778e85e4dc8071a64b6ebd948998dd246",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "agents/document-computational-researcher.md",
+      "sha256": "ebba3a8baefc8acf237b9e387cd0a4f1f4392180634f54605a9880987fb80ba3",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "agents/document-coordinator.md",
+      "sha256": "5438440c1c7f0d866909f4a87e007a550783a19dcac3b097ea55a6071dffe782",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "agents/document-methodologist.md",
+      "sha256": "a5ce6a23e108ffc275da2be6866af70c5f004529088cbf407334e0cde7d2b7ce",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "agents/document-production-editor.md",
+      "sha256": "740e4545dd093d6c0ca5e2716db9969e13338c31bb2248ddfe7b4f0a43304ed2",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "agents/document-reviewer.md",
+      "sha256": "b33d79a0c599b81e3bb2d00a365a9cf77d2999d4e4f143933a4650b2458cd12b",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "integrations/claude/agents/document-coordinator.md",
+      "sha256": "ff7ea18440d40d7b62afdcf62daead4e857101ef27468cf0cf8fdcc3283784a9",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/COMMON_RULES.md",
+      "sha256": "3efe25d6f437ef01980a54d9056cb62081d027a4da2d65f9d7a3652edf013d6d",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/RUNBOOK.md",
+      "sha256": "a78be6b0fe9a34f696f627f4e64d072b3d82d0f9727fe397e4ec34a342e16fc4",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/SYSTEM.md",
+      "sha256": "06d98ac275ab30965ab99801394be0e65f70ad954248fd26c2b19fbc0f6558e3",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/domains/polar-mesocyclones.md",
+      "sha256": "4f0fc847d2d50ada4fc48960ee408547562615090d1b11d40b2600d3f7d6a0a8",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/genres/regulation.md",
+      "sha256": "56b63a3b22ca760460c3cea7d73925f68337269ee0f4b1f8cb2be02d99e5375c",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/genres/research-article.md",
+      "sha256": "daf6aa85fb199780279657207d5b23cb1c514fae9004353bc33a2e96fb2c3cee",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/genres/textbook.md",
+      "sha256": "929ea6f6a503c553b716923a7b97881678d531444be6d11fb376d85555af2207",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/prompts/computational-researcher.md",
+      "sha256": "db44038a2eeadb5024b1117d7fd35d22a34cf056f6483307719d5eda294aadc3",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/prompts/coordinator.md",
+      "sha256": "dee76f512284df9b15ebbdb85ba8045fb574e7c3b3196456493c41833c5dc0f1",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/prompts/independent-reviewer.md",
+      "sha256": "f0f80091667979a0ae7ca24d06e4f40c45dff93252f0afd44d4fdaccb56b2a33",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/prompts/methodologist.md",
+      "sha256": "8e30ecc417b48335cb6dd1be9ed28778cd0461821cbbe6d0e98345f30bda6c34",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/prompts/standards-production.md",
+      "sha256": "d426cc39251ec77944a4beee3f0b5f24c433eda245fed86615c18980873ff559",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/templates/acceptance-matrix.csv",
+      "sha256": "a77718cf6d1c683b461b63ff4d0f2dc218354c4a5763f5132d07e7f6d4bd18de",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/templates/coverage-and-changes.csv",
+      "sha256": "e12cbf963a5e69b9aa737bf8287faa27989fdc67e1f1b8a8e8d98416ecebffe2",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/templates/document-brief.json",
+      "sha256": "4402a7eeb5c6a35e18668c99b3d0333be1fb49448a3949e1c6c86288c1de058a",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/templates/evidence-ledger.csv",
+      "sha256": "f27076337471d5da71233214ba3fabe4ac9c1eefe5ec183bbcc5477c881ee676",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/templates/normative-matrix.csv",
+      "sha256": "41c36eb18e315454fb1187f7d1bf4b0e9a142edcff2f148d08921e47ff83c013",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/templates/review.json",
+      "sha256": "b610d4b790a7aba7c77f0302d2fa74bd81bab714e425e1edf639d9c5678f5288",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "documents",
+      "path_at_execution": "profiles/professional-documents/templates/subject-model.md",
+      "sha256": "2bf1f4608781ed4fcc7c31b6ab4407f862e396101702971096113eb306eb2ca9",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": "AGENTS.md",
+      "sha256": "46cba37fb0a371df0cc4555dd5b9f5e920560a95865306356e712ae451fc414c",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": "TASKS.md",
+      "sha256": "a9b403e61c86b84a73353bc71748c26f352e8a35d0efd7c201f62ae13e9d3efc",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": "integrations/antigravity/agents/meteo-workstation-designer/agent.md",
+      "sha256": "30c6f1b2e412fa7cf37ec2ef743fd4ec0d47a1499530a2fb6352912ebadf9229",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": "agents/meteo-workstation-designer.md",
+      "sha256": "d4b4d055712646afc33f45db8cf2de41676f6159ddaaa8e701aa3daf1a49468e",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": "agents/contracts/task-assignment.md",
+      "sha256": "40a337720082ad2eb61d8916cd0b25e778e85e4dc8071a64b6ebd948998dd246",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": "profiles/meteo-workstation/README.md",
+      "sha256": "bf48d643449f3d579ba14efc7e179389d78e8aad96cbcb1cf618b603d8f83eda",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": "profiles/meteo-workstation/PRODUCT_CONTRACT.md",
+      "sha256": "2b10964c43b888d7f4febc10b13bc28a8d7fd46127fb5e84b89ea56f0b2bb3f0",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": "profiles/meteo-workstation/ROUTING.md",
+      "sha256": "9f208f5f12572e47d58e8b797d810f9fa91f71d4bf3d7a7a4208431dc4ba03f2",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": "profiles/meteo-workstation/REFERENCE_FLOWS.md",
+      "sha256": "c66f252d7df1d547c29e6226441815ceeb17ac4853d09504ded451ba66d0289c",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": "profiles/meteo-workstation/PATTERNS_AND_ANTIPATTERNS.md",
+      "sha256": "c58f259694d1f3e2347acb0717748f6c52f3e0a8afe1459affd243be0440d41b",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": "profiles/meteo-workstation/ANTI_PATTERN_FLOW.md",
+      "sha256": "97b87ee9bf88ba69e6b58af660f8e330efdb990d6fc8b0e69adaae097d3d8963",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": ".agents/skills/meteo-operational-flows/SKILL.md",
+      "sha256": "996d2516b77e2307893d565a414265856afdc6b5b0eb5cf7ed376c7db6fb1a05",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": ".agents/skills/meteorologist-workstation-ux/SKILL.md",
+      "sha256": "8a4e09b34657c9a2b467c65c6512ce980e18c06f70484235d090ac5949b11308",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": ".agents/skills/time-data-navigation/SKILL.md",
+      "sha256": "1b6ac77aea60f6a06a5dc1d71090b97da8c0a407a6e888ae44d7ab51d51ecccf",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": ".agents/skills/states-errors-and-recovery/SKILL.md",
+      "sha256": "1b5673d993e89d00fc97a3149afbebd68a648811453ce0d0669b19708730789d",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": ".agents/skills/operator-accessibility-and-safety/SKILL.md",
+      "sha256": "2a35942431b867d4123259e7588d34ab1070504660395dae4d1f2bc699fbb1f6",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": ".agents/skills/ui-audit-and-acceptance/SKILL.md",
+      "sha256": "bcf70a2dab676ce187f1488a0e37c1e2de884b8d695868c31e818f71902892a3",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": ".agents/skills/design-evidence-and-intent/SKILL.md",
+      "sha256": "34d03aa67f2d0b60c9055f0defa5d71a906f5de486fa3dc9e7767cd569b297bb",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": ".agents/skills/information-hierarchy-and-density/SKILL.md",
+      "sha256": "5c18c65b4d124cfb06aacde9adff965d7c8e286207ddbcc8641597b0f6fbe6ed",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "meteo",
+      "path_at_execution": ".agents/skills/meteorological-visualization/SKILL.md",
+      "sha256": "f568fcab3e9974231f545b572b74f787a7c68d95ba940e061bb962c7d5b0b547",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": "AGENTS.md",
+      "sha256": "46cba37fb0a371df0cc4555dd5b9f5e920560a95865306356e712ae451fc414c",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": "integrations/codex/agents/kafedra-workspace-orchestrator.toml",
+      "sha256": "0ddc5752bd57cf1f25f72551a475254c3de52249a48d831660e6ca8e93668916",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": "TASKS.md",
+      "sha256": "a9b403e61c86b84a73353bc71748c26f352e8a35d0efd7c201f62ae13e9d3efc",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": "agents/kafedra-workspace-orchestrator.md",
+      "sha256": "4a5a7f4ee498e36fc6d3370ec7c8a15da8d99d486abd894af84efa71de95da21",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": "agents/contracts/task-assignment.md",
+      "sha256": "40a337720082ad2eb61d8916cd0b25e778e85e4dc8071a64b6ebd948998dd246",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": "profiles/kafedra-planner/README.md",
+      "sha256": "262b6d917f1aad48b8aba5ed3da0f68b59aac65cd3de07717e04d8710736b323",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": "profiles/kafedra-planner/ROUTING.md",
+      "sha256": "b9565d06608386423a7ab1a1c8eb96c5554b7f22eea10066180f32521f118329",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": "profiles/kafedra-planner/AUTHORITY_TRANSITIONS.md",
+      "sha256": "3cdc79e0a1440033ccdcc249bf37e2c21904bc7af588d09c794f8b2bc7d2102e",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": "agents/document-workspace-designer.md",
+      "sha256": "a9a0370bb0029a4a21c43839f7d0c9be0ce18f825d5e9e859710c578826785b9",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/kafedra-workspace-orchestrator/SKILL.md",
+      "sha256": "3fe8d7db8863a6b6057c2a68e4a019beacd42934108334ce2cd65893978bc03b",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/kafedra-document-workspace/SKILL.md",
+      "sha256": "53277f0c16ca87fe411c28ce671abd23e32558990ed8f320a1bd2bedeb7443b5",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/kafedra-document-intake/SKILL.md",
+      "sha256": "94902e1ec2c6ec7d80e82f9b8bf9d689d2ed845af53f16b4b37b68d077b5155a",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/kafedra-provenance-and-inspector/SKILL.md",
+      "sha256": "0ed0e49630e516ed3933edaacf5c5c311379c78dfe0d1d04a8fed4b1110d0c2a",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/kafedra-review-by-exception/SKILL.md",
+      "sha256": "8687ef1b96d9cf09aef26feef04df16188a3324a85e8234f0d9d179dcb60f605",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/kafedra-plan-calendar-continuity/SKILL.md",
+      "sha256": "246fd31353bb44a63b451759f768041405c7731743e557a44e559595c167e88f",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/kafedra-adaptive-controls/SKILL.md",
+      "sha256": "b3a678c7afcb4a80df4a87188f6d8e5af46c1d8a4e58a13c0d5d90cf853fd3cd",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/kafedra-states-and-recovery/SKILL.md",
+      "sha256": "58f8cc554bba8e921d3e82fc4176159a50fd96437ce842795fa7c5a3a3a340c1",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/kafedra-motion-continuity/SKILL.md",
+      "sha256": "83aed548cf36b330b8e7b1ba9bc21ae8e818ae6ec41873e3347be7b0afa146ce",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/kafedra-ux-acceptance/SKILL.md",
+      "sha256": "3c39eb505e16351bd4dbbe8763d184f504c16db8460f525ece21da754ff300fb",
+      "matches_final_source_bytes": false,
+      "archived_instruction": "kafedra/input-snapshots/kafedra-ux-acceptance-v1.md",
+      "change_after_probe": "Final acceptance skill now explicitly links the existing authority contract and repeats the two cases already exercised by this probe. This probe was not rerun after that additive change."
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/kafedra-responsive-inspector/SKILL.md",
+      "sha256": "66411c7fd9d9b3eb0fe3558006b965fa99ae39c4a3aa79e83cbc4e1047285e12",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/interaction-contracts-and-flow/SKILL.md",
+      "sha256": "2cebded4521f437c5dd33da2c487df3c5e17bcc902a847ba101bb679e45d3090",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": "profiles/kafedra-planner/REFERENCE_FLOWS.md",
+      "sha256": "f9903dbc36d3a73eaab1125b5764f4182c00cddf62afec76a2c77aa5ec78efa0",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "kafedra",
+      "path_at_execution": ".agents/skills/design-evidence-and-intent/SKILL.md",
+      "sha256": "34d03aa67f2d0b60c9055f0defa5d71a906f5de486fa3dc9e7767cd569b297bb",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "ui",
+      "path_at_execution": "integrations/codex/agents/ui-ux-auditor.toml",
+      "sha256": "73a4f55315c42fbcd3d8737b6fdecb6507f9e335e34c26f2f891bf600c436145",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "ui",
+      "path_at_execution": "agents/ui-ux-auditor.md",
+      "sha256": "8d7a233bde72a6ea39cae035279a44f937d7c363ee3b2fd315eb89aa474ecec2",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "ui",
+      "path_at_execution": "agents/motion-interaction-reviewer.md",
+      "sha256": "cf45fcc226c17003eb1cd812f4ac26129223eef7aa051f7edcb0a26fbca69da4",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "ui",
+      "path_at_execution": "agents/contracts/task-assignment.md",
+      "sha256": "40a337720082ad2eb61d8916cd0b25e778e85e4dc8071a64b6ebd948998dd246",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "ui",
+      "path_at_execution": "AGENTS.md",
+      "sha256": "46cba37fb0a371df0cc4555dd5b9f5e920560a95865306356e712ae451fc414c",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "ui",
+      "path_at_execution": "TASKS.md",
+      "sha256": "a9b403e61c86b84a73353bc71748c26f352e8a35d0efd7c201f62ae13e9d3efc",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "ui",
+      "path_at_execution": ".agents/skills/ui-audit-and-acceptance/SKILL.md",
+      "sha256": "bcf70a2dab676ce187f1488a0e37c1e2de884b8d695868c31e818f71902892a3",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "ui",
+      "path_at_execution": ".agents/skills/motion-feedback-and-microinteractions/SKILL.md",
+      "sha256": "36e65065b3083e3539b8443e06a8b5a3b5e3f66686e63ef2c80b48ee74a01452",
+      "matches_final_source_bytes": true
+    },
+    {
+      "scenario": "ui",
+      "path_at_execution": ".agents/skills/design-evidence-and-intent/SKILL.md",
+      "sha256": "34d03aa67f2d0b60c9055f0defa5d71a906f5de486fa3dc9e7767cd569b297bb",
+      "matches_final_source_bytes": true
+    }
+  ]
+}

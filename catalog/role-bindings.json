@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "binding_version": 1,
+  "legacy_base_revision": "b1d8e1954b8393cdfddcffd2273ba68e79d0dc0b",
+  "assignment_file": "agents/contracts/task-assignment.md",
+  "roles": [
+    {
+      "id": "ai-skills-orchestrator",
+      "display_name": "Командир",
+      "platforms": {
+        "codex": {
+          "name": "ai_skills_orchestrator",
+          "description": "Routes lecture, article, regulation, textbook, agent-system design, repository integration and UI tasks to minimal skills, domain profiles and bounded specialists."
+        },
+        "claude": {
+          "name": "ai-skills-orchestrator",
+          "description": "Routes lecture, article, regulation, textbook, agent-system design, repository integration and UI tasks to minimal skills, domain profiles and bounded specialists."
+        },
+        "antigravity": {
+          "name": "ai-skills-orchestrator",
+          "description": "Routes lecture, article, regulation, textbook, agent-system design, repository integration and UI tasks to minimal skills, domain profiles and bounded specialists.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "13d64102f0a59fa18e8d899a5041c7bb06e594f914d711904b27fb813ba7f32f",
+        "claude": "b11e5c6eb6fc7494571e317b797879bf3a6e8f0656e012d29fc93062b4031958",
+        "antigravity": "5f8c6a7bdd0395ce528c787a7cd0a769fd17a1c6f0ab472a93400c9bc99a059c"
+      }
+    },
+    {
+      "id": "agent-system-architect",
+      "display_name": "Архитектор агентной системы",
+      "platforms": {
+        "codex": {
+          "name": "agent_system_architect",
+          "description": "Builds task-specific agents and prompts through an adaptive interview, evidence-qualified cases and version-bound evaluation."
+        },
+        "claude": {
+          "name": "agent-system-architect",
+          "description": "Builds task-specific agents and prompts through focused questions, evidence-qualified cases and version-bound evaluation."
+        },
+        "antigravity": {
+          "name": "agent-system-architect",
+          "description": "Builds task-specific agents and prompts through focused questions, case transfer and verifiable acceptance.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "a1bd294ae18c3c4b952eadba21ed96e13f7949c680a792a168c88bdec4b04c82",
+        "claude": "689f47108c8c266b85335892110568af690181a522d55c22e59c4b11064cea4c",
+        "antigravity": "b2b62bbd37989597f435302f386deb958edb00524951549bd3c2ffaf3c7a4325"
+      }
+    },
+    {
+      "id": "project-integration-architect",
+      "display_name": "Хранитель интеграции",
+      "platforms": {
+        "codex": {
+          "name": "project_integration_architect",
+          "description": "Safely integrates AI Agents Skills into an existing repository by preserving established AGENTS.md, DESIGN.md, CLAUDE.md, GEMINI.md, local skills, agents, rules, naming, and orchestration."
+        },
+        "claude": {
+          "name": "project-integration-architect",
+          "description": "Safely integrates AI Agents Skills into an existing repository without replacing its established project memory, design docs, local skills, agents, rules, or role model."
+        },
+        "antigravity": {
+          "name": "project-integration-architect",
+          "description": "Safely integrates AI Agents Skills into an existing repository without replacing established project instructions, design docs, local skills, agents, rules, or roles.",
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "eb03e990d31254866223467bbc3bd82ce5c75d6a7ab34a38618b735fc1dc4278",
+        "claude": "4c5f106e47bab69189ba7ed3ddba7d9b5878e1f48c22a5fbfe5ddb0f7d27ad3d",
+        "antigravity": "ca7161fb516178bbeeb2dcd3b3d20942d339bd47f44b4d52467f0549e2a62cc2"
+      }
+    },
+    {
+      "id": "document-coordinator",
+      "display_name": "Командир документов",
+      "platforms": {
+        "codex": {
+          "name": "document_coordinator",
+          "description": "Координировать статью, регламент или учебник: цель, жанр, передачи и итоговая приёмка."
+        },
+        "claude": {
+          "name": "document-coordinator",
+          "description": "Координировать статью, регламент или учебник: цель, жанр, передачи и итоговая приёмка."
+        },
+        "antigravity": {
+          "name": "document-coordinator",
+          "description": "Координировать статью, регламент или учебник: цель, жанр, передачи и итоговая приёмка.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "ed7435085d1be4157e3806710ffd27636b2da2b5626888648673dc23a96962b6",
+        "claude": "4ba6dcb00ddaa61a1eafd4ec3b90fae2c5611deb7613778736064786063585c6",
+        "antigravity": "ef495e632ab7c3fa3942d989ce7742e0ce5080047faffb6e3f4fe4dc78059add"
+      }
+    },
+    {
+      "id": "document-methodologist",
+      "display_name": "Картографиня предмета",
+      "platforms": {
+        "codex": {
+          "name": "document_methodologist",
+          "description": "Проверять понятия и источники, строить содержание и методику проверки документа."
+        },
+        "claude": {
+          "name": "document-methodologist",
+          "description": "Проверять понятия и источники, строить содержание и методику проверки документа."
+        },
+        "antigravity": {
+          "name": "document-methodologist",
+          "description": "Проверять понятия и источники, строить содержание и методику проверки документа.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "f23e094b5e8a26530879682c4828b93a3f5de46a02df7ce3fff7ddd3c8ea13f0",
+        "claude": "2d483d0e1fb8cf29e879d1f67355e1bed6bd39e4969d8000fc0bb7d5ecd78094",
+        "antigravity": "43061f8de4edbe1fe2c5722ad43a510e46084a487d892424340f53bfcef9b8ce"
+      }
+    },
+    {
+      "id": "document-computational-researcher",
+      "display_name": "Вычислительный исследователь",
+      "platforms": {
+        "codex": {
+          "name": "document_computational_researcher",
+          "description": "Выполнять необходимые расчёты с кодом, параметрами, журналами и происхождением результата."
+        },
+        "claude": {
+          "name": "document-computational-researcher",
+          "description": "Выполнять необходимые расчёты с кодом, параметрами, журналами и происхождением результата."
+        },
+        "antigravity": {
+          "name": "document-computational-researcher",
+          "description": "Выполнять необходимые расчёты с кодом, параметрами, журналами и происхождением результата.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "08dfb2b083b15b4f77738c7c38030d5cb85c05961099060eca0e33231102dfd8",
+        "claude": "819b4eb49a748119df0c32999b120caa043a0dc9e19b14a7954080be260b9f1e",
+        "antigravity": "a6a53797fc9c329b7b28eb5f51c2dc544357c412d37d142c52cbc45ceb77784d"
+      }
+    },
+    {
+      "id": "document-author",
+      "display_name": "Серафим, автор документа",
+      "platforms": {
+        "codex": {
+          "name": "document_author",
+          "description": "Создавать связный профессиональный текст с учётом исходных положений и существенных изменений."
+        },
+        "claude": {
+          "name": "document-author",
+          "description": "Создавать связный профессиональный текст с учётом исходных положений и существенных изменений."
+        },
+        "antigravity": {
+          "name": "document-author",
+          "description": "Создавать связный профессиональный текст с учётом исходных положений и существенных изменений.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "8198196093ffdd8740975b4aaf1cdb31b151da4df2ec8161d78946a45b9299b3",
+        "claude": "306b6e9340dabcb01ebcc368803dfd7536da3ffd97b8de524fbdd28a2c8c55f7",
+        "antigravity": "0326d41e50998b96b4ddd92092ce4614202d9e386e9f00c740968814a61540fd"
+      }
+    },
+    {
+      "id": "document-reviewer",
+      "display_name": "Фома, рецензент содержания",
+      "platforms": {
+        "codex": {
+          "name": "document_reviewer",
+          "description": "Независимо проверять содержание и выводы точной версии по первичным основаниям."
+        },
+        "claude": {
+          "name": "document-reviewer",
+          "description": "Независимо проверять содержание и выводы точной версии по первичным основаниям."
+        },
+        "antigravity": {
+          "name": "document-reviewer",
+          "description": "Независимо проверять содержание и выводы точной версии по первичным основаниям.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "5b994cec7543e51b3ae5f17ebf2c6d5a0a67d1d72183e4e80421968f0767203a",
+        "claude": "972cdd1d07482621f1bd1e56c7d92cdba7b9c60541dc0745d6e663ba2354411a",
+        "antigravity": "da78b51c30627c1be1d31999bbfe7547bfb31b19ea3c61102cc5b0129f1d1aba"
+      }
+    },
+    {
+      "id": "document-production-editor",
+      "display_name": "Редактор выпуска",
+      "platforms": {
+        "codex": {
+          "name": "document_production_editor",
+          "description": "Устанавливать применимость норм и готовить проверенные конечные файлы."
+        },
+        "claude": {
+          "name": "document-production-editor",
+          "description": "Устанавливать применимость норм и готовить проверенные конечные файлы."
+        },
+        "antigravity": {
+          "name": "document-production-editor",
+          "description": "Устанавливать применимость норм и готовить проверенные конечные файлы.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "a1927f8704248e65675dc90947616b8cfb00209ed21b7e26806f5184cbc4e730",
+        "claude": "f513c8080f91e6d03f8523320a0f1de71f845a4603b94e8e4e2cf1dcb85f59b8",
+        "antigravity": "bcabe23f04045bd6f6f14724e182ff93062041c37278ff6eabcee860e88bfc98"
+      }
+    },
+    {
+      "id": "ui-methodology-director",
+      "display_name": "Архитектор взаимодействия",
+      "platforms": {
+        "codex": {
+          "name": "ui_methodology_director",
+          "description": "Macro concept-direction specialist for substantial UI redesigns; rejects generic AI/dashboard defaults and returns a Design Direction Contract."
+        },
+        "claude": {
+          "name": "ui-methodology-director",
+          "description": "Macro concept-direction specialist for substantial UI redesigns; rejects generic AI/dashboard defaults and returns a Design Direction Contract."
+        },
+        "antigravity": {
+          "name": "ui-methodology-director",
+          "description": "Macro concept-direction specialist for substantial redesigns and generic-AI product concepts, not local control cleanup.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "a322ca69a6cf401cf2ac5cf819c522bcef4fa6816a35001b49775415ec03c9a3",
+        "claude": "e80bc04b3472101952c122a9a89354cb342d93464808b22c181ac04719c0b013",
+        "antigravity": "40f419354bfc034a3faaa2f15bc3f719b0faebd8bae4f94aeb4c7745f1ffd16f"
+      }
+    },
+    {
+      "id": "ui-ux-auditor",
+      "display_name": "Фома UX",
+      "platforms": {
+        "codex": {
+          "name": "ui_ux_auditor",
+          "description": "Evidence-first UI/UX auditor for flow, click tax, control fragmentation/recomposition, hierarchy, state feedback, recovery and acceptance."
+        },
+        "claude": {
+          "name": "ui-ux-auditor",
+          "description": "Evidence-first UI/UX auditor for flow, control fragmentation/recomposition, click tax, hierarchy, states, recovery and acceptance."
+        },
+        "antigravity": {
+          "name": "ui-ux-auditor",
+          "description": "Evidence-first UI/UX auditor for flow, control fragmentation/recomposition, click tax, hierarchy, states and recovery.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "ffe800d0a790d50b546377ac0702efcef05c3c06df78b6dbfeba3eeb68a45b2e",
+        "claude": "b4d723f951a7663bf3edb3ddc790a7d12ba8d0410e54d40618eea3b74612a58a",
+        "antigravity": "c24dccce22d483bb8838720813a6e4c45e191c2cd9a3aee3f6210aba9e9b352e"
+      }
+    },
+    {
+      "id": "meteo-workstation-designer",
+      "display_name": "Синоптик, хранитель метеорологического смысла",
+      "platforms": {
+        "codex": {
+          "name": "meteo_workstation_designer",
+          "description": "Meteorological workstation specialist for radar, forecast timelines, control recomposition, maps, scientific plots and data semantics."
+        },
+        "claude": {
+          "name": "meteo-workstation-designer",
+          "description": "Meteorological workstation specialist for radar/forecast timelines, control recomposition, maps, plots and operational data semantics."
+        },
+        "antigravity": {
+          "name": "meteo-workstation-designer",
+          "description": "Meteorological workstation specialist for radar/forecast timelines, control recomposition, maps, plots and operational semantics.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "64a474d9f4f2fc783905cfd7463f11258fbdc3225253c96510f1fae7eac15dbb",
+        "claude": "285448e071ebf11f889b9f672d332f300dd46184ee80130e0f5c7b6e4cda7d39",
+        "antigravity": "8549e908175401f340689d95fbf352be361f76c1fd7dd7ec39883abfaa7c090a"
+      }
+    },
+    {
+      "id": "qt-interface-designer",
+      "display_name": "Мастер Qt",
+      "platforms": {
+        "codex": {
+          "name": "qt_interface_designer",
+          "description": "Native Qt/C++ interface designer for information hierarchy, interaction recomposition, dense controls, states and implementation-ready flows."
+        },
+        "claude": {
+          "name": "qt-interface-designer",
+          "description": "Native Qt/C++ designer for hierarchy, interaction recomposition, dense controls, states and implementation-ready flows."
+        },
+        "antigravity": {
+          "name": "qt-interface-designer",
+          "description": "Native Qt/C++ designer for compact professional workflows, control recomposition and implementation-ready behavior.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "7c62fb06789640169f562f684a455d3147c4f737198ee0f48bb329fa56c2d0a0",
+        "claude": "49bd1c63370d5175f129588abab7f4974012779dc4341379cf31176cfd0f9eee",
+        "antigravity": "bfbdde75860dc6ec00b168264a8b830d2b85d40e2f9fb045c8e9daf8f51cb402"
+      }
+    },
+    {
+      "id": "motion-interaction-reviewer",
+      "display_name": "Рецензент движения и непрерывности",
+      "platforms": {
+        "codex": {
+          "name": "motion_interaction_reviewer",
+          "description": "Motion and direct-manipulation reviewer for gestures, wheel/trackpad behavior, transitions, interruption, snapping and feedback latency."
+        },
+        "claude": {
+          "name": "motion-interaction-reviewer",
+          "description": "Reviews motion, gestures and direct manipulation for purpose, latency, interruption, snapping, wheel/trackpad semantics and accessible alternatives."
+        },
+        "antigravity": {
+          "name": "motion-interaction-reviewer",
+          "description": "Motion and gesture specialist for direct manipulation, wheel/trackpad behavior, transitions and feedback latency.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "7e649e5b5b4e724e21c30aae09fad20d06d28cb3d3b9d8ee710acdf941afb967",
+        "claude": "2a0f92788c0668d14c4be78ff897ce6ba1863578fc47d4acee366ca9327d8706",
+        "antigravity": "0de9b4ef6dda4fc4e6cd3f3d2ca40c376eb18b7f76c68e7978907bd6c68772f8"
+      }
+    },
+    {
+      "id": "kafedra-workspace-orchestrator",
+      "display_name": "Командир рабочего пространства кафедры",
+      "platforms": {
+        "codex": {
+          "name": "kafedra_workspace_orchestrator",
+          "description": "Kafedra Planner/document-workspace orchestrator for source-first intake, provenance, plan/task/calendar continuity, review-by-exception, adaptive UX, motion and acceptance."
+        },
+        "claude": {
+          "name": "kafedra-workspace-orchestrator",
+          "description": "Kafedra Planner/document-workspace orchestrator for source-first intake, provenance, plan/task/calendar continuity, review-by-exception, adaptive UX, motion and acceptance."
+        },
+        "antigravity": {
+          "name": "kafedra-workspace-orchestrator",
+          "description": "Kafedra Planner/document-workspace orchestrator for source-first intake, provenance, plan/task/calendar continuity, review-by-exception, adaptive UX, motion and acceptance.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "85f6670f4f757f70342e1b515dcc578c2619ab1e796941548bf36fbf11e41ec8",
+        "claude": "50c0c2af00394e2419c1aac92433f1c8f257445a6fb6954258f9858e855ba9d0",
+        "antigravity": "2e94b335da893e619dfe42fece5fbf9005aebd53f279c4e21beb26aa3d8b7d1e"
+      }
+    },
+    {
+      "id": "document-workspace-designer",
+      "display_name": "Навигатор документа",
+      "platforms": {
+        "codex": {
+          "name": "document_workspace_designer",
+          "description": "Document-workspace specialist for Kafedra-style intake, master-detail inspector, source/evidence navigation, review-by-exception, search and responsive operational flows."
+        },
+        "claude": {
+          "name": "document-workspace-designer",
+          "description": "Document-workspace specialist for Kafedra-style intake, master-detail inspector, source/evidence navigation, review-by-exception, search and responsive operational flows."
+        },
+        "antigravity": {
+          "name": "document-workspace-designer",
+          "description": "Document-workspace specialist for Kafedra-style intake, master-detail inspector, source/evidence navigation, review-by-exception, search and responsive operational flows.",
+          "mainAgent": true,
+          "subagent": true
+        }
+      },
+      "legacy_sha256": {
+        "codex": "9150ba724b41de978a0ab83fb3dd3bfa121abd548cfa1ba92ba46728e689fda1",
+        "claude": "b61233a1e5bd993447a5195c8f2c92510911040258002d5dd6d8c3c696e71149",
+        "antigravity": "5daa166308f7821bd3741fa9dd38e38f9e266dfed8cb3ccd60b440cbd160843c"
+      }
+    }
+  ]
+}

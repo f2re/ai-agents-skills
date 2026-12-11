@@ -111,6 +111,8 @@ A document-flow specialist may refine UI structure but must not weaken determini
 
 A specialist receives a bounded question, relevant skill/role instructions, versioned evidence/files, expected output, criteria, permissions and stop conditions. Assign distinct output ownership to writers. Respect the runtime's actual concurrency limit; listed roles need not all run at once. Review the produced artifact version rather than relying on a role's completion claim.
 
+Use [the assignment contract](../../../agents/contracts/task-assignment.md) to bind the role to the actual principal, decision owner, final audience and handoff recipient. Recover known values from the mandate; do not invent people or restart answered questions. Main agents reconstruct the needed brief; delegated agents return questions to their parent. For consequential tasks pass the subject-model version separately from editorial change records.
+
 ## Parent integration contract
 
 After delegated work:
@@ -123,6 +125,8 @@ After delegated work:
 6. for document work, preserve source/template/result identity and deterministic mutation boundaries;
 7. synthesize one implementation/plan rather than concatenating specialist reports;
 8. run `ui-audit-and-acceptance` or the domain-specific acceptance skill after material UI changes.
+
+Before resolving a substantive disagreement, establish whether it concerns the same object, version, conditions and criterion. Separate conflicting definitions, evidence, interpretations and goals. Reconcile the first three through explicit grounds; return a material goal/authority conflict to its decision owner with alternatives. New evidence must update the relevant model or decision, not disappear into a summary. Distinguish the coordinator's recommendation from the acceptance already delegated by the human mandate; no new ceremonial gate is implied.
 
 ## Project design context
 

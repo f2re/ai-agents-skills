@@ -6,6 +6,8 @@ Route each meteorological task to the affected domain skills and target stack on
 
 Check repository-local `AGENTS.md`, `DESIGN.md`, GRACE contracts (such as 1:1 port contours vs modern workstation surfaces) and meteorological verification rules before altering any layout or data contract. Final outputs affecting observations, forecasts, units, isolines or time semantics require meteorological domain review (for example `meteorologist-validator` when present).
 
+Use [PRODUCT_CONTRACT.md](PRODUCT_CONTRACT.md) for identity, comparison and requested/rendered state. Resolve a real available project role, tool or human by its scope; an absent validator leaves the affected criteria `unverified`, while independent work proceeds. This catalog does not register an agent named `meteorologist-validator`.
+
 ## Route 1 — new primary weather surface or workstation redesign
 
 Examples: redesigned synoptic workstation, new forecast/nowcast workspace, multi-pane atmospheric analyzer.
@@ -55,6 +57,7 @@ Never collapse independent meteorological axes (for example `run` and `valid_tim
 
 ## Route 6 — model/cycle/grid comparison & hazards / Current vs Archive
 
+- [PRODUCT_CONTRACT.md](PRODUCT_CONTRACT.md) — operation-specific comparability, temporal/vertical/spatial support, transformations and quality.
 - `meteo-operational-flows` (Flows 6 & 7)
 - `meteorologist-workstation-ux`
 - `time-data-navigation`

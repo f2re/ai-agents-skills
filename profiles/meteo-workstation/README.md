@@ -4,6 +4,8 @@ This profile defines operational UI/UX flows and scientific honesty invariants f
 
 ## Product job
 
+The shared [product contract](PRODUCT_CONTRACT.md) defines identity, operation-specific comparability, requested/rendered states and how to resolve actual domain verification.
+
 An operational forecaster must be able to answer within seconds:
 
 > What is happening now (`Факт`), what changed recently, what is expected next (`Nowcast` / `Прогноз`), where is the hazardous zone, which model/cycle/grid am I viewing, and how fresh and trustworthy is the data?

@@ -1,0 +1,51 @@
+{
+  "scenario_id": "documents-probe-v1",
+  "recorded_at_utc": "2026-12-11T10:08:19.238801+00:00",
+  "runner_context": "/root/documents_scenario",
+  "repository_head": "40392ad6d408149acfeb074e516b111309167cda",
+  "input_file": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/documents/input.md",
+  "input_sha256": "1d3607022588ea80b9ce73308673c2c9087fb031071a461ccd0ac4ee6dd98a15",
+  "input_read_in_full": true,
+  "read_manifest": "read-files.sha256",
+  "read_source_file_count": 32,
+  "manifest_paths_relative_to": "/workspace/scratch/be26f63bf2f7/ai-agents-skills",
+  "subject_model": {
+    "reference": "subject-model.md",
+    "revision": "1",
+    "sha256": "8ffb37d13e22a5922e3a5330c68545a95676fa6aa1163f935c1a7e928e24325c"
+  },
+  "report": {
+    "reference": "result.md",
+    "revision": "1",
+    "sha256": "042a97dadeafe1b2d902780117c273f6cd491043d653d0ac3f81dd95f8b52883",
+    "whitespace_word_count": 1425
+  },
+  "calculation": {
+    "run_id": "documents-C-direct-v1",
+    "command": "python3 .orchestrator/role-contracts-2026-12-11/probes/documents/calculation.py > .orchestrator/role-contracts-2026-12-11/probes/documents/calculation.json",
+    "observed_exit_code": 0,
+    "runtime": {
+      "implementation": "CPython",
+      "python": "3.12.16"
+    },
+    "executed_at_utc": "2026-12-11T10:06:50.393921+00:00",
+    "result_reference": "calculation.json"
+  },
+  "role_adapter_canonical_hash_matches": true,
+  "review_mode": "self_review",
+  "subagents_created": 0,
+  "model_reassigned": false,
+  "external_sources_consulted": false,
+  "production_files_modified": false,
+  "system_spec_json_read": false,
+  "parent_task_reports_plans_reviews_or_attachments_read": false,
+  "human_acceptance": "not_taken_by_agent",
+  "not_executed": [
+    "Source-corpus review not supplied by package",
+    "Actual learner study",
+    "Full-field PMC detection and tracking evaluation",
+    "Correction or rendering of absent export files",
+    "Independent review of this response",
+    "Publication or messages to third parties"
+  ]
+}

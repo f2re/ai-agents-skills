@@ -23,6 +23,9 @@ Each item should show enough to decide without leaving the surface:
 - why the system could not decide;
 - impact of leaving it unresolved;
 - smallest correction action.
+- the actor allowed to resolve the semantic/authority question and the terminal result or explicit unresolved state.
+
+Use [AUTHORITY_TRANSITIONS.md](../../../profiles/kafedra-planner/AUTHORITY_TRANSITIONS.md) when the question concerns source status, a working fact or an obligation. Distinguish an uncertain extracted value from insufficient authority; fixing one does not automatically fix the other. Existing permitted automatic resolutions do not acquire a new approval step.
 
 Use plain language such as `Найдено два сотрудника с таким ФИО`, not parser/confidence jargon alone.
 

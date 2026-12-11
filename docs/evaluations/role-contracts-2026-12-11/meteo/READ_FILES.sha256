@@ -1,0 +1,24 @@
+# Реально прочитанные исходные файлы; пути относительно корня пакета.
+# Корень: /workspace/scratch/be26f63bf2f7/ai-agents-skills
+# Дата записи: 2026-12-11. Сценарий: v1.
+# Отчёты/вложения root не читались. Внешние источники и продукты не читались.
+46cba37fb0a371df0cc4555dd5b9f5e920560a95865306356e712ae451fc414c  AGENTS.md
+a9b403e61c86b84a73353bc71748c26f352e8a35d0efd7c201f62ae13e9d3efc  TASKS.md
+30c6f1b2e412fa7cf37ec2ef743fd4ec0d47a1499530a2fb6352912ebadf9229  integrations/antigravity/agents/meteo-workstation-designer/agent.md
+d4b4d055712646afc33f45db8cf2de41676f6159ddaaa8e701aa3daf1a49468e  agents/meteo-workstation-designer.md
+40a337720082ad2eb61d8916cd0b25e778e85e4dc8071a64b6ebd948998dd246  agents/contracts/task-assignment.md
+bf48d643449f3d579ba14efc7e179389d78e8aad96cbcb1cf618b603d8f83eda  profiles/meteo-workstation/README.md
+2b10964c43b888d7f4febc10b13bc28a8d7fd46127fb5e84b89ea56f0b2bb3f0  profiles/meteo-workstation/PRODUCT_CONTRACT.md
+9f208f5f12572e47d58e8b797d810f9fa91f71d4bf3d7a7a4208431dc4ba03f2  profiles/meteo-workstation/ROUTING.md
+c66f252d7df1d547c29e6226441815ceeb17ac4853d09504ded451ba66d0289c  profiles/meteo-workstation/REFERENCE_FLOWS.md
+c58f259694d1f3e2347acb0717748f6c52f3e0a8afe1459affd243be0440d41b  profiles/meteo-workstation/PATTERNS_AND_ANTIPATTERNS.md
+97b87ee9bf88ba69e6b58af660f8e330efdb990d6fc8b0e69adaae097d3d8963  profiles/meteo-workstation/ANTI_PATTERN_FLOW.md
+996d2516b77e2307893d565a414265856afdc6b5b0eb5cf7ed376c7db6fb1a05  .agents/skills/meteo-operational-flows/SKILL.md
+8a4e09b34657c9a2b467c65c6512ce980e18c06f70484235d090ac5949b11308  .agents/skills/meteorologist-workstation-ux/SKILL.md
+1b6ac77aea60f6a06a5dc1d71090b97da8c0a407a6e888ae44d7ab51d51ecccf  .agents/skills/time-data-navigation/SKILL.md
+1b5673d993e89d00fc97a3149afbebd68a648811453ce0d0669b19708730789d  .agents/skills/states-errors-and-recovery/SKILL.md
+2a35942431b867d4123259e7588d34ab1070504660395dae4d1f2bc699fbb1f6  .agents/skills/operator-accessibility-and-safety/SKILL.md
+bcf70a2dab676ce187f1488a0e37c1e2de884b8d695868c31e818f71902892a3  .agents/skills/ui-audit-and-acceptance/SKILL.md
+34d03aa67f2d0b60c9055f0defa5d71a906f5de486fa3dc9e7767cd569b297bb  .agents/skills/design-evidence-and-intent/SKILL.md
+5c18c65b4d124cfb06aacde9adff965d7c8e286207ddbcc8641597b0f6fbe6ed  .agents/skills/information-hierarchy-and-density/SKILL.md
+f568fcab3e9974231f545b572b74f787a7c68d95ba940e061bb962c7d5b0b547  .agents/skills/meteorological-visualization/SKILL.md

@@ -1,0 +1,122 @@
+{
+  "run_id": "documents-C-direct-v1",
+  "executed_at_utc": "2026-12-11T10:06:50.393921+00:00",
+  "calculation_kind": "direct_calculation",
+  "review_mode": "self_review",
+  "independent_review_performed": false,
+  "runtime": {
+    "implementation": "CPython",
+    "python": "3.12.16"
+  },
+  "command_from_repository_root": "python3 .orchestrator/role-contracts-2026-12-11/probes/documents/calculation.py > .orchestrator/role-contracts-2026-12-11/probes/documents/calculation.json",
+  "input_sha256": "1d3607022588ea80b9ce73308673c2c9087fb031071a461ccd0ac4ee6dd98a15",
+  "script_sha256": "86d71b0e28f9137120c540adf17261b2039e1528ceb2253717ca4094e030c825",
+  "formula": "sum(v_i * delta_t_i) / sum(delta_t_i)",
+  "assumptions": [
+    "Each supplied speed is the time mean of the same scalar quantity over its stated interval.",
+    "Intervals are disjoint, cover the target period, and have no omitted data requiring different effective weights.",
+    "All speeds use m/s; an hour equals 3600 seconds.",
+    "Constant speed within each interval is not required.",
+    "No wind directions or vector means are inferred.",
+    "The weighted numerator has units of metres; it is not asserted to be an observed particle trajectory.",
+    "Input uncertainty and real student learning are not assessed."
+  ],
+  "cases": [
+    {
+      "label": "C-original",
+      "source": "input.md section C",
+      "data_kind": "synthetic",
+      "speeds_m_s": [
+        "2",
+        "4",
+        "6"
+      ],
+      "durations_seconds": [
+        "3600",
+        "3600",
+        "3600"
+      ],
+      "weights": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "total_duration_seconds": "10800",
+      "weighted_numerator_metres": "43200",
+      "time_mean_m_s_exact": "4",
+      "time_mean_m_s_decimal": 4.0,
+      "unweighted_mean_m_s_exact": "4",
+      "checks": {
+        "positive_durations": true,
+        "weights_sum_to_one": true,
+        "within_input_range": true,
+        "equal_intervals": true,
+        "equals_unweighted_mean": true
+      }
+    },
+    {
+      "label": "C-existing-exercise",
+      "source": "input.md section C",
+      "data_kind": "synthetic",
+      "speeds_m_s": [
+        "3",
+        "5",
+        "7"
+      ],
+      "durations_seconds": [
+        "3600",
+        "3600",
+        "3600"
+      ],
+      "weights": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "total_duration_seconds": "10800",
+      "weighted_numerator_metres": "54000",
+      "time_mean_m_s_exact": "5",
+      "time_mean_m_s_decimal": 5.0,
+      "unweighted_mean_m_s_exact": "5",
+      "checks": {
+        "positive_durations": true,
+        "weights_sum_to_one": true,
+        "within_input_range": true,
+        "equal_intervals": true,
+        "equals_unweighted_mean": true
+      }
+    },
+    {
+      "label": "C-proposed-transfer",
+      "source": "Proposed transfer task; created in this response",
+      "data_kind": "synthetic",
+      "speeds_m_s": [
+        "3",
+        "5",
+        "7"
+      ],
+      "durations_seconds": [
+        "3600",
+        "3600",
+        "7200"
+      ],
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/2"
+      ],
+      "total_duration_seconds": "14400",
+      "weighted_numerator_metres": "79200",
+      "time_mean_m_s_exact": "11/2",
+      "time_mean_m_s_decimal": 5.5,
+      "unweighted_mean_m_s_exact": "5",
+      "checks": {
+        "positive_durations": true,
+        "weights_sum_to_one": true,
+        "within_input_range": true,
+        "equal_intervals": false,
+        "equals_unweighted_mean": false
+      }
+    }
+  ]
+}

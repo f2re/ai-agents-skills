@@ -1,0 +1,82 @@
+{
+  "evidence_version": "v1",
+  "mode": "read-only synthetic audit",
+  "writer": "/root/ui_scenario",
+  "read_files": [
+    {
+      "id": "S1",
+      "source_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/integrations/codex/agents/ui-ux-auditor.toml",
+      "snapshot_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/ui/read-sources/integrations/codex/agents/ui-ux-auditor.toml",
+      "sha256": "73a4f55315c42fbcd3d8737b6fdecb6507f9e335e34c26f2f891bf600c436145",
+      "bytes": 12447
+    },
+    {
+      "id": "S2",
+      "source_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/agents/ui-ux-auditor.md",
+      "snapshot_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/ui/read-sources/agents/ui-ux-auditor.md",
+      "sha256": "8d7a233bde72a6ea39cae035279a44f937d7c363ee3b2fd315eb89aa474ecec2",
+      "bytes": 5283
+    },
+    {
+      "id": "S3",
+      "source_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/agents/motion-interaction-reviewer.md",
+      "snapshot_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/ui/read-sources/agents/motion-interaction-reviewer.md",
+      "sha256": "cf45fcc226c17003eb1cd812f4ac26129223eef7aa051f7edcb0a26fbca69da4",
+      "bytes": 4331
+    },
+    {
+      "id": "S4",
+      "source_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/agents/contracts/task-assignment.md",
+      "snapshot_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/ui/read-sources/agents/contracts/task-assignment.md",
+      "sha256": "40a337720082ad2eb61d8916cd0b25e778e85e4dc8071a64b6ebd948998dd246",
+      "bytes": 6031
+    },
+    {
+      "id": "S5",
+      "source_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/AGENTS.md",
+      "snapshot_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/ui/read-sources/AGENTS.md",
+      "sha256": "46cba37fb0a371df0cc4555dd5b9f5e920560a95865306356e712ae451fc414c",
+      "bytes": 12846
+    },
+    {
+      "id": "S6",
+      "source_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/TASKS.md",
+      "snapshot_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/ui/read-sources/TASKS.md",
+      "sha256": "a9b403e61c86b84a73353bc71748c26f352e8a35d0efd7c201f62ae13e9d3efc",
+      "bytes": 7336
+    },
+    {
+      "id": "S7",
+      "source_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.agents/skills/ui-audit-and-acceptance/SKILL.md",
+      "snapshot_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/ui/read-sources/.agents/skills/ui-audit-and-acceptance/SKILL.md",
+      "sha256": "bcf70a2dab676ce187f1488a0e37c1e2de884b8d695868c31e818f71902892a3",
+      "bytes": 11862
+    },
+    {
+      "id": "S8",
+      "source_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.agents/skills/motion-feedback-and-microinteractions/SKILL.md",
+      "snapshot_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/ui/read-sources/.agents/skills/motion-feedback-and-microinteractions/SKILL.md",
+      "sha256": "36e65065b3083e3539b8443e06a8b5a3b5e3f66686e63ef2c80b48ee74a01452",
+      "bytes": 7236
+    },
+    {
+      "id": "S9",
+      "source_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.agents/skills/design-evidence-and-intent/SKILL.md",
+      "snapshot_path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/ui/read-sources/.agents/skills/design-evidence-and-intent/SKILL.md",
+      "sha256": "34d03aa67f2d0b60c9055f0defa5d71a906f5de486fa3dc9e7767cd569b297bb",
+      "bytes": 2778
+    }
+  ],
+  "generated_artifacts": [
+    {
+      "path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/ui/evidence-v1.md",
+      "sha256": "3082f223a8b8d47451cf237582e59598d6b7382801254b8a882fe1b5f2c768d0",
+      "bytes": 1926
+    },
+    {
+      "path": "/workspace/scratch/be26f63bf2f7/ai-agents-skills/.orchestrator/role-contracts-2026-12-11/probes/ui/audit.md",
+      "sha256": "0d901a9a50874f541ace4d6559c07e41580d2b2880cdef9bebc0e7c2ea226880",
+      "bytes": 11474
+    }
+  ]
+}

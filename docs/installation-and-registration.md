@@ -15,13 +15,17 @@ A checkout of this repository includes shared skills, native adapters and discov
 - Antigravity: `.agents/agents.json`, a manifest pointing to the definitions under `integrations/antigravity/agents/`.
 - Canonical role contracts: `agents/*.md`; Claude Code adapters are also maintained under `integrations/claude/agents/`.
 
-Regenerate the checkout's Codex mirrors after adapter changes:
+Regenerate adapters from canonical role sources, then the checkout's Codex mirrors:
 
 ```bash
+python3 scripts/sync-lecture-agents.py --write
+python3 scripts/sync-role-agents.py --write
 python3 scripts/sync-native-agents.py --write
 ```
 
 Keep the Antigravity manifest pointing to its canonical adapter directory; `sync-native-agents.py` regenerates Codex mirrors, not that manifest. Do not edit generated copies independently or confuse their presence with a successful live IDE trial. The host determines whether a particular native agent can run, which model it uses and which tools it can access.
+
+The non-lecture generator embeds the full `agents/<role_id>.md` and shared assignment contract, with SHA256 of the actual source bytes. Platform metadata belongs in `catalog/role-bindings.json`. Existing unknown metadata and unmanaged content are preserved by refusing regeneration; resolve an intentional migration explicitly. `ai-skills doctor` checks both lecture and non-lecture source delivery before native mirror parity.
 
 ## Bootstrap
 

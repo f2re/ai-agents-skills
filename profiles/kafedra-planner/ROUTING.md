@@ -6,6 +6,8 @@ Use the smallest route that preserves domain truth. Do not turn every UI change 
 
 If work is being done inside an established repository, run project-first inventory before design. In `kafedra-planner`, local `AGENTS.md`, design/UX docs, GRACE contracts and local `kafedra-*` skills outrank this profile.
 
+For changes from extraction to a working fact, assignment or obligation, use [AUTHORITY_TRANSITIONS.md](AUTHORITY_TRANSITIONS.md). Resolve source status, target object, actor and permitted effect without adding confirmation to already authorized deterministic operations.
+
 ## Route 1 — new or materially changed workflow
 
 Examples: new document intake purpose, a new plan-to-task flow, a new object inspector, new review semantics.

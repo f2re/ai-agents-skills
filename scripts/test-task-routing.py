@@ -54,6 +54,9 @@ class TaskRoutingTests(unittest.TestCase):
     def test_literature_review_does_not_require_an_empirical_route(self):
         self.assert_route("Подготовь обзорную статью о методах обнаружения вихрей без новых экспериментов", ["research-article"], ["professional-documents"])
 
+    def test_repository_url_does_not_select_agent_design(self):
+        self.assert_route("https://github.com/f2re/ai-agents-skills Напиши обзорную статью о прогнозировании осадков", ["research-article"], ["professional-documents"])
+
     def test_english_article(self):
         self.assert_route("Revise this research manuscript", ["research-article"], ["professional-documents"])
 

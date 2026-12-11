@@ -50,7 +50,7 @@ def structural_checks():
                str(PROFILE / "system-spec.json"), "--ready"]
     result = run(command)
     check(result.returncode == 0, "Contract check failed:\n" + result.stdout + result.stderr)
-    print("PASS: complete schema-v2 contract and referenced local artifacts")
+    print("PASS: complete schema-v3 contract, subject model and referenced local artifacts")
     pilot = PROFILE / "examples/stability-convection"
     state = json.loads((pilot / "state.json").read_text(encoding="utf-8"))
     check(state["stage"] == "pending_concept_approval" and not state["lecture_created"],

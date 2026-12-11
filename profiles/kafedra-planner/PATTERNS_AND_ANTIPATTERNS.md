@@ -67,7 +67,7 @@ Classify changed controls:
 - `domain-derived` — derive from authoritative context; stronger than learned statistics;
 - `never-learn` — security, ACL, destructive/lifecycle decisions, completion, free business text.
 
-Priority: saved domain fact → explicit current choice → domain-derived value → safe personal default → static fallback.
+Initialization priority: saved domain fact → explicit contextual choice → domain-derived value → safe personal default → static fallback. This does not override an authorized edit: draft → business/permission/version checks → actual commit → new saved fact. See [AUTHORITY_TRANSITIONS.md](AUTHORITY_TRANSITIONS.md).
 
 ## Pattern: calm motion
 

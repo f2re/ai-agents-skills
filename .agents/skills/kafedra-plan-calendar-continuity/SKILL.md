@@ -51,6 +51,8 @@ One source row may materialize into several plan items. Keep source-row provenan
 
 A unique exact domain match may be shown as a derived assignment. Ambiguous/missing matches remain unresolved raw values; the interface must not imply a guess was confirmed.
 
+The unique match establishes identity, not organizational authority by itself. Before materializing the assignment, apply [AUTHORITY_TRANSITIONS.md](../../../profiles/kafedra-planner/AUTHORITY_TRANSITIONS.md) to source status/version, actual actor permission and the allowed target state/effect. Draft-plan evidence need not have the force of an effective plan. Already permitted automatic transitions remain automatic; projections reflect the resulting authoritative fact.
+
 ## Navigation
 
 Use readable links such as `Из плана кафедры`, `Открыть пункт`, `Открыть задачу`, `В календаре`. Preserve return context (selected plan, period, day or filters).

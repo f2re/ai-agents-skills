@@ -37,6 +37,8 @@ Progress with stage text: `Загрузка 3/12`, `Декодирование`,
 ### Data navigation
 Keep previous valid map/plot visible and mark selected target as loading. Replace atomically when ready.
 
+Carry `requested_identity/request_revision` separately from `rendered_identity/rendered_revision`; retained content keeps its own source/time label and freshness. Preview, selection, request, availability and quality are separate axes. Use the [meteorological product contract](../../../profiles/meteo-workstation/PRODUCT_CONTRACT.md) for weather views; do not inject weather semantics into other products.
+
 ## Stale data
 
 Stale data is often better than blank data in operations. Show age/freshness and reason. Never visually present stale as fresh.
