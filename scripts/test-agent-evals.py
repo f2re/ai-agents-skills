@@ -3,6 +3,7 @@
 import importlib.util
 import json
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -80,6 +81,23 @@ class EvidenceChecks(unittest.TestCase):
             ev.prepare(self.root, "first", self.run)
         self.assertEqual(before, (self.run / "manifest.json").read_bytes())
 
+    def test_prepare_rejects_runs_inside_every_instruction_root(self):
+        for base in ev.SOURCE_DIRECTORY_ROOTS:
+            out = self.root / base / "runs/new"
+            with self.subTest(base=base), self.assertRaisesRegex(ev.InvalidEvaluation, "instruction source roots"):
+                ev.prepare(self.root, "first", out)
+            self.assertFalse(out.exists())
+
+    def test_legacy_run_inside_source_root_never_leaks_to_next_worker(self):
+        legacy = self.root / "profiles/old-runs/first"
+        shutil.copytree(self.run, legacy)
+        (legacy / "output.md").write_text("PRIVATE PREVIOUS WORKER ANSWER")
+        next_run = self.base / "runs/next"
+        ev.prepare(self.root, "first", next_run)
+        files = [p for p in (next_run / "source").rglob("*") if p.is_file()]
+        self.assertFalse(any("old-runs" in p.parts for p in files))
+        self.assertNotIn("PRIVATE PREVIOUS WORKER ANSWER", "".join(p.read_text() for p in files))
+
     def test_report_and_unrelated_head_changes_do_not_stale_used_instructions(self):
         (self.root / "docs/unrelated-report.md").write_text("Revised report.")
         (self.root / "TASKS.md").write_text("Different unconsumed navigation.")
@@ -155,6 +173,23 @@ class EvidenceChecks(unittest.TestCase):
         self.save()
         with self.assertRaisesRegex(ev.InvalidEvaluation, "exact output evidence"):
             ev.verify(self.root, self.run)
+
+    def test_malformed_criterion_records_are_reported_instead_of_crashing(self):
+        for row in (None, [], {"id": []}):
+            self.record["criterion_results"][0] = row
+            self.save()
+            with self.subTest(row=row), self.assertRaisesRegex(ev.InvalidEvaluation, "objects with string IDs"):
+                ev.verify(self.root, self.run)
+            result = ev.report(self.root, self.base / "runs")
+            self.assertFalse(result["complete"])
+            self.assertEqual(len(result["errors"]), 1)
+
+    def test_non_object_evidence_is_reported_instead_of_crashing(self):
+        ev.write_json(self.run / "evidence.json", None)
+        result = ev.report(self.root, self.base / "runs")
+        self.assertFalse(result["complete"])
+        self.assertEqual(len(result["errors"]), 1)
+        self.assertIn("must be objects", result["errors"][0]["error"])
 
     def test_unverified_or_fail_never_promoted_to_pass(self):
         for status in ("unverified", "fail"):

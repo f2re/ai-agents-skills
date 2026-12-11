@@ -17,6 +17,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 SUITE = Path("tests/agent-evals")
 SCHEMA = 1
+SOURCE_DIRECTORY_ROOTS = ("agents", ".agents/skills", "catalog", "profiles", "integrations")
 
 
 class InvalidEvaluation(ValueError):
@@ -128,11 +129,25 @@ def case_by_id(root, case_id):
 def source_files(root):
     """Copy public instructions, never fixture oracles, prior runs or reports."""
     root = Path(root)
-    roots = ("agents", ".agents/skills", "catalog", "profiles", "integrations")
+    # Older tool versions allowed a run under a source directory. Such a run
+    # must not become instructions merely because its parent has a valid name.
+    prior_runs = []
+    for base in SOURCE_DIRECTORY_ROOTS:
+        for manifest in (root / base).rglob("manifest.json"):
+            if manifest.is_symlink() or not (manifest.parent / "prompt.txt").is_file():
+                continue
+            try:
+                data = read_json(manifest)
+            except InvalidEvaluation:
+                continue
+            if isinstance(data, dict) and {"case_id", "instruction_sha256", "required_instruction_paths"} <= data.keys():
+                prior_runs.append(manifest.parent)
     selected = set()
-    for base in roots:
+    for base in SOURCE_DIRECTORY_ROOTS:
         for path in (root / base).rglob("*"):
             if path.is_file() and not path.is_symlink():
+                if any(path.is_relative_to(run) for run in prior_runs):
+                    continue
                 rel = path.relative_to(root)
                 if any(part in ("evaluation", "evaluations", "__pycache__") for part in rel.parts):
                     continue
@@ -176,6 +191,8 @@ def prepare(root, case_id, output_dir, entry="canonical"):
     case = case_by_id(root, case_id)
     require(not out.exists(), f"Refusing to overwrite existing run: {out}")
     require(not out.is_relative_to(root / SUITE), "Run outputs must remain outside the source fixture suite")
+    require(not any(out.is_relative_to(root / base) for base in SOURCE_DIRECTORY_ROOTS),
+            "Run outputs must remain outside instruction source roots")
     ep = entry_path(case, entry)
     relative_file(root, ep)
     sources = source_files(root)
@@ -263,6 +280,7 @@ def check_extraction_table(output, raw_notes, contract):
 def verify(root, run_dir):
     root, run = Path(root).resolve(), Path(run_dir).resolve()
     manifest, evidence = read_json(run / "manifest.json"), read_json(run / "evidence.json")
+    require(isinstance(manifest, dict) and isinstance(evidence, dict), "Manifest and evidence must be objects")
     require(manifest.get("schema_version") == evidence.get("schema_version") == SCHEMA, "Unknown evidence schema")
     case = case_by_id(root, manifest["case_id"])
     require(object_digest(case) == manifest.get("case_sha256"), "Case assignment changed after preparation")
@@ -293,6 +311,8 @@ def verify(root, run_dir):
     criteria = {c["id"]: c for c in oracle["criteria"]}
     results = evidence.get("criterion_results", [])
     require(isinstance(results, list) and len(results) == len(criteria), "Missing or duplicate criterion results")
+    require(all(isinstance(r, dict) and isinstance(r.get("id"), str) for r in results),
+            "Criterion results must be objects with string IDs")
     require({r.get("id") for r in results} == set(criteria), "Criterion IDs differ from oracle")
     for result in results:
         require(result.get("status") in ("pass", "fail", "unverified"), "Unknown criterion status")
